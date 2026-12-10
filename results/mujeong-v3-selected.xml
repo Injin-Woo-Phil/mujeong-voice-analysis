@@ -1,0 +1,2297 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="ko">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" xml:lang="ko">무정</title>
+        <title type="sub">1–126장 통합본 (v3, 2026-11-30부터 함께 고치는 판)</title>
+        <author>이광수<idno type="ISNI">0000 0001 1059 4496</idno>
+          <idno type="Wikidata">Q495454</idno>
+        </author>
+        <respStmt xml:id="enc1-10">
+          <resp>TEI 태깅·검수 (1–10장)</resp>
+          <name>김경민
+          <idno type="ORCID">0009-0005-3723-418X</idno>
+          </name>
+        </respStmt>
+        <respStmt xml:id="enc11-20">
+          <resp>TEI 태깅·검수 (11–20장)</resp>
+          <name>왕성운</name>
+        </respStmt>
+        <respStmt xml:id="enc21-30">
+          <resp>TEI 태깅·검수 (21–30장)</resp>
+          <name>김경민</name>
+        </respStmt>
+        <respStmt xml:id="enc31-40">
+          <resp>TEI 태깅·검수 (31–40장)</resp>
+          <name>우인진
+            <idno type="ORCID">0009-0009-2118-0016</idno>
+          </name>
+          <note><email>jaegoi53 [at] gmail.com</email></note>
+        </respStmt>
+        <respStmt xml:id="enc41-50">
+          <resp>TEI 태깅·검수 (41–50장)</resp>
+          <name>고원
+            <idno type="ORCID">0009-0007-5710-6403</idno>
+          </name>
+          <note><email>dabohwa33 [at] naver.com</email></note>
+        </respStmt>
+        <respStmt xml:id="enc51-60">
+          <resp>TEI 태깅·검수 (51–60장)</resp>
+          <name>서재현
+          <idno type="ISNI">0000000502339494</idno>
+          <idno type="ORCID">0000-0002-3648-0320</idno></name>
+          <note><email>jayseo94 [at] g.skku.edu</email></note>
+        </respStmt>
+        <respStmt xml:id="enc61-70">
+          <resp>TEI 태깅·검수 (61–70장)</resp>
+          <name>원선미<idno type="ORCID">0009-0005-4283-8260</idno>
+          </name>
+          <note><email>summer9 [at] skku.edu</email></note>
+        </respStmt>
+        <respStmt xml:id="enc71-80">
+          <resp>TEI 태깅·검수 (71–80장)</resp>
+          <name>목소연
+            <idno type="ORCID">0009-0003-9753-100X</idno>
+          </name>
+          <note><email>ahrthdus6487 [at] naver.com</email></note>
+        </respStmt>
+        <respStmt xml:id="enc81-90">
+          <resp>TEI 태깅·검수 (81–90장)</resp>
+          <name>홍현영
+          </name>
+          <note><email>redpenpen745 [at] gmail.com</email></note>
+        </respStmt>
+        <respStmt xml:id="enc91-100">
+          <resp>TEI 태깅·검수 (91–100장)</resp>
+          <name>김강은
+            <idno type="ISNI">000000049330453</idno>
+          </name>
+          <note><email>kangeunkim9 [at] gmail.com</email></note>
+        </respStmt>
+        <respStmt xml:id="enc101-110">
+          <resp>TEI 태깅·검수 (101–110장)</resp>
+          <name>목소연
+            <idno type="ORCID">0009-0003-9753-100X</idno>
+          </name>
+          <note><email>ahrthdus6487 [at] naver.com</email></note>
+        </respStmt>
+        <respStmt xml:id="enc111-120">
+          <resp>TEI 태깅·검수 (111–120장)</resp>
+          <name>왕성운<idno type="ORCID">0009-0008-9857-3769</idno>
+          </name>
+          <note><email>cheng9643[at]gmail.com</email></note>
+        </respStmt>
+        <respStmt xml:id="enc121-126">
+          <resp>TEI 태깅·검수 (121–126장)</resp>
+          <name>고원
+            <idno type="ORCID">0009-0007-5710-6403</idno>
+          </name>
+          <note><email>dabohwa33 [at] naver.com</email></note>
+        </respStmt>
+        <respStmt xml:id="teiagent">
+          <resp>1차 자동 태깅(LLM 보조)</resp>
+          <name>TEI Agent (DeepSeek API)</name>
+        </respStmt>
+        <respStmt xml:id="merge">
+          <resp>구간 병합 · 공통 ID 초안</resp>
+          <name>김병준
+            <idno type="ORCID">0000-0001-9925-9343</idno>
+          </name>
+         <note><email>bjkim [at] byungjunkim.com</email></note> 
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>성균관대학교 국어국문학과 대학원 「한국문학텍스트와네트워크분석연구」(2026-2)</publisher>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</licence>
+        </availability>
+        <ptr target="https://github.com/ByungjunKim/Mujeong" />
+        <date when="2026-11-09">2026-11-09</date>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl type="digitalSource" xml:lang="ko">
+          <title level="m">무정</title>
+          <author>이광수</author>
+          <publisher>Wikisource(한국어)</publisher>
+          <idno type="wikisource">https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95</idno>
+          <ref type="wikisource-subpage" n="1-20" target="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/1%EC%9E%A5~20%EC%9E%A5">무정/1장~20장</ref>
+          <ref type="wikisource-subpage" n="21-40" target="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/21%EC%9E%A5~40%EC%9E%A5">무정/21장~40장</ref>
+          <ref type="wikisource-subpage" n="41-60" target="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/41%EC%9E%A5~60%EC%9E%A5">무정/41장~60장</ref>
+          <ref type="wikisource-subpage" n="61-80" target="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/61%EC%9E%A5~80%EC%9E%A5">무정/61장~80장</ref>
+          <ref type="wikisource-subpage" n="81-100" target="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/81%EC%9E%A5~100%EC%9E%A5">무정/81장~100장</ref>
+          <ref type="wikisource-subpage" n="101-120" target="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/101%EC%9E%A5~120%EC%9E%A5">무정/101장~120장</ref>
+          <ref type="wikisource-subpage" n="121-126" target="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/121%EC%9E%A5~126%EC%9E%A5">무정/121장~126장</ref>
+          <note type="acquisition">수강생이 위키문헌 하위 문서에서 담당 장을 복사해 원문 txt를 취득함(이 저장소 TEI/ 아래 각 구간 폴더). 위키문헌은 장마다 따로 주소가 없고 20장 단위 하위 문서로 나뉘어 있어, 본문의 각 장 div에는 그 장이 실린 하위 문서 주소를 @source로 적음.</note>
+          <note type="collation">문단 대조에는 KNoTE 저장소(https://github.com/AKS-DHLAB/KNoTE)의 rawdata에 수집된 위키문헌 『무정』 7개 파일(1,977문단)을 씀. 수집 시점의 위키문헌 판 번호는 그 파일에 기록되어 있지 않음.</note>
+        </bibl>
+        <bibl type="reference" xml:lang="ko">
+          <title level="m">무정</title>
+          <author>이광수</author>
+          <title level="j">매일신보</title>
+          <date when="1917">1917</date>
+          <idno type="Wikidata">Q12595612</idno>
+          <idno type="encykorea">E0019237</idno>
+          <ref target="https://encykorea.aks.ac.kr/Article/E0019237">한국민족문화대백과사전 「무정」</ref>
+          <note>1917년 『매일신보』에 126회 연재(한국민족문화대백과사전). 연재 기간은 1917년 1월 1일–6월 14일로 알려져 있음. 작가·작품 식별자(ISNI, Wikidata, 민백 ID)는 KNoTE 저장소 code/작품목록.csv에서 가져옴.</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>수강생 13개 구간 TEI(GitHub ByungjunKim/Mujeong, 2026-11-08 기준)를 하나로 합친 검토용 통합본. ID는 '공통 ID(제안)'를 따르고, 정해지지 않은 것은 'S구간시작_원래ID'로 임시 표기.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>61–70장: 본문에 섞여 들어온 장 번호 표시와 곧은 큰따옴표를 지우고 장 div를 복원. 111–120장 앞 6문단(110장과 중복)은 101–110장 쪽을 남김. 처음에 div type='part'로 묶었던 구간 중 51–60장은 v0의 수강생 수정에서, 11–20·111–120장은 2026-11-13 위키문헌의 장 경계 대조로 개별 장 div와 head를 복원함.</p>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="said-modes">
+          <category xml:id="S41_thought">
+            <catDesc>실제로 발화하지 않은 인물의 내면적 사고</catDesc>
+          </category>
+          <category xml:id="S41_imagined">
+            <catDesc>가정·상상 속에서 재현된 발화</catDesc>
+          </category>
+          <category xml:id="S41_recalled">
+            <catDesc>서사 현재가 아니라 과거 장면에서 발화된 말</catDesc>
+          </category>
+          <category xml:id="S41_written">
+            <catDesc>문서로 기록된 서간문 영역</catDesc>
+          </category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+    <profileDesc>
+      <creation>
+        <date when="1917">1917</date>
+      </creation>
+      <langUsage>
+        <language ident="ko">한국어</language>
+      </langUsage>
+      <textClass>
+        <keywords scheme="local" xml:lang="ko">
+          <term>근현대 한국문학</term>
+          <term>장편소설</term>
+        </keywords>
+        <keywords scheme="local" xml:lang="en">
+          <term>Modern Korean Literature</term>
+          <term>Novel</term>
+        </keywords>
+      </textClass>
+      <particDesc>
+        <listPerson>
+          <person xml:id="LHS" sex="M" cert="medium">
+            <persName type="main">이형식</persName>
+            <persName>형식</persName>
+            <persName>이선생</persName>
+            <persName>미스터 리</persName>
+            <persName>선생</persName>
+            <persName>선생님</persName>
+            <persName>이형식 씨</persName>
+            <persName>형식이</persName>
+            <persName>형식 씨</persName>
+            <persName>나</persName>
+            <persName>이선생님</persName>
+            <persName>내</persName>
+            <persName>이씨</persName>
+            <note type="source-ids">구간 원 ID: 1-10:LHS, 11-20:HS, 21-30:HSS, 31-40:HS, 41-50:HS, 51-60:HS, 61-70:HS, 71-80:LHS, 81-90:HS, 91-100:LHS, 101-110:LHS, 111-120:HS, 121-126:HS</note>
+            <note type="editorial">주인공, 경성학교 영어 교사. 전문 실행본 ID</note>
+          </person>
+          <person xml:id="PYC" sex="F" cert="medium">
+            <persName type="main">박영채</persName>
+            <persName>영채</persName>
+            <persName>영채 씨</persName>
+            <persName>계집</persName>
+            <persName>기생</persName>
+            <persName>갈보</persName>
+            <persName>계집아이</persName>
+            <persName>처녀</persName>
+            <persName>박선생의 따님</persName>
+            <persName>제</persName>
+            <persName>월향</persName>
+            <persName>계월향</persName>
+            <persName>명채</persName>
+            <note type="source-ids">구간 원 ID: 1-10:PYC, 11-20:YC, 21-30:YC, 31-40:YC, 41-50:YC, 51-60:YC, 61-70:YC, 71-80:PYC, 81-90:YC, 91-100:PYC, 101-110:PYC, 111-120:YS, 121-126:YC</note>
+            <note type="editorial">기명 계월향(월향)</note>
+          </person>
+          <person xml:id="KSH" sex="F" cert="medium">
+            <persName type="main">김선형</persName>
+            <persName>선형</persName>
+            <persName>善馨</persName>
+            <persName>아씨</persName>
+            <persName>내 딸</persName>
+            <persName>처녀</persName>
+            <persName>김장로의 딸 선형</persName>
+            <persName>선형이</persName>
+            <persName>선형은</persName>
+            <persName>선형 씨</persName>
+            <persName>작은아씨</persName>
+            <persName>박선형</persName>
+            <note type="source-ids">구간 원 ID: 1-10:SXH, 11-20:SUNH, 21-30:SH, 31-40:SH, 41-50:SJ, 51-60:SH, 61-70:SX, 71-80:KSH, 81-90:SH, 91-100:KSH, 101-110:KSH, 111-120:SH, 121-126:SJ</note>
+            <note type="editorial">김장로의 딸. 82장 '박선형'은 원문 표기</note>
+          </person>
+          <person xml:id="SWS" sex="M" cert="low">
+            <persName type="main">신우선</persName>
+            <persName>우선</persName>
+            <persName>신주사</persName>
+            <persName>우선이</persName>
+            <persName>우선은</persName>
+            <persName>자네</persName>
+            <persName>그</persName>
+            <persName>자기</persName>
+            <persName>호남자</persName>
+            <persName>신우선이</persName>
+            <note type="source-ids">구간 원 ID: 1-10:SYJ, 31-40:US, 41-50:US, 51-60:US, 71-80:SWS, 81-90:US, 91-100:SWS, 101-110:SWS, 111-120:US, 121-126:US</note>
+            <note type="editorial">전문 실행본 ID. 부사 '우선'과 구별</note>
+          </person>
+          <person xml:id="KBU" sex="F" cert="medium">
+            <persName type="main">김병욱</persName>
+            <persName>병욱</persName>
+            <persName>병옥</persName>
+            <persName>여학생</persName>
+            <persName>형님</persName>
+            <persName>병목</persName>
+            <persName>병욱이</persName>
+            <persName>병욱 언니</persName>
+            <persName>언니</persName>
+            <persName>손녀</persName>
+            <persName>누이</persName>
+            <persName>아씨</persName>
+            <note type="source-ids">구간 원 ID: 81-90:BY, 91-100:KBU, 101-110:BY, 111-120:BH, 121-126:BH</note>
+            <note type="editorial">'병옥'은 원문 오기로 보임(확인 필요)</note>
+          </person>
+          <person xml:id="GWH" sex="F" cert="medium">
+            <persName type="main">계월화</persName>
+            <persName type="alias">계 월화</persName>
+            <persName>월화</persName>
+            <persName>솔이</persName>
+            <note type="source-ids">구간 원 ID: 31-40:WH, 31-40:SI, 41-50:WH, 51-60:YC(월화 부분), 81-90:WH, 91-100:GWH, 121-126:WH</note>
+            <note type="editorial">평양 기생, 영채의 언니뻘. 51–60 YC에 섞여 있던 '계월화·월화'를 GWH로 옮김(51·57·60장)</note>
+          </person>
+          <person xml:id="KGH" sex="M" cert="medium">
+            <persName type="main">김장로</persName>
+            <persName>김광현</persName>
+            <persName>장로</persName>
+            <persName>김장로의</persName>
+            <persName>노형</persName>
+            <persName>김장로는</persName>
+            <persName>아버지</persName>
+            <persName>부친</persName>
+            <persName>장인</persName>
+            <persName>김 장로</persName>
+            <note type="source-ids">구간 원 ID: 1-10:KGH, 11-20:KIMJ, 21-30:KJR, 31-40:KJL, 41-50:KJ, 51-60:KJR, 71-80:KJL, 81-90:KJ, 91-100:KJL, 101-110:KJL, 121-126:KJ</note>
+            <note type="editorial">본명 김광현(金光鉉, 2장의 문패). 11주차 회의 결정으로 ID를 KJH에서 KGH로 바꿈.</note>
+          </person>
+          <person xml:id="BMS" sex="M" cert="medium">
+            <persName type="main">배명식</persName>
+            <persName type="alias">명식</persName>
+            <persName>배학감</persName>
+            <persName>학감</persName>
+            <persName>배명식 씨</persName>
+            <persName>그</persName>
+            <persName>자기</persName>
+            <persName>배</persName>
+            <persName>배학감이</persName>
+            <persName>배학감은</persName>
+            <note type="source-ids">구간 원 ID: 11-20:BAE, 21-30:BMS, 31-40:BMS, 41-50:BM, 61-70:BH, 71-80:BHG, 121-126:BAE</note>
+            <note type="editorial">경성학교 학감</note>
+          </person>
+          <person xml:id="GH" sex="F" cert="medium">
+            <persName type="main">계향</persName>
+            <persName>계향이</persName>
+            <persName type="alias">혜경</persName>
+            <note type="source-ids">구간 원 ID: 51-60:KH, 61-70:GH, 121-126:GYEHANG</note>
+            <note type="editorial">평양 칠성문 밖에서 만난 기생 아이</note>
+          </person>
+          <person xml:id="GH_FATHER" sex="M" cert="low">
+            <persName type="main">계향의 아버지</persName>
+            <note type="editorial">63장에서 계향의 아버지로 언급되나 신원은 밝혀지지 않음.</note>
+          </person>
+          <person xml:id="YNP" sex="F" cert="medium">
+            <persName type="main">영채의 노파</persName>
+            <persName>노파(영채의 집)</persName>
+            <persName>영채의 집 노파</persName>
+            <persName>어머니</persName>
+            <persName>영채의 ‘어머니’</persName>
+            <persName>노파</persName>
+            <note type="source-ids">구간 원 ID: 31-40:NP, 41-50:YNP, 91-100:NP, 121-126:YNP, 81-90:NOPA(문맥별 분리)</note>
+            <note type="editorial">영채를 기른 기생 어미. 48장에서 전날 형식의 방문을 회상하고 직접 언급하므로 36장의 노파(구간 원 ID: 31-40:NP)와 동일 인물로 통합함.</note>
+          </person>
+          <person xml:id="KBG" sex="M" cert="medium">
+            <persName type="main">김병국</persName>
+            <persName>병국</persName>
+            <persName>병국이</persName>
+            <persName>오빠</persName>
+            <persName>형</persName>
+            <persName>황주 김병국</persName>
+            <note type="source-ids">구간 원 ID: 91-100:KBG, 101-110:BG, 121-126:KIM_BG</note>
+            <note type="editorial">병욱의 오빠</note>
+          </person>
+          <person xml:id="PJS" sex="M" cert="medium">
+            <persName type="main">박진사</persName>
+            <persName>박선생</persName>
+            <persName>진사</persName>
+            <persName>아버님</persName>
+            <persName>부친</persName>
+            <persName>은사</persName>
+            <persName>내 선생님</persName>
+            <persName>그 아버지</persName>
+            <persName>아버지</persName>
+            <persName>박선생님</persName>
+            <persName>박교장</persName>
+            <persName>박응진</persName>
+            <persName>응진</persName>
+            <persName>영채의 아버지</persName>
+            <persName>영채의 부친</persName>
+            <note type="source-ids">구간 원 ID: 1-10:PJS, 11-20:PARK, 21-30:PARK, 41-50:PS, 51-60:PJS, 61-70:PJ, 1-10:PES, 21-30:YEONGCHAE_F, 31-40:YC-FATHER, 101-110:YCF, 81-90:YC_FATHER</note>
+            <note type="editorial">영채의 부친. 11주차 회의 결정으로 박응진(PES) · 영채의 아버지(YC_FATHER)를 한 사람으로 합침.</note>
+          </person>
+          <person xml:id="HMS" sex="M" cert="medium">
+            <persName type="main">한목사</persName>
+            <persName>목사</persName>
+            <persName>이목사</persName>
+            <persName>목사는</persName>
+            <persName>목사가</persName>
+            <note type="source-ids">구간 원 ID: 71-80:HMS, 81-90:MOK</note>
+          </person>
+          <person xml:id="LHK" sex="M" cert="medium">
+            <persName type="main">이희경</persName>
+            <persName>희경</persName>
+            <persName>희경군</persName>
+            <persName>이희경이</persName>
+            <persName>희경 군</persName>
+            <persName>희경이</persName>
+            <persName>희경은</persName>
+            <persName>이희경 군</persName>
+            <note type="source-ids">구간 원 ID: 11-20:HUI, 21-30:HHK, 31-40:HK, 51-60:HG, 61-70:HH, 71-80:LHK, 101-110:LHK, 111-120:HH, 121-126:HEEKYUNG</note>
+            <note type="editorial">경성학교 학생</note>
+          </person>
+          <person xml:id="KJY" sex="M" cert="medium">
+            <persName type="main">김종렬</persName>
+            <persName>종렬</persName>
+            <persName>종렬군</persName>
+            <persName>검은 나폴레옹</persName>
+            <persName>검나</persName>
+            <persName>종렬 군</persName>
+            <persName>김군</persName>
+            <persName>김종렬이</persName>
+            <persName>김종렬은</persName>
+            <persName>김종렬 군</persName>
+            <note type="source-ids">구간 원 ID: 11-20:JONG, 21-30:JRY, 71-80:KJY, 121-126:JONGRYUL</note>
+            <note type="editorial">경성학교 학생</note>
+          </person>
+          <person xml:id="YSA" sex="F" cert="medium">
+            <persName type="main">윤순애</persName>
+            <persName>순애</persName>
+            <persName>이애</persName>
+            <persName>박순애</persName>
+            <persName>순애야</persName>
+            <persName>순애는</persName>
+            <persName>얘 순애야</persName>
+            <note type="source-ids">구간 원 ID: 1-10:YSA, 11-20:SUN, 21-30:SA, 31-40:SA, 41-50:SA, 71-80:PSA, 81-90:SA, 91-100:YSA, 101-110:PSA</note>
+            <note type="editorial">선형의 동무. 71–80·101–110은 '박순애'로 등록 → 성 확인 필요</note>
+          </person>
+          <person xml:id="HNP" sex="F" cert="medium">
+            <persName type="main">형식의 하숙집 노파</persName>
+            <persName>노파(형식의 서울 하숙집)</persName>
+            <persName>형식의 하숙집 주인 노파</persName>
+            <persName>주인 노파</persName>
+            <persName>형식의 주인 노파</persName>
+            <persName>형식의 주인 하고 있던 노파</persName>
+            <persName>노파</persName>
+            <note type="source-ids">구간 원 ID: 41-50:HNP, 91-100:HNP, 121-126:HNP, 81-90:NOPA(문맥별 분리)</note>
+            <note type="editorial">명시적으로 '형식의 하숙집'이라 적힌 것만 자동으로 묶음</note>
+          </person>
+          <person xml:id="KHS" sex="M" cert="medium">
+            <persName type="main">김현수</persName>
+            <persName>현수</persName>
+            <persName>김윤수의 아들</persName>
+            <note type="source-ids">구간 원 ID: 31-40:KHS, 41-50:KH, 51-60:KHS</note>
+            <note type="editorial">김윤수의 아들</note>
+          </person>
+          <person xml:id="KGH_W" sex="F" cert="medium">
+            <persName type="main">김장로의 부인</persName>
+            <persName>장로의 부인</persName>
+            <persName>부인</persName>
+            <persName>김장로 부인</persName>
+            <persName>마님</persName>
+            <persName>부인은</persName>
+            <persName>부인이</persName>
+            <persName>어머님</persName>
+            <persName>모친</persName>
+            <persName>김 장로의 부인</persName>
+            <persName>춘향</persName>
+            <persName>어머니</persName>
+            <note type="source-ids">구간 원 ID: 21-30:KJB, 71-80:KWB, 81-90:KB, 91-100:KJW, 101-110:KWB, 121-126:KJ_W</note>
+          </person>
+          <person xml:id="KBG_W" sex="F" cert="medium">
+            <persName type="main">김병국의 부인</persName>
+            <persName>김병국의 처</persName>
+            <persName>병국의 부인</persName>
+            <persName>형수</persName>
+            <note type="source-ids">구간 원 ID: 91-100:BUHN, 101-110:BGW, 121-126:KIM_BG_WIFE</note>
+          </person>
+          <person xml:id="KBU_M" sex="F" cert="medium">
+            <persName type="main">병욱의 모친</persName>
+            <persName>병욱의 어머니</persName>
+            <persName>모친</persName>
+            <persName>자친</persName>
+            <persName>어머님</persName>
+            <persName>김병욱의 모친</persName>
+            <note type="source-ids">구간 원 ID: 81-90:BY_MO, 91-100:BUM</note>
+          </person>
+          <person xml:id="KBU_F" sex="M" cert="medium">
+            <persName type="main">병욱의 부친</persName>
+            <persName>병욱의 아버지</persName>
+            <persName>부친</persName>
+            <persName>아버지</persName>
+            <persName>김병욱의 부친</persName>
+            <note type="source-ids">구간 원 ID: 81-90:BY_FA, 91-100:BUF</note>
+          </person>
+          <person xml:id="HSM" cert="medium">
+            <persName type="main">함상모</persName>
+            <persName>함교장</persName>
+            <note type="source-ids">구간 원 ID: 31-40:HSM</note>
+          </person>
+          <person xml:id="KUR" sex="M" cert="medium">
+            <persName type="main">김운룡</persName>
+            <persName>김운룡(金雲龍)</persName>
+            <persName>그 사람</persName>
+            <persName>이 어른</persName>
+            <persName>은인</persName>
+            <persName>큰 은인</persName>
+            <note type="source-ids">구간 원 ID: 11-20:KUR</note>
+          </person>
+          <person xml:id="YC_BROTHERS" sex="M" cert="medium">
+            <persName type="main">영채의 두 오라비</persName>
+            <persName>영채의 오라비</persName>
+            <persName>두 오라비</persName>
+            <persName>오라버니</persName>
+            <persName>형제</persName>
+            <persName>두 오라버니</persName>
+            <persName>영채의 오라버니</persName>
+            <persName>오라버니네</persName>
+            <persName>형들</persName>
+            <note type="source-ids">구간 원 ID: 11-20:YC_B1, 21-30:YEONGCHAE_B</note>
+          </person>
+          <person xml:id="KUR_W" sex="F" cert="medium">
+            <persName type="main">김운룡의 부인</persName>
+            <persName>부인</persName>
+            <persName>어여쁜 젊은 부인</persName>
+            <persName>본래 기생</persName>
+            <note type="source-ids">구간 원 ID: 11-20:KUR_W</note>
+          </person>
+          <person xml:id="KNJ" sex="M" cert="medium">
+            <persName type="main">김남작</persName>
+            <persName>경성학교주 김남작</persName>
+            <persName>교주</persName>
+            <persName>교주 각하</persName>
+            <persName>교주 댁</persName>
+            <note type="source-ids">구간 원 ID: 11-20:KIMN, 21-30:KJN, 31-40:KNJ</note>
+            <note type="editorial">경성학교 교주</note>
+          </person>
+          <person xml:id="KBU_GM" sex="F" cert="medium">
+            <persName type="main">병욱의 조모</persName>
+            <persName>조모</persName>
+            <persName>어머님</persName>
+            <persName>김병욱의 조모</persName>
+            <persName>김병국의 조모</persName>
+            <note type="source-ids">구간 원 ID: 81-90:BY_GM, 91-100:BUGM, 121-126:KIM_BG_GRANDMOTHER</note>
+          </person>
+          <person xml:id="KY" sex="F" cert="medium">
+            <persName type="main">경애</persName>
+            <persName>경애 씨</persName>
+            <note type="source-ids">구간 원 ID: 101-110:KY</note>
+          </person>
+          <person xml:id="TNP" cert="medium">
+            <persName type="main">동경 주인 노파</persName>
+            <persName>동경의 주인 노파</persName>
+            <note type="source-ids">구간 원 ID: 41-50:JNP</note>
+          </person>
+          <person xml:id="SWS_W" sex="F" cert="low">
+            <persName type="main">신우선의 아내</persName>
+            <note type="source-ids">구간 원 ID: 101-110:SWSW</note>
+          </person>
+          <person xml:id="KYS" sex="M" cert="medium">
+            <persName type="main">김윤수</persName>
+            <note type="source-ids">구간 원 ID: 31-40:KYS, 41-50:KY</note>
+          </person>
+          <personGrp xml:id="STU" cert="low">
+            <persName type="main">경성학교 사년급 학생들</persName>
+            <note type="source-ids">구간 원 ID: 71-80:STU</note>
+          </personGrp>
+          <person xml:id="NO" cert="medium">
+            <persName type="main">칠성문 밖 노인</persName>
+            <note type="source-ids">구간 원 ID: 61-70:NO</note>
+          </person>
+          <personGrp xml:id="STUDENTS32" cert="low">
+            <persName type="main">STUDENTS32</persName>
+            <note type="source-ids">구간 원 ID: 31-40:STUDENTS32</note>
+          </personGrp>
+          <person xml:id="POLICE_CHIEF_122" sex="M" cert="low">
+            <persName type="main">서장</persName>
+            <note type="source-ids">구간 원 ID: 121-126:CHIEF</note>
+            <note type="editorial">제122~123장에 등장하는 경찰서장. 수재 구호 음악회 개최를 지원하고 모금액을 전달받은 인물이다. 실명과 정확한 소속 기관은 확인되지 않았다. ID의 122는 해당 인물의 최초 확인 장 번호이며, 기존 통합 임시 ID는 S121_CHIEF이다.</note>
+          </person>
+          <personGrp xml:id="STUDENTS33" cert="low">
+            <persName type="main">STUDENTS33</persName>
+            <note type="source-ids">구간 원 ID: 31-40:STUDENTS33</note>
+          </personGrp>
+          <person xml:id="FR" cert="medium">
+            <persName type="main">자행거 탄 사람</persName>
+            <note type="source-ids">구간 원 ID: 61-70:FR</note>
+          </person>
+          <person xml:id="S41_YG" sex="M" cert="low">
+            <persName type="main">영감쟁이</persName>
+            <note type="source-ids">구간 원 ID: 41-50:YG</note>
+          </person>
+          <person xml:id="BUYONG" sex="F" cert="medium">
+            <persName type="main">부용</persName>
+            <persName>평양 명기 부용</persName>
+            <persName>부인</persName>
+            <persName>마님</persName>
+            <persName>어머니</persName>
+            <persName>모친</persName>
+            <note type="source-ids">구간 원 ID: 1-10:BUYONG</note>
+          </person>
+          <person xml:id="LYRIC_STUDENT" cert="medium">
+            <persName type="main">청류벽에서 두 번째 노래를 부르는 학생</persName>
+            <note type="source-ids">구간 원 ID: 31-40:LYRIC-STUDENT</note>
+          </person>
+          <personGrp xml:id="AUDIENCE33" cert="medium">
+            <persName type="main">AUDIENCE33</persName>
+            <note type="source-ids">구간 원 ID: 31-40:AUDIENCE33</note>
+          </personGrp>
+          <person xml:id="S11_GAMSU" sex="M" cert="low">
+            <persName type="main">간수</persName>
+            <persName>순검</persName>
+            <persName>그 간수</persName>
+            <persName>수염 많이 난 간수</persName>
+            <note type="source-ids">구간 원 ID: 11-20:GAMSU</note>
+          </person>
+          <person xml:id="KUR_SIS" sex="F" cert="medium">
+            <persName type="main">김운룡의 누이</persName>
+            <persName>처녀</persName>
+            <persName>그 처녀</persName>
+            <note type="source-ids">구간 원 ID: 11-20:KUR_SIS</note>
+          </person>
+          <person xml:id="TEACHER4" cert="medium">
+            <persName type="main">정직하여 보이는 교사</persName>
+            <note type="source-ids">구간 원 ID: 21-30:TEACHER4</note>
+          </person>
+          <person xml:id="AM" cert="medium">
+            <persName type="main">영채 집 어멈</persName>
+            <note type="source-ids">구간 원 ID: 41-50:AM</note>
+          </person>
+          <person xml:id="MANGONIM" sex="F" cert="medium">
+            <persName type="main">맏오라버니댁</persName>
+            <persName>맏오라버니댁이</persName>
+            <persName>오라버니댁</persName>
+            <persName>그 어머니</persName>
+            <note type="source-ids">구간 원 ID: 1-10:MANGONIM</note>
+          </person>
+          <person xml:id="S21_TEACHERS" cert="low">
+            <persName type="main">교원들</persName>
+            <note type="source-ids">구간 원 ID: 21-30:TEACHERS</note>
+          </person>
+          <person xml:id="TEACHER2" cert="medium">
+            <persName type="main">월향의 말을 하던 교사</persName>
+            <note type="source-ids">구간 원 ID: 21-30:TEACHER2</note>
+          </person>
+          <person xml:id="S21_UNKNOWN_TEACHER" cert="low">
+            <persName type="main">교사</persName>
+            <note type="source-ids">구간 원 ID: 21-30:UNKNOWN_TEACHER</note>
+          </person>
+          <person xml:id="CM" cert="medium">
+            <persName type="main">형식의 종매</persName>
+            <note type="source-ids">구간 원 ID: 61-70:CM</note>
+          </person>
+          <person xml:id="S51_POLICE1" cert="low">
+            <persName type="main">순사</persName>
+            <note type="source-ids">구간 원 ID: 51-60:POLICE1</note>
+          </person>
+          <person xml:id="TEA" sex="U" cert="medium">
+            <persName type="main">경성학교 교원 일동</persName>
+            <persName>교원 일동</persName>
+            <persName>여러 교사들</persName>
+            <persName>다른 교사들</persName>
+            <persName>어떤 교원</persName>
+            <note type="source-ids">구간 원 ID: 11-20:TEA</note>
+          </person>
+          <person xml:id="TEACHER5" cert="medium">
+            <persName type="main">카이젤 수염 있는 교사</persName>
+            <note type="source-ids">구간 원 ID: 21-30:TEACHER5</note>
+          </person>
+          <person xml:id="DETECTIVE" cert="medium">
+            <persName type="main">종로경찰서 형사</persName>
+            <note type="source-ids">구간 원 ID: 31-40:DETECTIVE</note>
+          </person>
+          <person xml:id="KYS_SON" cert="medium">
+            <persName type="main">김윤수의 맏아들</persName>
+            <persName>김윤수의 아들</persName>
+            <note type="source-ids">구간 원 ID: 31-40:KYS_SON, 41-50:KY_SON</note>
+            <note type="editorial">제31~34장에서 '김윤수의 맏아들', 제41장에서 '김윤수의 아들'로 지칭되는 인물은 문맥을 근거로 동일인물로 추정하여 KYS_SON으로 통합하였다. 두 지칭의 차이는 원문대로 보존한다. 김현수(KHS)와의 동일성은 미확정이다.</note>
+         </person>
+          <person xml:id="MOTH" cert="medium">
+            <persName type="main">계향의 어머니</persName>
+            <note type="source-ids">구간 원 ID: 61-70:MOTH</note>
+          </person>
+          <person xml:id="S21_KYOJANG" sex="M" cert="low">
+            <persName type="main">교장</persName>
+            <persName>교장어른</persName>
+            <persName>교장 댁</persName>
+            <note type="source-ids">구간 원 ID: 21-30:KYOJANG</note>
+          </person>
+          <person xml:id="GIRL" sex="F" cert="medium">
+            <persName type="main">옛날 처녀</persName>
+            <persName>어떤 처녀</persName>
+            <note type="source-ids">구간 원 ID: 11-20:GIRL</note>
+          </person>
+          <person xml:id="DOCTOR_121" sex="M" cert="low">
+            <persName type="main">의사</persName>
+            <persName>의원</persName>
+            <note type="source-ids">구간 원 ID: 121-126:DOCTOR</note>
+            <note type="editorial">제121장에서 형식이 불러와 수재 가족을 진찰한 의사. 원문의 '의사'와 '의원'은 동일한 진료 장면에서 같은 인물을 가리킨다. 실명과 소속 기관은 확인되지 않았다. ID의 121은 해당 인물의 최초 확인 장 번호이며, 기존 통합 임시 ID는 S121_DOCTOR이다.</note>
+          </person>
+          <person xml:id="S1_GYEJIPAI" sex="F" cert="low">
+            <persName type="main">계집아이</persName>
+            <persName>예쁜 계집아이</persName>
+            <note type="source-ids">구간 원 ID: 1-10:GYEJIPAI</note>
+          </person>
+          <person xml:id="S1_SAESEOBANG" sex="M" cert="low">
+            <persName type="main">새서방</persName>
+            <persName>새서방님</persName>
+            <persName>외오촌 조카</persName>
+            <note type="source-ids">구간 원 ID: 1-10:SAESEOBANG</note>
+          </person>
+          <person xml:id="CZ" cert="medium">
+            <persName type="main">형식의 족제</persName>
+            <note type="source-ids">구간 원 ID: 61-70:CZ</note>
+          </person>
+          <person xml:id="S1_OESUKMO" sex="F" cert="low">
+            <persName type="main">외숙모</persName>
+            <persName>외숙모님</persName>
+            <note type="source-ids">구간 원 ID: 1-10:OESUKMO</note>
+          </person>
+          <person xml:id="S31_MOTHER" cert="low">
+            <persName type="main">계월화의 기생 어미</persName>
+            <note type="source-ids">구간 원 ID: 31-40:MOTHER</note>
+          </person>
+          <person xml:id="S41_DG" sex="M" cert="low">
+            <persName type="main">대감</persName>
+            <note type="source-ids">구간 원 ID: 41-50:DG</note>
+          </person>
+          <person xml:id="S61_AI" cert="low">
+            <persName type="main">사내아이</persName>
+            <note type="source-ids">구간 원 ID: 61-70:AI</note>
+          </person>
+          <person xml:id="S66_POOR_MOTHER" cert="low">
+            <persName type="main">가난한 어머니</persName>
+            <note type="editorial">66장에서 형식이 상상하는 장면의 인물</note>
+          </person>
+          <person xml:id="S66_SICK_CHILD" cert="low">
+            <persName type="main">앓는 어린아이</persName>
+            <note type="editorial">66장에서 형식이 상상하는 장면의 인물</note>
+          </person>
+          <personGrp xml:id="S66_CHILDREN" cert="low">
+            <persName type="main">아이들</persName>
+            <note type="editorial">66장에서 가난한 어머니가 잠들여 놓은 아이들</note>
+          </personGrp>
+          <person xml:id="BY_YOUNGER" sex="M" cert="medium">
+            <persName type="main">병욱의 남동생</persName>
+            <persName>제동생</persName>
+            <persName>소년</persName>
+            <note type="source-ids">구간 원 ID: 81-90:BY_YOUNGER</note>
+          </person>
+          <person xml:id="CH" sex="M" cert="medium">
+            <persName type="main">천문학 선생</persName>
+            <note type="source-ids">구간 원 ID: 41-50:CH</note>
+          </person>
+          <person xml:id="FRIEND" sex="M" cert="medium">
+            <persName type="main">형식의 친구</persName>
+            <persName>어떤 친구</persName>
+            <persName>그 친구</persName>
+            <note type="source-ids">구간 원 ID: 11-20:FRIEND</note>
+          </person>
+          <personGrp xml:id="GISAENG31" cert="medium">
+            <persName type="main">GISAENG31</persName>
+            <note type="source-ids">구간 원 ID: 31-40:GISAENG31</note>
+          </personGrp>
+          <person xml:id="GYE" sex="M" cert="medium">
+            <persName type="main">김계도</persName>
+            <note type="source-ids">구간 원 ID: 11-20:GYE</note>
+          </person>
+          <person xml:id="HONGGMO" sex="M" cert="medium">
+            <persName type="main">홍모</persName>
+            <persName>홍모와</persName>
+            <persName>제일 나 많은 홍모</persName>
+            <note type="source-ids">구간 원 ID: 1-10:HONGGMO</note>
+          </person>
+          <person xml:id="JPS" cert="medium">
+            <persName type="main">재판소 서기</persName>
+            <note type="source-ids">구간 원 ID: 91-100:JPS</note>
+          </person>
+          <person xml:id="NEIGHBORWOMAN" cert="medium">
+            <persName type="main">이웃에 사는 계집</persName>
+            <note type="source-ids">구간 원 ID: 1-10:NEIGHBORWOMAN</note>
+          </person>
+          <personGrp xml:id="PARTY_MEN31" cert="medium">
+            <persName type="main">PARTY-MEN31</persName>
+            <note type="source-ids">구간 원 ID: 31-40:PARTY-MEN31</note>
+          </personGrp>
+          <person xml:id="S11_GISAENG" sex="F" cert="low">
+            <persName type="main">기생들</persName>
+            <persName>놀러 오는 기생들</persName>
+            <note type="source-ids">구간 원 ID: 11-20:GISAENG</note>
+          </person>
+          <person xml:id="S21_TEACHER6" cert="low">
+            <persName type="main">한 교사</persName>
+            <note type="source-ids">구간 원 ID: 21-30:TEACHER6</note>
+          </person>
+          <person xml:id="S51_UNKNOWN" cert="low">
+            <persName type="main">미상</persName>
+            <note type="source-ids">구간 원 ID: 51-60:UNKNOWN</note>
+          </person>
+          <person xml:id="STU3" sex="M" cert="low">
+            <persName type="main">심술 사나운 학생들</persName>
+            <persName>삼사년급 심술 사납고 장난 잘하는 학생들</persName>
+            <note type="source-ids">구간 원 ID: 11-20:STU3</note>
+          </person>
+          <person xml:id="STU4" sex="U" cert="low">
+            <persName type="main">전반 학생</persName>
+            <persName>학생 전체</persName>
+            <note type="source-ids">구간 원 ID: 11-20:STU4</note>
+          </person>
+          <personGrp xml:id="SUITORS31" cert="low">
+            <persName type="main">SUITORS31</persName>
+            <note type="source-ids">구간 원 ID: 31-40:SUITORS31</note>
+          </personGrp>
+          <person xml:id="UNK" cert="medium">
+            <persName type="main">차장 및 익명의 손님들</persName>
+            <note type="source-ids">구간 원 ID: 111-120:UNK</note>
+          </person>
+          <person xml:id="UNKNOWN169" cert="medium">
+            <persName type="main">수염 많이 나고 얼굴 투돔투돔한 사람</persName>
+            <note type="source-ids">구간 원 ID: 1-10:UNKNOWN169</note>
+          </person>
+          <personGrp xml:id="VISITORS38" cert="medium">
+            <persName type="main">VISITORS38</persName>
+            <note type="source-ids">구간 원 ID: 31-40:VISITORS38</note>
+          </personGrp>
+          <personGrp xml:id="GISAENG_PARTY31" cert="medium">
+            <persName type="main">GISAENG-PARTY31</persName>
+            <note type="source-ids">구간 원 ID: 31-40:GISAENG-PARTY31</note>
+          </personGrp>
+          <person xml:id="S11_TEA1" sex="M" cert="low">
+            <persName type="main">어떤 교사</persName>
+            <persName>어떤 사람</persName>
+            <persName>같이 경성학교의 교사로 있는 어떤 사람</persName>
+            <note type="source-ids">구간 원 ID: 11-20:TEA1</note>
+          </person>
+          <person xml:id="S31_CJ" cert="low">
+            <persName type="main">37장 동대문행 전차 차장</persName>
+            <note type="source-ids">구간 원 ID: 31-40:CJ</note>
+          </person>
+          <person xml:id="S31_STUDENT" cert="low">
+            <persName type="main">월화와 영채를 안내한 패성학교 학생</persName>
+            <note type="source-ids">구간 원 ID: 31-40:STUDENT</note>
+          </person>
+          <person xml:id="S41_GF" sex="M" cert="low">
+            <persName type="main">조부</persName>
+            <note type="source-ids">구간 원 ID: 41-50:GF</note>
+          </person>
+          <person xml:id="SERV" sex="F" cert="low">
+            <persName type="main">계집 하인</persName>
+            <persName>계집아이</persName>
+            <persName>계집 하인도</persName>
+            <note type="source-ids">구간 원 ID: 71-80:SERV</note>
+          </person>
+          <person xml:id="STU2" sex="M" cert="low">
+            <persName type="main">어린 학생</persName>
+            <persName>일년급 어린 학생들</persName>
+            <note type="source-ids">구간 원 ID: 11-20:STU2</note>
+          </person>
+          <person xml:id="YAK" sex="M" cert="medium">
+            <persName type="main">숙천의 악한</persName>
+            <persName>어떤 악한</persName>
+            <persName>머리 깎은 사람</persName>
+            <note type="source-ids">구간 원 ID: 11-20:YAK</note>
+          </person>
+          <person xml:id="AKHAN_S1" sex="M" cert="medium">
+            <persName type="main">악한의 맏아들</persName>
+            <persName>맏아들</persName>
+            <note type="source-ids">구간 원 ID: 11-20:AKHAN_S1</note>
+          </person>
+          <person xml:id="AKHAN_W" sex="F" cert="medium">
+            <persName type="main">악한의 아내</persName>
+            <persName>아내</persName>
+            <note type="source-ids">구간 원 ID: 11-20:AKHAN_W</note>
+          </person>
+          <person xml:id="CHILDREN169" cert="medium">
+            <persName type="main">장난꾼 아이들</persName>
+            <note type="source-ids">구간 원 ID: 1-10:CHILDREN169</note>
+          </person>
+          <person xml:id="GR" cert="medium">
+            <persName type="main">그림 잘 그리는 사람</persName>
+            <note type="source-ids">구간 원 ID: 61-70:GR</note>
+          </person>
+          <person xml:id="MGS" sex="M" cert="medium">
+            <persName type="main">민감사</persName>
+            <note type="source-ids">구간 원 ID: 41-50:MS</note>
+            <note type="editorial">민감사의 대표 ID를 기존 MS에서 MGS로 변경하였다. 성씨와 관직명을 반영한 표기이다.</note>
+         </person>
+          <personGrp xml:id="NUNS37" cert="medium">
+            <persName type="main">NUNS37</persName>
+            <note type="source-ids">구간 원 ID: 31-40:NUNS37</note>
+          </personGrp>
+          <person xml:id="OLD_BUDDHA" sex="M" cert="medium">
+            <persName type="main">돌부처 노인</persName>
+            <persName>돌부처</persName>
+            <persName>그 노인</persName>
+            <persName>노인</persName>
+            <note type="source-ids">구간 원 ID: 121-126:OLD_BUDDHA</note>
+          </person>
+          <person xml:id="S101_YEOKBU" cert="low">
+            <persName type="main">역부</persName>
+            <note type="source-ids">구간 원 ID: 101-110:YEOKBU</note>
+          </person>
+          <person xml:id="S1_GOMO" sex="F" cert="low">
+            <persName type="main">고모</persName>
+            <persName>고모님</persName>
+            <persName>영변 고모님</persName>
+            <note type="source-ids">구간 원 ID: 1-10:GOMO</note>
+          </person>
+          <person xml:id="S1_OMONIM" sex="F" cert="low">
+            <persName type="main">어멈</persName>
+            <persName>어멈의</persName>
+            <note type="source-ids">구간 원 ID: 1-10:OMONIM</note>
+          </person>
+          <person xml:id="S41_MG" sex="M" cert="low">
+            <persName type="main">문객</persName>
+            <note type="source-ids">구간 원 ID: 41-50:MG</note>
+          </person>
+          <person xml:id="S61_BOIN" cert="low">
+            <persName type="main">부인</persName>
+            <note type="source-ids">구간 원 ID: 61-70:BOIN</note>
+          </person>
+          <person xml:id="SCHOOL_HEAD" sex="M" cert="low">
+            <persName type="main">대성학교장</persName>
+            <note type="source-ids">구간 원 ID: 121-126:SCHOOL_HEAD</note>
+          </person>
+          <person xml:id="SI" cert="low">
+            <persName type="main">형식의 친누이</persName>
+            <note type="source-ids">구간 원 ID: 61-70:SI</note>
+          </person>
+          <person xml:id="TEACHER3" cert="medium">
+            <persName type="main">셋째 교원</persName>
+            <note type="source-ids">구간 원 ID: 21-30:TEACHER3</note>
+          </person>
+          <person xml:id="TEACHER7" cert="medium">
+            <persName type="main">지금껏 듣기만 하던 이</persName>
+            <note type="source-ids">구간 원 ID: 21-30:TEACHER7</note>
+          </person>
+          <personGrp xml:id="US_FRIENDS38" cert="medium">
+            <persName type="main">US-FRIENDS38</persName>
+            <note type="source-ids">구간 원 ID: 31-40:US-FRIENDS38</note>
+          </personGrp>
+          <person xml:id="VOICE36" cert="medium">
+            <persName type="main">거리에서 노래하는 익명 화자</persName>
+            <note type="source-ids">구간 원 ID: 31-40:VOICE36</note>
+          </person>
+          <person xml:id="YOON" sex="M" cert="medium">
+            <persName type="main">윤선생</persName>
+            <persName>윤선생님</persName>
+            <persName>윤교감</persName>
+            <note type="source-ids">구간 원 ID: 21-30:YOON</note>
+          </person>
+          <person xml:id="YUA" sex="M" cert="medium">
+            <persName type="main">유야랑</persName>
+            <persName>유야랑(遊冶郞)</persName>
+            <persName>어떤 키 큰 남자</persName>
+            <note type="source-ids">구간 원 ID: 11-20:YUA</note>
+          </person>
+          <person xml:id="AKHAN_S2" sex="M" cert="medium">
+            <persName type="main">악한의 둘째아들</persName>
+            <persName>둘째아들</persName>
+            <persName>더벅머리</persName>
+            <note type="source-ids">구간 원 ID: 11-20:AKHAN_S2</note>
+          </person>
+          <personGrp xml:id="CARRIERS34" cert="medium">
+            <persName type="main">CARRIERS34</persName>
+            <note type="source-ids">구간 원 ID: 31-40:CARRIERS34</note>
+          </personGrp>
+          <person xml:id="CG" cert="medium">
+            <persName type="main">늙은 총각</persName>
+            <note type="source-ids">구간 원 ID: 31-40:CG</note>
+          </person>
+          <person xml:id="GEUM" sex="M" cert="medium">
+            <persName type="main">금점꾼</persName>
+            <note type="source-ids">구간 원 ID: 11-20:GEUM</note>
+          </person>
+          <person xml:id="HUNJANG169" cert="medium">
+            <persName type="main">서당 훈장 같은 이</persName>
+            <note type="source-ids">구간 원 ID: 1-10:HUNJANG169</note>
+          </person>
+          <person xml:id="JO" cert="medium">
+            <persName type="main">형식의 종조부</persName>
+            <note type="source-ids">구간 원 ID: 61-70:JO</note>
+          </person>
+          <person xml:id="JP" cert="medium">
+            <persName type="main">어떤 일본 부인</persName>
+            <note type="source-ids">구간 원 ID: 61-70:JP</note>
+          </person>
+          <person xml:id="SOLI">
+            <persName type="main">솔이</persName>
+            <persName type="alias">솔이〔松伊〕</persName>
+          </person>
+          <person xml:id="LYRIC_SOL" cert="medium">
+            <persName type="main">시조의 일인칭 화자</persName>
+            <note type="source-ids">구간 원 ID: 31-40:LYRIC-SOL</note>
+          </person>
+          <person xml:id="LYRIC_STREET" cert="medium">
+            <persName type="main">거리 노래의 일인칭 화자</persName>
+            <note type="source-ids">구간 원 ID: 31-40:LYRIC-STREET</note>
+          </person>
+          <person xml:id="MGS_SON" cert="medium">
+            <persName type="main">민감사의 아들</persName>
+            <note type="source-ids">구간 원 ID: 41-50:MS_SON</note>
+            <note type="editorial">민감사의 아들로서 민감사(MGS)와 구별되는 인물이다. 부친의 ID 변경에 따라 기존 MS_SON을 MGS_SON으로 변경하였다.</note>
+         </person>
+          <person xml:id="NBR_W" cert="medium">
+            <persName type="main">건넛집 아씨</persName>
+            <note type="source-ids">구간 원 ID: 41-50:NBR_W</note>
+          </person>
+          <person xml:id="POLICE2" cert="medium">
+            <persName type="main">다른 순사</persName>
+            <note type="source-ids">구간 원 ID: 51-60:POLICE2</note>
+          </person>
+          <person xml:id="S1_JEONCHEO" cert="low">
+            <persName type="main">전처</persName>
+            <note type="source-ids">구간 원 ID: 1-10:JEONCHEO</note>
+          </person>
+          <person xml:id="S31_MAN" cert="low">
+            <persName type="main">월향의 집에서 질문한 남자</persName>
+            <note type="source-ids">구간 원 ID: 31-40:MAN</note>
+          </person>
+          <person xml:id="S41_DW1" cert="low">
+            <persName type="main">어떤 여자</persName>
+            <note type="source-ids">구간 원 ID: 41-50:DW1</note>
+          </person>
+          <person xml:id="S41_SGM" sex="F" cert="low">
+            <persName type="main">서조모</persName>
+            <note type="source-ids">구간 원 ID: 41-50:SGM</note>
+          </person>
+          <person xml:id="TOUBU" cert="medium">
+            <persName type="main">두부 장수</persName>
+            <note type="source-ids">구간 원 ID: 21-30:TOUBU</note>
+            <note type="editorial">사용자 지정에 따라 28장과 78장의 두부 장수를 동일 인물로 처리함. 78장 기존 ID: S78_TOFU_VENDOR.</note>
+          </person>
+          <personGrp xml:id="YC_BROTHERS_2" cert="medium">
+            <persName type="main">YC-BROTHERS</persName>
+            <note type="source-ids">구간 원 ID: 31-40:YC-BROTHERS</note>
+          </personGrp>
+          <person xml:id="YC_GM" sex="F" cert="medium">
+            <persName type="main">영채의 조모</persName>
+            <persName>조모님</persName>
+            <note type="source-ids">구간 원 ID: 11-20:YC_GM</note>
+          </person>
+          <person xml:id="BY_BR" sex="M" cert="medium">
+            <persName type="main">병욱의 오라비</persName>
+            <persName>오라비</persName>
+            <note type="source-ids">구간 원 ID: 81-90:BY_BR</note>
+          </person>
+          <person xml:id="BY_BW" sex="F" cert="medium">
+            <persName type="main">오라범댁</persName>
+            <persName>형수</persName>
+            <note type="source-ids">구간 원 ID: 81-90:BY_BW</note>
+          </person>
+          <person xml:id="FA" cert="medium">
+            <persName type="main">형식의 아버지</persName>
+            <note type="source-ids">구간 원 ID: 61-70:FA</note>
+          </person>
+          <person xml:id="MO" cert="medium">
+            <persName type="main">형식의 어머니</persName>
+            <note type="source-ids">구간 원 ID: 61-70:MO</note>
+          </person>
+          <person xml:id="S101_FTH" sex="M" cert="low">
+            <persName type="main">병욱의 아버지</persName>
+            <persName>아버님</persName>
+            <persName>아버지</persName>
+            <note type="source-ids">구간 원 ID: 101-110:FTH</note>
+          </person>
+          <person xml:id="S101_GM" sex="F" cert="low">
+            <persName type="main">병욱의 할머니</persName>
+            <persName>할머니</persName>
+            <note type="source-ids">구간 원 ID: 101-110:GM</note>
+          </person>
+          <person xml:id="S101_MTH" sex="F" cert="low">
+            <persName type="main">병욱의 어머니</persName>
+            <persName>어머님</persName>
+            <persName>어머니</persName>
+            <note type="source-ids">구간 원 ID: 101-110:MTH</note>
+          </person>
+          <person xml:id="FLOOD_NP" sex="F" cert="medium">
+            <persName type="main">수재 가족의 노파</persName>
+            <persName>노파</persName>
+            <persName>흙 묻은 노파</persName>
+            <note type="source-ids">구간 원 ID: 111-120:NP1, 121-126:FLOOD_OLD</note>
+            <note type="editorial">제120~121장에 연속적으로 등장하는 수재 가족의 노파. 젊은 남자의 어머니이자 임신한 젊은 부인의 시어머니이다. 기존 S111_NP1과 S121_FLOOD_OLD를 통합하였다.</note>
+         </person>
+         <person xml:id="FLOOD_SON" sex="M" cert="medium">
+            <persName type="main">수재 가족의 아들</persName>
+            <persName>젊은 남자</persName>
+            <persName>젊은 사람</persName>
+            <persName>남자</persName>
+            <persName>업은 사람</persName>
+            <note type="source-ids">구간 원 ID: 111-120:YN, 121-126:YOUNG_M</note>
+            <note type="editorial">제120장에서 젊은 남자로 등장하고 제121장에서 노파의 아들로 확인되는 인물. 임신한 젊은 부인의 남편이다. 기존 S111_YN과 S121_YOUNG_M을 통합하였다.</note>
+         </person>
+         <person xml:id="FLOOD_SON_W" sex="F" cert="medium">
+            <persName type="main">수재 가족의 며느리</persName>
+            <persName>젊은 부인</persName>
+            <persName>부인</persName>
+            <persName>태모</persName>
+            <note type="source-ids">구간 원 ID: 111-120:YJ, 121-126:TAEMO</note>
+            <note type="editorial">제120~121장에서 산기를 겪는 젊은 부인. 수재 가족 노파의 며느리이자 젊은 남자의 아내이다. 기존 YJ와 S121_TAEMO를 통합하였다.</note>
+          </person>
+          <person xml:id="S11_NOPA" sex="F" cert="low">
+            <persName type="main">노파</persName>
+            <persName>주인 노파</persName>
+            <note type="source-ids">구간 원 ID: 11-20:NOPA</note>
+          </person>
+          <person xml:id="AKHAN" sex="M" cert="low">
+            <persName type="main">악한</persName>
+            <persName>그 사람</persName>
+            <persName>그 악한</persName>
+            <persName>그</persName>
+            <persName>협잡꾼</persName>
+            <persName>몹쓸놈</persName>
+            <note type="source-ids">구간 원 ID: 1-10:AKHAN, 11-20:AKHAN</note>
+            <note type="editorial">11주차 회의 결정으로 1–10 · 11–20의 '악한'을 한 사람으로 합침.</note>
+          </person>
+          <person xml:id="S1_NOPA" sex="F" cert="low">
+            <persName type="main">노파</persName>
+            <persName>주인 노파</persName>
+            <persName>주인</persName>
+            <persName>이선생</persName>
+            <note type="source-ids">구간 원 ID: 1-10:NOPA</note>
+          </person>
+          <person xml:id="S21_NOPA" sex="F" cert="low">
+            <persName type="main">노파</persName>
+            <persName>주인 노파</persName>
+            <persName>나</persName>
+            <note type="source-ids">구간 원 ID: 21-30:NOPA</note>
+          </person>
+          <person xml:id="S51_NP" sex="F" cert="low">
+            <persName type="main">노파</persName>
+            <persName>어머니</persName>
+            <persName>형님</persName>
+            <note type="source-ids">구간 원 ID: 51-60:NP</note>
+          </person>
+          <person xml:id="S61_NP" cert="low">
+            <persName type="main">노파</persName>
+            <note type="source-ids">구간 원 ID: 61-70:NP</note>
+          </person>
+          <personGrp xml:id="S61_TK_BOYS" cert="low">
+            <persName type="main">동경보이즈</persName>
+            <note type="source-ids">구간 원 ID: 61-70:TK_BOYS</note>
+          </personGrp>
+          <personGrp xml:id="S61_GYEONGSUNG_BOYS" cert="low">
+            <persName type="main">경성학교 소년들</persName>
+            <note>67장에서 형식이 교사로 있을 때 “선생님”이라고 부르는 여러 소년들.</note>
+            <note type="source-ids">구간 원 ID: 61-70:GYEONGSUNG_BOYS</note>
+          </personGrp>
+          <personGrp xml:id="S67_UNKNOWN" cert="low">
+            <persName type="main">이름이 밝혀지지 않은 조롱자들</persName>
+            <note>67장에서 형식을 “사상가”, “철학자”라 부르며 조롱하는 사람들 가운데 발화자는 특정되지 않음.</note>
+            <note type="source-ids">구간 원 ID: 61-70:S67_UNKNOWN</note>
+          </personGrp>
+          <person xml:id="S61_TK_BOY_01" cert="low">
+            <persName type="descriptive">형식이 말을 건 소년</persName>
+            <note>동경에서 형식이 동무가 되자고 말을 건 익명의 소년. “녜”라고 대답하고 모자를 벗어 경례한 뒤 달아남.</note>
+            <note type="source-ids">구간 원 ID: 61-70:TK_BOY_01</note>
+          </person>
+          <person xml:id="ST" cert="low">
+            <persName type="main">어떤 노동자 같은 소년</persName>
+            <note type="source-ids">구간 원 ID: 61-70:ST</note>
+          </person>
+          <personGrp xml:id="S70_OTHERS" cert="low">
+  <persName type="main">형식의 의견을 평가하는 여러 사람들</persName>
+  <note type="editorial">70장에서 형식의 의견을 따르거나 채용하지 않는 불특정 인물 집단</note>
+</personGrp>
+          <person xml:id="S71_STUDENT_A">
+            <persName type="main">「무엇 하러?」라고 묻는 학생</persName>
+            <note type="editorial">71장. 이름은 제시되지 않음.</note>
+          </person>
+          <person xml:id="S71_STUDENT_B">
+            <persName type="main">「누구하고?」라고 묻는 다른 학생</persName>
+            <note type="editorial">71장. 이름은 제시되지 않음.</note>
+          </person>
+          <person xml:id="S71_STUDENT_C">
+            <persName type="main">「누구를 따라서?」라고 묻는 학생</persName>
+            <note type="editorial">71장. 이름은 제시되지 않음.</note>
+          </person>
+          <person xml:id="S71_STUDENT_D">
+            <persName type="main">「계월향이 따라서 후후」라고 말하는 학생</persName>
+            <note type="editorial">71장. 다른 익명 학생 발화자와 동일 인물인지는 알 수 없음.</note>
+          </person>
+          <person xml:id="S71_STUDENT_E">
+            <persName type="main">「계월향!」이라고 외치는 학생</persName>
+            <note type="editorial">71장. 다른 익명 학생 발화자와 동일 인물인지는 알 수 없음.</note>
+          </person>
+          <personGrp xml:id="S78_SHOP_PEOPLE">
+            <persName type="main">가게에 앉았던 사람들</persName>
+            <note type="editorial">78장 「이제는 서늘한 밤이 온다」의 생각 주체.</note>
+          </personGrp>
+          <personGrp xml:id="S79_WESTERN_PEOPLE">
+            <persName type="main">가정된 비평 주체인 서양 사람</persName>
+            <note type="editorial">79장에서 서술자가 가정한 생각의 주체. 실제 발화나 특정 등장인물을 뜻하지 않음.</note>
+          </personGrp>
+          <personGrp xml:id="S102_VILLAGERS">
+            <persName type="main">동네 사람들</persName>
+            <note type="editorial">102장 「잘 가거라」의 발화 집단.</note>
+          </personGrp>
+          <personGrp xml:id="S102_DEPARTING_PARTY">
+            <persName type="main">동구를 떠나는 일행</persName>
+            <note type="editorial">102장 「잘 있으오」의 발화 집단. 개별 발화자는 특정되지 않음.</note>
+          </personGrp>
+          <personGrp xml:id="S104_SENDOFF_PEOPLE">
+            <persName type="main">역의 배웅객들</persName>
+            <note type="editorial">104장 「사요나라, 고키겐요우」의 발화 집단. 개별 인물은 특정되지 않음.</note>
+          </personGrp>
+          <personGrp xml:id="S104_CHEERING_PARTY">
+            <persName type="main">형식의 만세를 부르는 모시 두루마기에 파나마 쓴 패</persName>
+            <note type="editorial">104장 두 차례 만세를 부르는 집단.</note>
+          </personGrp>
+          <personGrp xml:id="S119_FLOOD_PEOPLE">
+            <persName type="main">수해를 겪는 사람들</persName>
+            <note type="editorial">119장 「어찌 되려는고」의 생각 주체.</note>
+          </personGrp>
+          <personGrp xml:id="S119_HOUSEHOLD_OWNERS">
+            <persName type="main">세간을 소유한 일반적인 사람들</persName>
+            <note type="editorial">119장 「못 한다」의 발화 집단. 세간을 남에게 주거나 만지게 하기를 꺼리는 일반적인 사람들.</note>
+          </personGrp>
+          <personGrp xml:id="S119_INN_STAFF">
+            <persName type="main">여관의 하녀들과 반토(지배인)</persName>
+            <note type="editorial">119장 「이랏샤이(어서 오십시오)」의 발화 집단.</note>
+          </personGrp>
+        </listPerson>
+      </particDesc>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-11-09" who="#merge">13개 구간 병합(v0). 공통 ID는 11주차(11/10) 인물 등록부 통합 회의 전 초안.</change>
+      <change when="2026-11-10" who="#merge">최종 점검: tei_all(TEI P5 4.12.0) 검증 통과(61–70 object 구조 수정). 헤더에 작가·작품 식별자(ISNI · Wikidata · 민백), 위키문헌 하위 문서 주소, 장르 분류를 넣고, 각 장 div에 저본 주소(@source)를 적음. 구간별 태깅·검수 담당자 이름을 respStmt에 적음.</change>
+      <change when="2026-11-12" who="#merge">v1: 수강생이 v0에 직접 고친 내용(헤더 식별자, 51–60 장 구분, 71–80 · 101–110 수정 등)을 이어받고, 11주차 회의 결정을 반영함. 김장로 ID KJH → KGH, 박진사 · 박응진 · 영채의 아버지를 PJS로, 1–10 · 11–20의 악한을 AKHAN으로 합침. 서술자 '나', 개, 작품 밖 인물은 등록하지 않고 본문 태그를 벗김. @toWhom · @ana를 지움. 본문 글자는 바꾸지 않음.</change>
+      <change when="2026-11-13">위키문헌 저본의 장 구분과 각 장 첫 문단을 대조하여 11–20·111–120장의 part 2개를 chapter 20개로 나누고 각 장 번호(n)와 제목(head)을 추가함. 본문 문단과 기존 태그·속성은 유지하고, 111–120장의 장 구분 복원 필요 메모를 삭제함.</change>
+      <change when="2026-11-19">사용자 지정에 따라 78장의 두부 장수를 28장의 TOUBU로 통합함. 인물 지칭과 발화자의 참조를 #TOUBU로 통일하고 별도 인물 항목 S78_TOFU_VENDOR를 삭제함.</change>
+      <change when="2026-11-22">61–70장 동경 소년 집단의 인사에 S61_TK_BOYS를 연결하고, 「녜」라고 대답한 소년은 S61_TK_BOY_01로 별도 등록하였다. 67장 경성학교 소년들의 「선생님」 발화에는 S61_GYEONGSUNG_BOYS를 연결하고, 미상 조롱자 발화에는 S67_UNKNOWN을 지정하였다. 숙천 객주에서 영채를 업어 간 인물의 지칭은 기존 인물 YAK에 연결하였다.</change>
+      <change when="2026-11-23" who="#merge">v2: 2026-11-23에 동결한 v1(sha256 0213011b…c545, 그래프 v1의 저본)의 사본으로 시작함. 본문 · 등록부 · 태그는 v1과 같고 헤더의 부제와 이 기록만 다름. 11/24(13주차)부터의 수정은 이 파일에 한다. v1 검수에서 남은 일은 merged/기록/v1_최종검수_2026-11-23.md.</change>
+      <change when="2026-11-30" who="#merge">v3: 2026-11-30에 동결한 v2(sha256 a0d31e0b…, 그래프 v2의 저본)의 사본으로 시작함. 본문 · 등록부 · 태그는 v2와 같고 헤더의 부제와 이 기록만 다름. 11/30(14주차 전)부터의 수정은 이 파일에 한다. v2 점검에서 남은 일은 merged/기록/v2_점검_2026-11-30.md(행 번호는 v2 + 1).</change>
+    <change when="2026-12-10">우인진 분석용 발췌: 15·16·24·31–40장만 보존. 태그와 본문은 재주석하지 않음. 원본은 fc24d303dc14e8be738a9d4f4320f9a692153df9 커밋.</change></revisionDesc>
+  </teiHeader>
+  <standOff>
+    <listPlace>
+      <place xml:id="PL_PY" cert="medium">
+        <placeName type="main">평양</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:PYEONGYANG, 11-20:PYONGYANG, 21-30:PYEONGYANG, 31-40:PL-PY, 41-50:PY, 51-60:PYEONGYANG, 61-70:PY, 71-80:PY, 81-90:PY, 91-100:L21, 101-110:PY, 111-120:PY, 121-126:PYEONGYANG</note>
+      </place>
+      <place xml:id="PL_AMERICA" cert="medium">
+        <placeName type="main">미국</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:AMERICA, 21-30:AMERICA, 71-80:MI, 81-90:AMERICA, 91-100:L24, 101-110:MI, 121-126:AMERICA</note>
+      </place>
+      <place xml:id="PL_JS" cert="medium">
+        <placeName type="main">조선</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:JOSEON, 21-30:JOSEON, 31-40:PL-JS, 71-80:JOS, 81-90:CHOSON, 91-100:L25, 111-120:JS, 121-126:JOSEON</note>
+      </place>
+      <place xml:id="PL_SEL" cert="medium">
+        <placeName type="main">서울</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:SEOUL, 31-40:PL-SL, 51-60:SEOUL, 61-70:SG, 71-80:SEL, 81-90:SEL, 91-100:L26, 101-110:SEL, 111-120:SL, 121-126:SEOUL</note>
+      </place>
+      <place xml:id="PL_DAEDONG_RIVER" cert="medium">
+        <placeName type="main">대동강</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-DDG, 41-50:DDG, 51-60:DAEDONG_RIVER, 61-70:DDG, 81-90:DAEDONG, 101-110:DDG</note>
+      </place>
+      <place xml:id="PL_L19" cert="medium">
+        <placeName type="main">동경</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:DONGKYO, 31-40:PL-TK, 41-50:DG2, 51-60:TOKYO, 61-70:TK, 81-90:TOKYO_CITY, 91-100:L19, 101-110:DG, 111-120:DG, 121-126:DONGKYUNG</note>
+      </place>
+      <place xml:id="PL_WEST" cert="medium">
+        <placeName type="main">서양</placeName>
+        <note type="source-ids">구간 원 ID: 71-80:WEST</note>
+      </place>
+      <place xml:id="PL_CL" cert="medium">
+        <placeName type="main">청량리</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-CNR, 41-50:CL, 71-80:CL, 101-110:CL, 111-120:CL</note>
+      </place>
+      <place xml:id="PL_PYEONGYANG_POLICE" cert="medium">
+        <placeName type="main">평양경찰서</placeName>
+        <note type="source-ids">구간 원 ID: 51-60:PYEONGYANG_POLICE</note>
+      </place>
+      <place xml:id="PL_CRB" cert="medium">
+        <placeName type="main">청류벽</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-CRB, 51-60:CHEONGRYU_WALL, 61-70:CHEONGRYU, 71-80:CLB</note>
+      </place>
+      <place xml:id="PL_GYEONGSEONG_SCH" cert="medium">
+        <placeName type="main">경성학교</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:GYEONGSEONGSCHOOL, 21-30:GYEONGSEONG_SCH</note>
+      </place>
+      <place xml:id="PL_ANJU" cert="medium">
+        <placeName type="main">안주</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:ANJU, 11-20:ANJU, 31-40:PL-AJ, 41-50:AN</note>
+      </place>
+      <place xml:id="PL_GYEONGSEONG" cert="medium">
+        <placeName type="main">경성</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:GYEONGSEONG, 21-30:GYEONGSEONG</note>
+      </place>
+      <place xml:id="PL_JAPAN" cert="medium">
+        <placeName type="main">일본</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:JAPAN, 11-20:JAPAN, 41-50:JP, 81-90:JAPAN, 91-100:L27</note>
+      </place>
+      <place xml:id="PL_CSM" cert="medium">
+        <placeName type="main">칠성문</placeName>
+        <note type="source-ids">구간 원 ID: 51-60:CHILSEONG_GATE, 61-70:CSM, 71-80:CSM, 121-126:CHILSEONGMUN</note>
+      </place>
+      <place xml:id="PL_PYONGYANG_PRISON" cert="medium">
+        <placeName type="main">평양 감옥</placeName>
+        <placeName>평양감옥</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:PYONGYANG_PRISON, 21-30:PYEONGYANG_PRISON</note>
+      </place>
+      <place xml:id="PL_DB" cert="medium">
+        <placeName type="main">다방골</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:DABANGGOL, 31-40:PL-DBG, 41-50:DB, 71-80:DBG, 91-100:L22, 111-120:DB</note>
+      </place>
+      <place xml:id="PL_GYODONG" cert="medium">
+        <placeName type="main">교동</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:GYODONG, 11-20:GYODONG, 21-30:GYODONG</note>
+      </place>
+      <place xml:id="PL_BBR" cert="medium">
+        <placeName type="main">부벽루</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-BBR</note>
+      </place>
+      <place xml:id="PL_KUR_HOUSE" cert="medium">
+        <placeName type="main">김운룡의 집</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:KUR_HOUSE</note>
+      </place>
+      <place xml:id="PL_MRB" cert="medium">
+        <placeName type="main">모란봉</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-MRB, 51-60:MORAN_HILL, 61-70:MORAN</note>
+      </place>
+      <place xml:id="PL_NMD" cert="medium">
+        <placeName type="main">남대문</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:NAMDAEMUN, 101-110:NMD, 111-120:NM</note>
+      </place>
+      <place xml:id="PL_AM" cert="medium">
+        <placeName type="main">아메리카</placeName>
+        <note type="source-ids">구간 원 ID: 111-120:AM</note>
+      </place>
+      <place xml:id="PL_JONG" cert="medium">
+        <placeName type="main">종로</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:JONGNO, 31-40:PL-JR, 61-70:JONGRO, 71-80:JONG, 101-110:JONG</note>
+      </place>
+      <place xml:id="PL_ANDONG" cert="medium">
+        <placeName type="main">안동</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:ANDONG, 21-30:ANDONG, 71-80:AND</note>
+      </place>
+      <place xml:id="PL_CLS" cert="medium">
+        <placeName type="main">청량사</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-CNS, 41-50:CLS, 51-60:CHEONGRYANGSA</note>
+      </place>
+      <place xml:id="PL_HWANGJU" cert="medium">
+        <placeName type="main">황주</placeName>
+        <note type="source-ids">구간 원 ID: 81-90:HWANGJU, 91-100:L18, 111-120:HJ, 121-126:HWANGJU</note>
+      </place>
+      <place xml:id="PL_PAD" cert="medium">
+        <placeName type="main">평안도</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-PAD</note>
+      </place>
+      <place xml:id="PL_SUKCHON" cert="medium">
+        <placeName type="main">숙천</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:SUKCHON, 11-20:SUKCHON, 61-70:SUKCHON</note>
+      </place>
+      <place xml:id="PL_DAEDONG_GATE" cert="medium">
+        <placeName type="main">대동문</placeName>
+        <note type="source-ids">구간 원 ID: 51-60:DAEDONG_GATE, 61-70:DDM</note>
+      </place>
+      <place xml:id="PL_DDM" cert="medium">
+        <placeName type="main">동대문</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:DONGDAEMUN, 31-40:PL-DDM, 41-50:DDM</note>
+      </place>
+      <place xml:id="PL_OK" cert="medium">
+        <placeName type="main">옥</placeName>
+        <note type="source-ids">구간 원 ID: 41-50:OK</note>
+      </place>
+      <place xml:id="PL_YHOME" cert="medium">
+        <placeName type="main">영채의 집</placeName>
+        <note type="source-ids">구간 원 ID: 41-50:YHOME</note>
+      </place>
+      <place xml:id="PL_DAEHAP" cert="medium">
+        <placeName type="main">대합실</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:DAEHAP</note>
+      </place>
+      <place xml:id="PL_EMD" cert="medium">
+        <placeName type="main">을밀대</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-EMD, 61-70:UMD</note>
+      </place>
+      <place xml:id="PL_JG" cert="medium">
+        <placeName type="main">종각</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:JONGGAK, 31-40:PL-JG, 41-50:JG2</note>
+      </place>
+      <place xml:id="PL_JG_3" cert="medium">
+        <placeName type="main">정거장</placeName>
+        <note type="source-ids">구간 원 ID: 101-110:JG</note>
+      </place>
+      <place xml:id="PL_OR_H_2" cert="medium">
+        <placeName type="main">집(형식의 하숙집)</placeName>
+        <note type="source-ids">구간 원 ID: 41-50:OR_H</note>
+      </place>
+      <place xml:id="PL_CHINA" cert="medium">
+        <placeName type="main">청국</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:CHINA</note>
+      </place>
+      <place xml:id="PL_MJ" cert="medium">
+        <placeName type="main">무명밭</placeName>
+        <note type="source-ids">구간 원 ID: 101-110:MJ</note>
+      </place>
+      <place xml:id="PL_NEUNGRA_ISLAND" cert="medium">
+        <placeName type="main">능라도</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-NRD, 51-60:NEUNGRA_ISLAND</note>
+      </place>
+      <place xml:id="PL_PARKHOUSE" cert="medium">
+        <placeName type="main">박진사의 집</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:PARKHOUSE</note>
+      </place>
+      <place xml:id="PL_PYS" cert="medium">
+        <placeName type="main">평양성</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-PYS</note>
+      </place>
+      <place xml:id="PL_AMJA39" cert="medium">
+        <placeName type="main">39 구간 우물 북쪽 암자</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-AMJA39</note>
+      </place>
+      <place xml:id="PL_BERLIN" cert="medium">
+        <placeName type="main">백림</placeName>
+        <note type="source-ids">구간 원 ID: 121-126:BERLIN</note>
+      </place>
+      <place xml:id="PL_BMS" cert="medium">
+        <placeName type="main">북망산</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-BMS, 61-70:BUKMANG</note>
+      </place>
+      <place xml:id="PL_BUK" cert="medium">
+        <placeName type="main">북악</placeName>
+        <note type="source-ids">구간 원 ID: 71-80:BUK</note>
+      </place>
+      <place xml:id="PL_BUSAN" cert="medium">
+        <placeName type="main">부산</placeName>
+        <note type="source-ids">구간 원 ID: 111-120:BS, 121-126:BUSAN</note>
+      </place>
+      <place xml:id="PL_CMG" cert="medium">
+        <placeName type="main">철물교</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:CHEOLMULGYO, 31-40:PL-CMG</note>
+      </place>
+      <place xml:id="PL_ENGLAND" cert="medium">
+        <placeName type="main">영국</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:ENGLAND, 21-30:ENGLAND</note>
+      </place>
+      <place xml:id="PL_GHY" cert="medium">
+        <placeName type="main">고향</placeName>
+        <note type="source-ids">구간 원 ID: 61-70:GHY</note>
+      </place>
+      <place xml:id="PL_HHB" cert="medium">
+        <placeName type="main">황해바다</placeName>
+        <note type="source-ids">구간 원 ID: 71-80:HHB</note>
+      </place>
+      <place xml:id="PL_HWAJANG" cert="medium">
+        <placeName type="main">화류촌</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:HWAJANG</note>
+      </place>
+      <place xml:id="PL_JUMAK" cert="medium">
+        <placeName type="main">주막</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:JUMAK</note>
+      </place>
+      <place xml:id="PL_NAMSAN" cert="medium">
+        <placeName type="main">남산</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:NAMSAN, 71-80:NAM, 81-90:NAMSAN</note>
+      </place>
+      <place xml:id="PL_OR_H" cert="medium">
+        <placeName type="main">집</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:OR_H</note>
+      </place>
+      <place xml:id="PL_SHD" cert="medium">
+        <placeName type="main">선화당</placeName>
+        <note type="source-ids">구간 원 ID: 61-70:SHD</note>
+      </place>
+      <place xml:id="PL_CHEONBYEON" cert="medium">
+        <placeName type="main">천변</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:CHEONBYEON</note>
+      </place>
+      <place xml:id="PL_CORSICA" cert="medium">
+        <placeName type="main">코르시카 섬</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:CORSICA</note>
+      </place>
+      <place xml:id="PL_DAESEOYANG" cert="medium">
+        <placeName type="main">대서양</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:DAESEOYANG</note>
+      </place>
+      <place xml:id="PL_DC" cert="medium">
+        <placeName type="main">도청</placeName>
+        <note type="source-ids">구간 원 ID: 61-70:DC</note>
+      </place>
+      <place xml:id="PL_DONGNE" cert="medium">
+        <placeName type="main">이 동네</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:DONGNE</note>
+      </place>
+      <place xml:id="PL_EUROPE" cert="medium">
+        <placeName type="main">구라파</placeName>
+        <note type="source-ids">구간 원 ID: 111-120:EU, 121-126:EUROPE</note>
+      </place>
+      <place xml:id="PL_FRANCE" cert="medium">
+        <placeName type="main">법국</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:FRANCE</note>
+      </place>
+      <place xml:id="PL_GURIGAE" cert="medium">
+        <placeName type="main">구리개</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:GURIGAE, 31-40:PL-GRG</note>
+      </place>
+      <place xml:id="PL_GWANGCHUNGYO" cert="medium">
+        <placeName type="main">광충교</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:GWANGCHUNGYO, 31-40:PL-GCG</note>
+      </place>
+      <place xml:id="PL_HAN" cert="medium">
+        <placeName type="main">한강</placeName>
+        <note type="source-ids">구간 원 ID: 41-50:HG, 71-80:HAN</note>
+      </place>
+      <place xml:id="PL_HNP_ROOM" cert="medium">
+        <placeName type="main">하숙집 노파의 방</placeName>
+        <note type="source-ids">구간 원 ID: 41-50:HNP_ROOM</note>
+      </place>
+      <place xml:id="PL_HOEDANG" cert="medium">
+        <placeName type="main">회당</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:HOEDANG</note>
+      </place>
+      <place xml:id="PL_HWANGHAE" cert="medium">
+        <placeName type="main">황해도</placeName>
+        <note type="source-ids">구간 원 ID: 81-90:HWANGHAE, 121-126:HWANGHAE</note>
+      </place>
+      <place xml:id="PL_INW" cert="medium">
+        <placeName type="main">인왕산</placeName>
+        <note type="source-ids">구간 원 ID: 71-80:INW</note>
+      </place>
+      <place xml:id="PL_L23" cert="medium">
+        <placeName type="main">탑골</placeName>
+        <note type="source-ids">구간 원 ID: 91-100:L23</note>
+      </place>
+      <place xml:id="PL_PYEONGYANG_STATION" cert="medium">
+        <placeName type="main">평양역</placeName>
+        <note type="source-ids">구간 원 ID: 51-60:PYEONGYANG_STATION</note>
+      </place>
+      <place xml:id="PL_SAMNANGJIN" cert="medium">
+        <placeName type="main">삼랑진</placeName>
+        <note type="source-ids">구간 원 ID: 121-126:SAMNANGJIN</note>
+      </place>
+      <place xml:id="PL_SAMNANGJIN_STATION" cert="medium">
+        <placeName type="main">삼랑진 정거장</placeName>
+        <note type="source-ids">구간 원 ID: 121-126:SAMNANGJIN_STATION</note>
+      </place>
+      <place xml:id="PL_STHELENA" cert="medium">
+        <placeName type="main">세인트헬레나</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:STHELENA</note>
+      </place>
+      <place xml:id="PL_TAEPYEYANG" cert="medium">
+        <placeName type="main">태평양</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:TAEPYEYANG</note>
+      </place>
+      <place xml:id="PL_WAS" cert="medium">
+        <placeName type="main">워싱턴</placeName>
+        <note type="source-ids">구간 원 ID: 71-80:WAS</note>
+      </place>
+      <place xml:id="PL_WATERLOO" cert="medium">
+        <placeName type="main">워털루</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:WATERLOO</note>
+      </place>
+      <place xml:id="PL_YC_ROOM" cert="medium">
+        <placeName type="main">영채의 방</placeName>
+        <note type="source-ids">구간 원 ID: 41-50:YC_ROOM</note>
+      </place>
+      <place xml:id="PL_YNP_ROOM" cert="medium">
+        <placeName type="main">영채 집 노파의 방</placeName>
+        <note type="source-ids">구간 원 ID: 41-50:YNP_ROOM</note>
+      </place>
+      <place xml:id="PL_ANJUKGOL" cert="medium">
+        <placeName type="main">안주골</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:ANJUKGOL</note>
+      </place>
+      <place xml:id="PL_BAEGUNDAE" cert="medium">
+        <placeName type="main">백운대</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:BAEGUNDAE</note>
+      </place>
+      <place xml:id="PL_BM" cert="medium">
+        <placeName type="main">북문</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-BM</note>
+      </place>
+      <place xml:id="PL_BOG" cert="medium">
+        <placeName type="main">배오개</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-BOG</note>
+      </place>
+      <place xml:id="PL_BUKGANDO" cert="medium">
+        <placeName type="main">북간도</placeName>
+        <note type="source-ids">구간 원 ID: 121-126:BUKGANDO</note>
+      </place>
+      <place xml:id="PL_CHEONGCHEON_RIVER" cert="medium">
+        <placeName type="main">청천강</placeName>
+        <note type="source-ids">구간 원 ID: 51-60:CHEONGCHEON_RIVER</note>
+      </place>
+      <place xml:id="PL_CHILSUNG" cert="medium">
+        <placeName type="main">칠성문 밖</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:CHILSUNG</note>
+      </place>
+      <place xml:id="PL_DADONG" cert="medium">
+        <placeName type="main">다동</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:DADONG</note>
+      </place>
+      <place xml:id="PL_DAEGUK" cert="medium">
+        <placeName type="main">대국</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:DAEGUK</note>
+      </place>
+      <place xml:id="PL_GAESEONG" cert="medium">
+        <placeName type="main">개성</placeName>
+        <note type="source-ids">구간 원 ID: 81-90:GAESEONG</note>
+      </place>
+      <place xml:id="PL_GBG" cert="medium">
+        <placeName type="main">경복궁</placeName>
+        <note type="source-ids">구간 원 ID: 71-80:GBG</note>
+      </place>
+      <place xml:id="PL_GC" cert="medium">
+        <placeName type="main">금천 큰고개</placeName>
+        <note type="source-ids">구간 원 ID: 61-70:GC</note>
+      </place>
+      <place xml:id="PL_GERMANY" cert="medium">
+        <placeName type="main">독일</placeName>
+        <note type="source-ids">구간 원 ID: 121-126:GERMANY</note>
+      </place>
+      <place xml:id="PL_GN" cert="medium">
+        <placeName type="main">강남</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-GN</note>
+      </place>
+      <place xml:id="PL_GSN" cert="medium">
+        <placeName type="main">겟세마네</placeName>
+        <note type="source-ids">구간 원 ID: 71-80:GSN</note>
+      </place>
+      <place xml:id="PL_GW" cert="medium">
+        <placeName type="main">강원도</placeName>
+        <note type="source-ids">구간 원 ID: 71-80:GW</note>
+      </place>
+      <place xml:id="PL_GYEJU" cert="medium">
+        <placeName type="main">객주</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:GYEJU</note>
+      </place>
+      <place xml:id="PL_HB" cert="medium">
+        <placeName type="main">횡빈</placeName>
+        <note type="source-ids">구간 원 ID: 111-120:HB</note>
+      </place>
+      <place xml:id="PL_HD" cert="medium">
+        <placeName type="main">함경도</placeName>
+        <note type="source-ids">구간 원 ID: 61-70:HD</note>
+      </place>
+      <place xml:id="PL_HOKKAIDO" cert="medium">
+        <placeName type="main">북해도</placeName>
+        <note type="source-ids">구간 원 ID: 121-126:HOKKAIDO</note>
+      </place>
+      <place xml:id="PL_HR" cert="medium">
+        <placeName type="main">홍릉</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-HR</note>
+      </place>
+      <place xml:id="PL_HZ" cert="medium">
+        <placeName type="main">항주</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-HZ</note>
+      </place>
+      <place xml:id="PL_JAPAN_2" cert="medium">
+        <placeName type="main">내지</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:JAPAN</note>
+      </place>
+      <place xml:id="PL_JG_2" cert="medium">
+        <placeName type="main">진고개</placeName>
+        <note type="source-ids">구간 원 ID: 41-50:JG</note>
+      </place>
+      <place xml:id="PL_JHJ" cert="medium">
+        <placeName type="main">종현 천주당</placeName>
+        <note type="source-ids">구간 원 ID: 71-80:JHJ</note>
+      </place>
+      <place xml:id="PL_JIJUNGHAE" cert="medium">
+        <placeName type="main">지중해</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:JIJUNGHAE</note>
+      </place>
+      <place xml:id="PL_JN" cert="medium">
+        <placeName type="main">지나</placeName>
+        <note type="source-ids">구간 원 ID: 41-50:JN</note>
+      </place>
+      <place xml:id="PL_JUKCHEON" cert="medium">
+        <placeName type="main">죽천</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:JUKCHEON</note>
+      </place>
+      <place xml:id="PL_KJM" cert="medium">
+        <placeName type="main">기자묘</placeName>
+        <note type="source-ids">구간 원 ID: 61-70:KJM</note>
+      </place>
+      <place xml:id="PL_MG" cert="medium">
+        <placeName type="main">마관</placeName>
+        <note type="source-ids">구간 원 ID: 111-120:MG</note>
+      </place>
+      <place xml:id="PL_NAMDAMUN_STATION" cert="medium">
+        <placeName type="main">남대문역</placeName>
+        <note type="source-ids">구간 원 ID: 51-60:NAMDAMUN_STATION</note>
+      </place>
+      <place xml:id="PL_NAMDEMUN" cert="medium">
+        <placeName type="main">남대문 안</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:NAMDEMUN</note>
+      </place>
+      <place xml:id="PL_NAMONE" cert="medium">
+        <placeName type="main">남원</placeName>
+        <note type="source-ids">구간 원 ID: 21-30:NAMONE</note>
+      </place>
+      <place xml:id="PL_ND" cert="medium">
+        <placeName type="main">노들</placeName>
+        <note type="source-ids">구간 원 ID: 41-50:ND</note>
+      </place>
+      <place xml:id="PL_ND_2" cert="medium">
+        <placeName type="main">낙동강</placeName>
+        <note type="source-ids">구간 원 ID: 111-120:ND</note>
+      </place>
+      <place xml:id="PL_NM" cert="medium">
+        <placeName type="main">신막 남천역</placeName>
+        <note type="source-ids">구간 원 ID: 61-70:NM</note>
+      </place>
+      <place xml:id="PL_PALGAK" cert="medium">
+        <placeName type="main">팔각 국숫집</placeName>
+        <note type="source-ids">구간 원 ID: 61-70:PALGAK</note>
+      </place>
+      <place xml:id="PL_RUSSIA" cert="medium">
+        <placeName type="main">아라사</placeName>
+        <note type="source-ids">구간 원 ID: 51-60:RUSSIA</note>
+      </place>
+      <place xml:id="PL_SANMIT" cert="medium">
+        <placeName type="main">산밑</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:SANMIT</note>
+      </place>
+      <place xml:id="PL_SD" cert="medium">
+        <placeName type="main">삼량진</placeName>
+        <note type="source-ids">구간 원 ID: 111-120:SD</note>
+      </place>
+      <place xml:id="PL_SDM" cert="medium">
+        <placeName type="main">서대문</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-SDM</note>
+      </place>
+      <place xml:id="PL_SEOHUENG" cert="medium">
+        <placeName type="main">서흥</placeName>
+        <note type="source-ids">구간 원 ID: 81-90:SEOHUENG</note>
+      </place>
+      <place xml:id="PL_SG" cert="medium">
+        <placeName type="main">상항</placeName>
+        <note type="source-ids">구간 원 ID: 111-120:SG</note>
+      </place>
+      <place xml:id="PL_SIBERIA" cert="medium">
+        <placeName type="main">시베리아</placeName>
+        <note type="source-ids">구간 원 ID: 121-126:SIBERIA</note>
+      </place>
+      <place xml:id="PL_SR" cert="medium">
+        <placeName type="main">사리원</placeName>
+        <note type="source-ids">구간 원 ID: 101-110:SR</note>
+      </place>
+      <place xml:id="PL_SUKAM" cert="medium">
+        <placeName type="main">순안 석암리</placeName>
+        <note type="source-ids">구간 원 ID: 11-20:SUKAM</note>
+      </place>
+      <place xml:id="PL_SW" cert="medium">
+        <placeName type="main">상원</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-SW</note>
+      </place>
+      <place xml:id="PL_SW_2" cert="medium">
+        <placeName type="main">수원역</placeName>
+        <note type="source-ids">구간 원 ID: 101-110:SW</note>
+      </place>
+      <place xml:id="PL_SZ" cert="medium">
+        <placeName type="main">소주</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-SZ</note>
+      </place>
+      <place xml:id="PL_TANG" cert="medium">
+        <placeName type="main">당나라</placeName>
+        <note type="source-ids">구간 원 ID: 31-40:PL-TANG</note>
+      </place>
+      <place xml:id="PL_UIJU" cert="medium">
+        <placeName type="main">의주</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:UIJU</note>
+      </place>
+      <place xml:id="PL_UR" cert="medium">
+        <placeName type="main">우리나라</placeName>
+        <note type="source-ids">구간 원 ID: 41-50:UR</note>
+      </place>
+      <place xml:id="PL_YEONGBYEON" cert="medium">
+        <placeName type="main">영변</placeName>
+        <note type="source-ids">구간 원 ID: 1-10:YEONGBYEON</note>
+      </place>
+      <place xml:id="PL_YONG" cert="medium">
+        <placeName type="main">용산</placeName>
+        <note type="source-ids">구간 원 ID: 101-110:YONG</note>
+      </place>
+      <place xml:id="PL_YS" cert="medium">
+        <placeName type="main">연산</placeName>
+        <note type="source-ids">구간 원 ID: 61-70:YS</note>
+      </place>
+      <place xml:id="PL_NAMDAEMUN_STREET">
+        <placeName type="main">남대문통</placeName>
+        <note type="source-ids">구간 원 ID: 101-110:NMD_STREET</note>
+      </place>
+      <place xml:id="PL_KY_HOME">
+        <placeName type="main">경애의 집</placeName>
+        <placeName>우리집</placeName>
+        <note type="source-ids">구간 원 ID: 101-110:KY_HOME</note>
+        <note type="editorial">104장에서 경애가 '우리집'으로 지칭하는 장소.</note>
+      </place>
+      <place xml:id="PL_GEUM_RIVER">
+        <placeName type="main">금강</placeName>
+        <note type="editorial">109장 신문 보도에 언급된 강. 본문 연결을 위해 추가함.</note>
+      </place>
+    </listPlace>
+    <listOrg>
+      <org xml:id="ORG_GYEONGSUNG" cert="medium">
+        <orgName type="main">경성학교</orgName>
+        <note type="source-ids">구간 원 ID: 11-20:GYEONGSUNG, 31-40:ORG-GSH, 61-70:KSS, 91-100:O27, 111-120:KS</note>
+      </org>
+      <org xml:id="ORG_STUDENT_ALLIANCE" cert="medium">
+        <orgName type="main">동맹</orgName>
+        <note type="source-ids">구간 원 ID: 11-20:DONGMYUNG, 21-30:STUDENT_ALLIANCE</note>
+      </org>
+      <org xml:id="ORG_KSSORG" cert="medium">
+        <orgName type="main">학교</orgName>
+        <note type="source-ids">구간 원 ID: 71-80:KSSORG</note>
+      </org>
+      <org xml:id="ORG_PSH" cert="medium">
+        <orgName type="main">패성학교</orgName>
+        <orgName>패성중학</orgName>
+        <note type="source-ids">구간 원 ID: 31-40:ORG-PSH</note>
+      </org>
+      <org xml:id="ORG_CHURCH" cert="medium">
+        <orgName type="main">예수교회</orgName>
+        <note type="source-ids">구간 원 ID: 1-10:CHURCH</note>
+      </org>
+      <org xml:id="ORG_CHURCH_2" cert="medium">
+        <orgName type="main">교회</orgName>
+        <note type="source-ids">구간 원 ID: 71-80:CHURCH, 91-100:O30, 101-110:CHURCH</note>
+      </org>
+      <org xml:id="ORG_DONGHAK" cert="medium">
+        <orgName type="main">동학</orgName>
+        <note type="source-ids">구간 원 ID: 11-20:DONGHAK</note>
+      </org>
+      <org xml:id="ORG_COLLEGE" cert="medium">
+        <orgName type="main">칼리지대학</orgName>
+        <note type="source-ids">구간 원 ID: 81-90:COLLEGE</note>
+      </org>
+      <org xml:id="ORG_DONGSABUM" cert="medium">
+        <orgName type="main">동경고등사범</orgName>
+        <note type="source-ids">구간 원 ID: 11-20:DONGSABUM</note>
+      </org>
+      <org xml:id="ORG_JRPS" cert="medium">
+        <orgName type="main">종로경찰서</orgName>
+        <note type="source-ids">구간 원 ID: 31-40:ORG-JRPS</note>
+      </org>
+      <org xml:id="ORG_CHUNGYEONHOE" cert="medium">
+        <orgName type="main">청년회관</orgName>
+        <note type="source-ids">구간 원 ID: 21-30:CHUNGYEONHOE, 31-40:ORG-CNHG</note>
+      </org>
+      <org xml:id="ORG_DSH" cert="medium">
+        <orgName type="main">대성학교</orgName>
+        <note type="source-ids">구간 원 ID: 31-40:ORG-DSH</note>
+      </org>
+      <org xml:id="ORG_JEONGSINSCHOOLORG" cert="medium">
+        <orgName type="main">정신여학교</orgName>
+        <note type="source-ids">구간 원 ID: 1-10:JEONGSINSCHOOLORG</note>
+      </org>
+      <org xml:id="ORG_MUSIC_SCHOOL" cert="medium">
+        <orgName type="main">음악학교</orgName>
+        <note type="source-ids">구간 원 ID: 121-126:MUSIC_SCHOOL</note>
+      </org>
+      <org xml:id="ORG_O28" cert="medium">
+        <orgName type="main">경성전수학교</orgName>
+        <note type="source-ids">구간 원 ID: 91-100:O28</note>
+      </org>
+      <org xml:id="ORG_PJH" cert="medium">
+        <orgName type="main">박진사의 학교</orgName>
+        <note type="source-ids">구간 원 ID: 61-70:PJH</note>
+      </org>
+      <org xml:id="ORG_POLICE_2" cert="medium">
+        <orgName type="main">경찰서</orgName>
+        <note type="source-ids">구간 원 ID: 121-126:POLICE</note>
+      </org>
+      <org xml:id="ORG_PYPS" cert="medium">
+        <orgName type="main">평양경찰서</orgName>
+        <note type="source-ids">구간 원 ID: 111-120:PYPS</note>
+      </org>
+      <org xml:id="ORG_ACTIVITY" cert="medium">
+        <orgName type="main">활동사진 음악대</orgName>
+        <note type="source-ids">구간 원 ID: 11-20:ACTIVITY</note>
+      </org>
+      <org xml:id="ORG_CHICAGO_UNIV" cert="medium">
+        <orgName type="main">시카고대학</orgName>
+        <note type="source-ids">구간 원 ID: 121-126:CHICAGO_UNIV</note>
+      </org>
+      <org xml:id="ORG_CHONGDOKBU" cert="medium">
+        <orgName type="main">총독부</orgName>
+        <note type="source-ids">구간 원 ID: 11-20:CHONGDOKBU</note>
+      </org>
+      <org xml:id="ORG_DSM" cert="medium">
+        <orgName type="main">대신문</orgName>
+        <note type="source-ids">구간 원 ID: 31-40:ORG-DSM</note>
+      </org>
+      <org xml:id="ORG_GYODONG_POLICE" cert="medium">
+        <orgName type="main">교동파출소</orgName>
+        <note type="source-ids">구간 원 ID: 11-20:GYODONG_POLICE</note>
+      </org>
+      <org xml:id="ORG_HAKMUGUK" cert="medium">
+        <orgName type="main">학무국</orgName>
+        <note type="source-ids">구간 원 ID: 11-20:HAKMUGUK</note>
+      </org>
+      <org xml:id="ORG_HUNBYEONGDAE" cert="medium">
+        <orgName type="main">헌병대</orgName>
+        <note type="source-ids">구간 원 ID: 1-10:HUNBYEONGDAE</note>
+      </org>
+      <org xml:id="ORG_HWARYU" cert="medium">
+        <orgName type="main">화류계</orgName>
+        <note type="source-ids">구간 원 ID: 11-20:HWARYU</note>
+      </org>
+      <org xml:id="ORG_ILHANSEOBANG" cert="medium">
+        <orgName type="main">일한서방</orgName>
+        <note type="source-ids">구간 원 ID: 21-30:ILHANSEOBANG</note>
+      </org>
+      <org xml:id="ORG_JINMUNG" cert="medium">
+        <orgName type="main">진명</orgName>
+        <note type="source-ids">구간 원 ID: 81-90:JINMUNG</note>
+      </org>
+      <org xml:id="ORG_KSE" cert="medium">
+        <orgName type="main">경성교육회</orgName>
+        <note type="source-ids">구간 원 ID: 61-70:KSE</note>
+      </org>
+      <org xml:id="ORG_MARUZEN" cert="medium">
+        <orgName type="main">마루젠</orgName>
+        <note type="source-ids">구간 원 ID: 21-30:MARUZEN</note>
+      </org>
+      <org xml:id="ORG_NEWSPAPER" cert="medium">
+        <orgName type="main">신문사</orgName>
+        <note type="source-ids">구간 원 ID: 121-126:NEWSPAPER</note>
+      </org>
+      <org xml:id="ORG_O29" cert="medium">
+        <orgName type="main">양잠회사</orgName>
+        <note type="source-ids">구간 원 ID: 91-100:O29</note>
+      </org>
+      <org xml:id="ORG_PJM" cert="medium">
+        <orgName type="main">박씨 문중</orgName>
+        <note type="source-ids">구간 원 ID: 61-70:PJM</note>
+      </org>
+      <org xml:id="ORG_POLICE" cert="medium">
+        <orgName type="main">안동파출소</orgName>
+        <note type="source-ids">구간 원 ID: 1-10:POLICE</note>
+      </org>
+      <org xml:id="ORG_SAH" cert="medium">
+        <orgName type="main">사범학교</orgName>
+        <note type="source-ids">구간 원 ID: 101-110:SAH</note>
+      </org>
+      <org xml:id="ORG_SJD" cert="medium">
+        <orgName type="main">삼중당</orgName>
+        <note type="source-ids">구간 원 ID: 31-40:ORG-SJD</note>
+      </org>
+      <org xml:id="ORG_SMG" cert="medium">
+        <orgName type="main">신문관</orgName>
+        <note type="source-ids">구간 원 ID: 31-40:ORG-SMG</note>
+      </org>
+      <org xml:id="ORG_STUDENT_DORM" cert="medium">
+        <orgName type="main">학생 기숙관</orgName>
+        <note type="source-ids">구간 원 ID: 21-30:STUDENT_DORM</note>
+      </org>
+      <org xml:id="ORG_SUKMUNG" cert="medium">
+        <orgName type="main">숙명</orgName>
+        <note type="source-ids">구간 원 ID: 81-90:SUKMUNG</note>
+      </org>
+      <org xml:id="ORG_UENO_MUSIC_SCHOOL" cert="medium">
+        <orgName type="main">상야 음악학교</orgName>
+        <note type="source-ids">구간 원 ID: 121-126:UENO_MUSIC_SCHOOL</note>
+      </org>
+      <org xml:id="ORG_UMIGWAN" cert="medium">
+        <orgName type="main">우미관</orgName>
+        <note type="source-ids">구간 원 ID: 21-30:UMIGWAN</note>
+      </org>
+    </listOrg>
+    <listObject>
+      <object xml:id="S61_JAHAENGGEO">
+        <objectIdentifier>
+          <objectName>자행거</objectName>
+        </objectIdentifier>
+      </object>
+      <object xml:id="S61_POLARIS">
+        <objectIdentifier>
+          <objectName>북극성</objectName>
+        </objectIdentifier>
+      </object>
+      <object xml:id="S61_SIRIUS">
+        <objectIdentifier>
+          <objectName>백랑성</objectName>
+        </objectIdentifier>
+      </object>
+      <object xml:id="S61_CANOPUS">
+        <objectIdentifier>
+          <objectName>노인성</objectName>
+        </objectIdentifier>
+      </object>
+    </listObject>
+    <list type="roles">
+      <item xml:id="S61_ROLE_GAMSA">감사</item>
+      <item xml:id="S61_ROLE_DOJANGGWAN">도장관</item>
+    </list>
+  </standOff>
+  <text>
+    <body>
+      <div type="chapter" n="15" resp="#enc11-20" source="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/1%EC%9E%A5~20%EC%9E%A5">
+        <head>15장</head>
+        <p>기다리면 <date type="duration" dur="P1M">한 달</date>의 세월도 퍽 멀다. <persName ref="#PYC">영채</persName>는 차차 <rs type="person" ref="#PJS">아버지</rs>의 생각을 하게 되었다. <rs type="person" ref="#PJS">아버지</rs>의 그 무섭게 여위고 침한(수척한) 얼굴과 움쑥 들어간 눈과 황톳물 들인 옷과 <rs type="person" ref="#S11_GAMSU">그 수염 많이 난 간수</rs>와 쇠줄을 허리에 매고 똥통을 나르던 사람들의 생각이 나기 시작한다. <persName ref="#PYC">영채</persName>는 <rs type="person" ref="#PYC">제</rs>가 입은 곱고 따뜻한 의복을 볼 때마다, 아침 저녁 먹는 맛나는 음식을 볼 때마다 <rs type="person" ref="#PJS">아버지</rs>의 가엾은 모양이 눈에 보인다. <persName ref="#PYC">영채</persName>는 점점 쾌활한 빛이 없어지고 음식도 잘 먹지 아니하고 가끔 혼자 앉아서 울기도 하였다. <rs type="person" ref="#KUR_W">부인</rs>과 <rs type="person" ref="#KUR_SIS">그 처녀</rs>는 여전히 다정하게 위로하여 주건마는 그 위로를 받는 것도 잠시 몇 날이요, <rs type="person" ref="#KUR_W">부인</rs>도 <rs type="person" ref="#KUR_SIS">처녀</rs>도 없는 데 혼자 앉았으면 자연히 눈물이 흐른다. <persName ref="#PYC">영채</persName>는 <said who="#PYC" aloud="false" direct="true"> 어찌하여 <rs type="person" ref="#PJS">그 아버지</rs>와 <rs type="person" ref="#YC_BROTHERS">두 오라버니</rs>를 구원하지 못할까. <rs type="place" ref="#PL_PYONGYANG_PRISON">옥</rs>에서 나오게 할 수가 없을까. 아주 나오게는 하지 못하더라도 옷이라도 좀 깨끗이 입고 음식이나 맛나는 것을 잡수시도록 할 수가 없을까. 들으니, <rs type="place" ref="#PL_PYONGYANG_PRISON">감옥</rs>에서는 콩 절반 쌀 절반 두고 지은 밥을 먹는다는데, <rs type="person" ref="#PJS">아버지</rs>께서 저렇게 수척하심도 나 많은 이가 음식이 부족하여 그러함이 아닌가. 옛날 책을 보면, 혹 <rs type="person" ref="#GIRL">어떤 처녀</rs>가 <rs type="person" ref="#GIRL">제</rs> 몸을 팔아서 죄에 빠진 부모를 구원하였다는데, <rs type="person" ref="#PYC">나</rs>도 그렇게나 하였으면……</said> 이렇게 생각하고 <persName ref="#PYC">영채</persName>가 하루는 <rs type="person" ref="#KUR">그 사람</rs>에게 이 뜻을 고하였다. <rs type="person" ref="#KUR">그 사람</rs>은 <persName ref="#PYC">영채</persName>의 뜻을 칭찬하면서, “<said who="#KUR" direct="true" aloud="true">돈만 있으면 음식도 들일 수 있고, 혹 <rs type="place" ref="#PL_PYONGYANG_PRISON">옥</rs>에서 나오시게도 할 수 있건마는……</said>” 하고 <persName ref="#PYC">영채</persName>의 얼굴을 보았다. <persName ref="#PYC">영채</persName>는 옛말을 생각하였다. 그때 <rs type="person" ref="#PJS">아버지</rs>께서 제 몸을 팔아 그 돈으로 그 아버지의 죄를 속한 <rs type="person" ref="#GIRL">옛날 처녀</rs>의 말을 들을 제, 아직 <measure type="age" unit="year" quantity="10">열 살</measure>이 넘지 못하였던 <persName ref="#PYC">영채</persName>는 눈물을 흘리며 <rs type="person" ref="#PYC">나</rs>도 그리하였으면 한 일이 있음을 생각하였다. <persName ref="#PYC">영채</persName>는 <rs type="person" ref="#KUR">그 사람</rs>이, ‘<said who="#KUR" direct="true" aloud="true">돈만 있으면 음식도 들일 수도 있고 혹 <rs type="place" ref="#PL_PYONGYANG_PRISON">옥</rs>에서 나오시게도 할 수 있다</said>’는 말을 듣고, <rs type="person" ref="#PYC">나</rs>도 그렇게 할까 하였다. <rs type="person" ref="#KUR">그 사람</rs>이 다시, ‘<said who="#KUR" direct="true" aloud="true">그러나 돈이 있어야 하지</said>’ 하고 <persName ref="#PYC">영채</persName>의 얼굴을 보며 웃을 때에 <persName ref="#PYC">영채</persName>는 생각하기를, <said who="#PYC" direct="true" aloud="false">옳지, <rs type="person" ref="#KUR">이 어른</rs>도 <rs type="person" ref="#PYC">내</rs>가 <rs type="person" ref="#GIRL">옛날 처녀</rs>의 하던 일을 하라고 권하는 뜻이라</said> 하였다. <said who="#PYC" direct="true" aloud="false"> <rs type="person" ref="#PYC">내</rs>가 이제 <rs type="person" ref="#GIRL">옛날 처녀</rs>의 본을 받아 <rs type="person" ref="#PYC">내</rs> 몸을 팔아 돈만 얻으면 <rs type="person" ref="#PJS">아버지</rs>와 <rs type="person" ref="#YC_BROTHERS">오라버니</rs>는 <rs type="place" ref="#PL_PYONGYANG_PRISON">옥</rs>에서 나오시렷다. (<rs type="place" ref="#PL_PYONGYANG_PRISON">옥</rs>에서 나오시면 <rs type="person" ref="#PYC">나</rs>를 칭찬하시렷다.) 세상 사람이 <rs type="person" ref="#PYC">나</rs>를 효녀라고 칭찬하렷다. <rs type="person" ref="#GIRL">옛날 처녀</rs> 모양으로 책에 기록하여 여러 처녀들이 읽고 <rs type="person" ref="#PYC">나</rs>와 같이 울며 칭찬하렷다. 그러나 <rs type="person" ref="#PYC">내</rs>가 <rs type="person" ref="#PYC">내</rs> 몸을 팔아 부모와 형제를 구원하지 아니하면 <rs type="person" ref="#KUR">이 어른</rs>과 세상 사람이 다 <rs type="person" ref="#PYC">나</rs>를 불효한 계집이라고 비웃으렷다.</said> 또 그 동안 <rs type="place" ref="#PL_KUR_HOUSE">이 집</rs>에 있어 보니 <rs type="person" ref="#KUR_W">그 부인</rs>도 본래 기생이요, <rs type="person" ref="#KUR_SIS">그 처녀</rs>도 지금 기생 공부를 한다 하매 매일 놀러 오는 <rs type="person" ref="#S11_GISAENG">기생들</rs>도 다 얼굴도 좋고 옷도 잘 입고 마음들도 다 착한데…… 하였다. <rs type="person" ref="#S11_GISAENG">기생</rs>이란 다 좋은 처녀들이어니 하였다. 더구나 <rs type="person" ref="#S11_GISAENG">그 기생들</rs>이 다 글씨를 잘 쓰고 글을 잘 아는 것을 보고, <rs type="person" ref="#S11_GISAENG">기생들</rs>은 다 공부도 잘한 처녀들이라 하였다. 그래서 <persName ref="#PYC">영채</persName>는 결심하였다. 그러고 <rs type="person" ref="#KUR">그 사람</rs>께, “<said who="#PYC" direct="true" aloud="true">저는 결심하였습니다. <rs type="person" ref="#PYC">저</rs>도 기생이 되렵니다. <rs type="person" ref="#PYC">저</rs>도 글을 좀 배웠습니다. 그래서 그 돈으로 <rs type="person" ref="#PJS">아버지</rs>를 구원하려 합니다</said>” 하고 <persName ref="#PYC">영채</persName>는 알 수 없는 기쁨과 일종의 자랑을 감각하였다. <rs type="person" ref="#KUR">그 사람</rs>은 <persName ref="#PYC">영채</persName>의 등을 만지며, “<said who="#KUR" direct="true" aloud="true">참 기특하다. 효녀로다. 그러면 <rs type="person" ref="#PYC">네</rs> 뜻대로 주선하여 주마</said>” 하였다. </p>
+        <p>이리하여 <persName ref="#PYC">영채</persName>는 기생이 된 것이라. <persName ref="#PYC">영채</persName>는 결코 기생이 되고 싶어서 된 것이 아니요, 행여나 늙으신 <rs type="person" ref="#PJS">부친</rs>을 구원할까 하고 기생이 된 것이라. 기실 제 몸을 판 돈으로 <rs type="person" ref="#PJS">부친</rs>과 <rs type="person" ref="#YC_BROTHERS">형제</rs>를 구원치만 못할 뿐더러 주선하여 주마 하던 <rs type="person" ref="#KUR">그 사람</rs>이 <persName ref="#PYC">영채</persName>의 몸값 <measure type="currency" quantity="200" unit="원">이백 원</measure>을 받아 가지고 집과 아내도 다 내어버리고 어디로 도망을 갔건마는, 또 <persName ref="#PYC">영채</persName>가 <rs type="person" ref="#PJS">그 부친</rs>을 구하려고 제 몸을 팔아 기생이 되었단 말을 듣고 <rs type="person" ref="#PJS">그 아버지</rs>가 절식 자살을 하였건마는―그러나 <persName ref="#PYC">영채</persName>가 기생이 된 것은 제가 되고 싶어 된 것이 아니라, 온전히 늙으신 <rs type="person" ref="#PJS">부친</rs>과 <rs type="person" ref="#YC_BROTHERS">형제</rs>를 구원하려고 하였다. </p>
+        <p>그렇건마는 이 줄을 누가 알아주랴. 하늘과 신명은 알건마는 화식 먹는 사람이야 이 줄을 누가 알아주랴. <rs type="person" ref="#PYC">내</rs>가 이제 이런 말을 한들 <persName ref="#LHS">형식</persName>이가 이 말을 믿어 주랴. <said who="#LHS" aloud="false" direct="true">아마도 네가 행실이 부정하여 창기의 몸이 되었거늘, 이제 와서 점점 낫살이 많아 가고 창기생활에 염증이 나므로 네가 나를 속임이로다</said>, 하고 도리어 <rs type="person" ref="#PYC">나</rs>를 비웃지 아니할까. <rs type="person" ref="#PYC">내</rs>가 기생이 된 지 이삼 삭 후에 <placeName ref="#PL_PYONGYANG_PRISON">감옥</placeName>에 <rs type="person" ref="#PJS">아버지</rs>를 찾았더니, <rs type="person" ref="#PJS">아버지</rs>께서 <rs type="person" ref="#PYC">내</rs>가 기생이 되었다는 말을 듣고 와락 성을 내어, “<said who="#PJS" direct="true" aloud="true">이년아! 이 우리 빛난 가문을 더럽히는 년아! 어린 계집이 뉘 꼬임에 들어 벌써 몸을 더럽혔느냐!</said>” 하고 <rs type="person" ref="#PYC">내</rs>가 행실이 부정하여 기생이 된 줄로 알으시고 마침내 자살까지 하셨거든, <rs type="person" ref="#PJS">부모</rs>조차 이러하거든 하물며 <persName ref="#LHS">형식</persName>이야 어찌 <rs type="person" ref="#PYC">내</rs> 말을 신용을 하랴. <date>오늘 아침</date> <persName ref="#LHS">형식</persName>을 찾으려고 결심할 때에는 <persName ref="#LHS">형식</persName>에게 그 동안 지내 온 말을 다 하려 하였더니, 이러한 생각이 나매 그만 그러한 결심도 다 풀어지고, 슬픈 생각과 원망스러운 생각만 가슴에 북받쳐 오를 뿐이다. 아아, 세상에는 다시 <rs type="person" ref="#PYC">내</rs> 진정을 들어 줄 곳이 없는가. </p>
+        <p>이렇게 생각하고 <persName ref="#PYC">영채</persName>는 후 하고 한숨을 쉬며 눈물을 씻고 <persName ref="#LHS">형식</persName>과 <rs type="person" ref="#HNP">노파</rs>를 보았다. <persName ref="#LHS">형식</persName>은 다정한 눈으로 <persName ref="#PYC">영채</persName>의 얼굴을 보며 그 후에 지내 온 이야기를 기다리고, <rs type="person" ref="#HNP">노파</rs>는 <persName ref="#PYC">영채</persName>의 등을 어루만지며 코를 푼다. </p>
+        <p>“<said who="#LHS" direct="true" aloud="true">그래, <rs type="person" ref="#AKHAN">그 악한</rs>의 손에서 벗어난 뒤에는 어찌 되었습니까</said>” 하고 <persName ref="#LHS">형식</persName>은 <persName ref="#PYC">영채</persName>의 이야기를 재촉한다. <persName ref="#PYC">영채</persName>는 이윽고 (<persName ref="#LHS">형식</persName>을 보더니) 눈물을 씻고 일어나면서, </p>
+        <p>“<said who="#PYC" direct="true" aloud="true">일후에 또 말씀드리겠습니다.</said>”</p>
+        <p>“<said who="#LHS" direct="true" aloud="true">왜 그러셔요?</said>” 하는 <persName ref="#LHS">형식</persName>의 만류함도 듣지 아니하고, “<said who="#LHS" direct="true" aloud="true">어디 계십니까</said>” 하는 질문도 대답지 아니하고 계집아이를 데리고 일어나 간다. <persName ref="#LHS">형식</persName>과 <rs type="person" ref="#HNP">노파</rs>는 서로 보며, </p>
+        <p>“<said who="#LHS" direct="true" aloud="true">웬일이오?</said>” 하였다.</p>
+      </div>
+      <div type="chapter" n="16" resp="#enc11-20" source="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/1%EC%9E%A5~20%EC%9E%A5">
+        <head>16장</head>
+        <p><persName ref="#PYC">영채</persName>가 하던 말을 그치고 갑자기 일어나 나가는 양을 보고 <persName ref="#LHS">형식</persName>은 한참 망연히 섰다가 모자도 아니 쓰고 문 밖에 뛰어나갔다. 그러나 하고많은 행인 중에 <persName ref="#PYC">영채</persName>의 거처를 알 수가 없었다. <persName ref="#LHS">형식</persName>은 <persName ref="#PYC">영채</persName>가 나올 때에 곧 뒤따라 나오지 아니한 것을 한하였다. <persName ref="#LHS">형식</persName>은 잠시 동안 행길로 오르락내리락하다가 낙심하여 집에 돌아왔다. <rs type="person" ref="#HNP">노파</rs>는 아직도 눈물을 흘리고 앉았더라. </p>
+        <p><persName ref="#LHS">형식</persName>은 혼자 책상에 의지하여 <persName ref="#PYC">영채</persName>의 일을 생각하였다. <said who="#LHS" aloud="false" direct="true"> <persName ref="#PYC">영채</persName>가 어찌하여 중간에 하던 이야기를 끊고 총총히 돌아갔는가.</said> <said who="#LHS" aloud="false" direct="true">왜 이야기를 하다가 말고 그렇게 슬피 울었는가.</said> <said who="#LHS" aloud="false" direct="true">아무리 하여도 그 까닭을 알 수가 없다.</said> <said who="#LHS" aloud="false" direct="true">혹 <rs type="person" ref="#LHS">내</rs>가 <persName ref="#PYC">영채</persName>에게 대하여 불만한 거동을 보였는가.</said> <said who="#LHS" aloud="false" direct="true">아니라, <rs type="person" ref="#LHS">나</rs>는 <persName ref="#PYC">영채</persName>의 말을 들을 때에 지극한 동정과 정성으로써 하였다.</said> <said who="#LHS" aloud="false" direct="true">아까 <persName ref="#PYC">영채</persName>가 물끄러미 <rs type="person" ref="#LHS">내</rs> 얼굴을 볼 때에 <rs type="person" ref="#LHS">나</rs>는 그 눈물 고인 맑은 눈을 보고 더할 수 없이 사랑하는 정이 생겼다.</said> <said who="#LHS" aloud="false" direct="true"><persName ref="#PYC">영채</persName>는 <rs type="person" ref="#LHS">내</rs> 얼굴에서 그 빛을 보았으려니, 그러면 어찌하여 하던 말을 중도에 끊고 그렇게 총총히 일어 갔는고.</said> <said who="#LHS" aloud="false" direct="true">암만하여도 <rs type="person" ref="#LHS">내</rs>게 차마 말하지 못할 무슨 깊은 사정이 있나 보다.</said> <said who="#LHS" aloud="false" direct="true">그러면 그것은 무슨 사정일까.</said> <said who="#LHS" aloud="false" direct="true"><rs type="person" ref="#LHS">나</rs>를 찾아올 때에는 아무러한 사정이라도 다 말하려고 왔겠거늘, 어찌하여 하던 말을 그치고 총총히 돌아갔는고.</said> <said who="#LHS" aloud="false" direct="true">옳다, 아까 <rs type="person" ref="#HNP">주인 노파</rs>가, ‘<said who="#HNP" direct="true" aloud="true">여학생 모양을 하였으나 암만해도 기생 같습데다</said>’하더니 참말 그러한가 보다.</said> <said who="#LHS" aloud="false" direct="true">홀몸으로 <placeName ref="#PL_PY">평양</placeName>에 왔다가 어떤 못된 놈이나 년의 꼬임에 들어 그만 기생이 되었는가 보다.</said> <said who="#LHS" aloud="false" direct="true"><placeName ref="#PL_SEL">서울</placeName>서 <rs type="person" ref="#PYC">기생</rs> 노릇을 하다가 어찌어찌 풍편에 <rs type="person" ref="#LHS">내</rs>가 여기 있단 말을 듣고 찾아왔던가 보다.</said> <said who="#LHS" aloud="false" direct="true">만일 그렇다 하면 그가 무슨 뜻으로 <rs type="person" ref="#LHS">나</rs>를 찾았을까.</said> <said who="#LHS" aloud="false" direct="true">어려서 같이 놀던 동무를 그리워서 한번 만나 보기나 하리라 하고 <rs type="person" ref="#LHS">나</rs>를 찾았을까.</said> <said who="#LHS" aloud="false" direct="true">그리하여 <rs type="person" ref="#LHS">나</rs>를 만나매, 옛날 생각이 나고 부모와 형제 생각이 나서 <rs type="person" ref="#LHS">나</rs>를 보고 울다가 마침내 신세 타령을 시작한 것일까.</said> <said who="#LHS" aloud="false" direct="true">그러다가 <rs type="person" ref="#PYC">제</rs>가 기생이 되었다는 말을 하면 <rs type="person" ref="#LHS">내</rs>가 <rs type="person" ref="#PYC">제</rs>게 대하여 불쾌한 생각을 품을까 저어하여 하던 말을 뚝 끊고 돌아갔음일까.</said> <said who="#LHS" aloud="false" direct="true">그러고 보면 <rs type="person" ref="#PYC">그</rs>는 실로 기생의 몸이 되었는가.</said> <said who="#LHS" aloud="false" direct="true">그 은혜 많은 <rs type="person" ref="#PJS">박선생</rs>의 따님이 그만 기생의 몸이 되었는가.</said> <said who="#LHS" aloud="false" direct="true">세상을 위하여 몸과 맘을 다 바치던 열성 있는 <rs type="person" ref="#PJS">박선생</rs>의 따님이 그만 세상의 유혹을 받아 부랑한 남자들의 노리갯감이 되었는가.</said> <said who="#LHS" aloud="false" direct="true">혹 어떤 <rs type="person" ref="#YUA">유야랑</rs>(<foreign xml:lang="zh">遊冶郞</foreign>)과 <date>오늘 저녁</date>에 만나기를 약속하고 그 약속한 시간이 오기 전에 잠깐 <rs type="person" ref="#LHS">나</rs>를 찾은 것이 아닌가.</said> <said who="#LHS" aloud="false" direct="true">또는 그 <rs type="person" ref="#YUA">유야랑</rs>(<foreign xml:lang="zh">遊冶郞</foreign>)을 만나러 가는 길에 잠깐 <rs type="place" ref="#PL_GYODONG">내 집</rs>에 들렀던 것이 아닌가.</said> <said who="#LHS" aloud="false" direct="true">그렇게 생각하면 그럴듯도 하다.</said> <said who="#LHS" aloud="false" direct="true">아까 <persName ref="#PYC">영채</persName>의 뒤를 따라 행길에 나갔을 때에 <placeName ref="#ORG_GYODONG_POLICE">교동파출소</placeName> 앞으로 어떤 키 큰 남자와 여자 하나가 어깨를 겯고 내려가는 양을 보았더니, 그러면 그것이 <persName ref="#PYC">영채</persName>던가.</said> <said who="#LHS" aloud="false" direct="true">그럴진대 지금 <persName ref="#PYC">영채</persName>는 어떤 요리점에 앉아서 어떤 부랑한 남자와 손을 마주잡고 안기며 안으며, 한 술잔에 술을 나눠 마시며 음란한 노래와 음란한 말로 더러운 쾌락을 취하렷다.</said> <said who="#LHS" aloud="false" direct="true">아까 여기서 눈물을 흘리던 그 눈에 남자를 후리는 추파를 띄우고 그 슬픈 신세를 말하던 그 입으로는 차마 입에 담지 못할 더러운 소리를 하렷다.</said> <said who="#LHS" aloud="false" direct="true">혹 지금 어떤 남자에게 안기어 더러운 쾌락을 탐하지나 아니하는가.</said> 이러한 생각을 하니 <persName ref="#LHS">형식</persName>의 흉중에 와락 불쾌한 생각이 난다. <said who="#LHS" aloud="false" direct="true">아까 <rs type="person" ref="#LHS">내</rs> 앞에서 하던 모든 가련한 모양이 말끔 일시의 외식이로다.</said> <said who="#LHS" aloud="false" direct="true"><rs type="person" ref="#PYC">제</rs> 신세를 듣고 눈물을 흘리는 <rs type="person" ref="#LHS">나</rs>와 <rs type="person" ref="#HNP">노파</rs>를 보고 속으로는 깔깔 웃었으리로다.</said> <said who="#LHS" aloud="false" direct="true">아아, 가증한 <rs type="person" ref="#PYC">계집</rs>이로다</said> 하였다. <said who="#LHS" aloud="false" direct="true">아아, <persName ref="#PYC">영채</persName>는 그만 버린 <rs type="person" ref="#PYC">계집</rs>이 되었구나.</said> <said who="#LHS" aloud="false" direct="true">더럽고 썩어진 <rs type="person" ref="#PYC">창기</rs>가 되고 말았구나.</said> <said who="#LHS" aloud="false" direct="true">부모를 잊고 형제를 잊고 유혹에 빠져 그만 개똥같이 더러운 몸이 되고 말았구나.</said> <said who="#LHS" aloud="false" direct="true"><rs type="person" ref="#PJS">박선생</rs>의 집은 그만 멸망하고 말았구나</said> 하였다. <persName ref="#LHS">형식</persName>은 머리를 들어 하염없이 방 안을 돌아보고, 책상머리에 있는 부채를 들어 훅훅 다는 얼굴을 부치며 툇마루에 나와 앉았다. 어디서 <orgName ref="#ORG_ACTIVITY">활동사진 음악대</orgName> 소리가 들리고 <placeName ref="#PL_GYODONG">교동 거리</placeName>로 지나가는 인력거의 방울 소리가 들린다. <persName ref="#LHS">형식</persName>은 흐트러진 생각을 수습지 못하여 좁은 마당으로 얼마 동안 거닐다가 방에 들어와 옷도 입은 채로 자리에 누웠다. <persName ref="#LHS">형식</persName>은 가만히 눈을 감았다. 그러나 <persName ref="#LHS">형식</persName>의 눈에는 울고 앉았는 <persName ref="#PYC">영채</persName>의 모양이 뚜렷이 보이고, <persName ref="#PYC">영채</persName>가 말하던 경력담이 환등 모양으로, 활동사진 모양으로 <persName ref="#LHS">형식</persName>의 주위에 얼른얼른 보인다. <placeName ref="#PL_ANJU">안주</placeName> <rs type="person" ref="#PJS">박선생</rs>의 <rs type="place" ref="#PL_ANJU">집</rs>을 떠날 때에 <rs type="person" ref="#LHS">자기</rs>가 <persName ref="#PYC">영채</persName>를 안고, ‘<said who="#LHS" direct="true" aloud="true">이제는 다시 못 보겠구나</said>’ 하던 양도 보이고, 외가를 뛰어나와 개를 데리고 달밤에 혼자 도망하는 <persName ref="#PYC">영채</persName>의 모양과 <placeName ref="#PL_SUKCHON">숙천</placeName> <rs type="place" ref="#PL_JUMAK">객점</rs>에서 어떤 <rs type="person" ref="#AKHAN">악한</rs>에게 붙들려 가던 양이 얼른얼른 보이고, 남복을 입은 <persName ref="#PYC">영채</persName>가 죽어 넘어진 개를 안고 새벽 외따른 길가에 앉아 우는 양도 보인다. 그러나 그 다음에는 활동사진이 뚝 끊어지고 한참이나 캄캄하였다가, 장구를 들고 부랑한 난봉들을 모시고 앉아 음탕한 얼굴로 음탕한 노래를 부르고 앉았는 <persName ref="#PYC">영채</persName>가 보이고, 또 어떤 놈과 베개를 같이 하고 누워 자는 양도 눈에 얼른얼른한다. </p>
+        <p>그러고는 또 아까 <rs type="person" ref="#LHS">자기</rs>가 <persName ref="#PYC">영채</persName>를 대하여 앉아서 생각하던 혼인생활이 보인다. <placeName ref="#PL_HOEDANG">회당</placeName>에서 성례하던 일, 즐거운 가정을 이뤘던 일, 아들과 딸을 낳았던 일이 마치 지나간 사실을 회상하는 모양으로 뚜렷하게 눈앞에 보인다. </p>
+        <p>“<said who="#LHS" aloud="true" direct="true">그만 <persName ref="#PYC">영채</persName>가 기생이 되고 말았구나!</said>”하고 <persName ref="#LHS">형식</persName>은 돌아누우며 자탄하였다. <persName ref="#LHS">형식</persName>은 이런 생각을 아니하리라 하고 몸을 흠칫하고 고개를 흔들었다. 그러고 잠이 들리라 하고 일부러 숨소리를 높였다. 그러나 얼마 아니하여 또 생각이 터져 나온다. 슬픈 신세 타령을 하며 눈물 고인 눈으로 <rs type="person" ref="#LHS">자기</rs>를 물끄러미 쳐다보는 <persName ref="#PYC">영채</persName>의 모양이 쑥 나선다. </p>
+      </div>
+      <div type="chapter" n="24" resp="#enc21-30" source="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/21%EC%9E%A5~40%EC%9E%A5">
+        <head>24장</head>
+        <p>
+          <persName ref="#LHS">형식</persName>은 교문을 나서서 집으로 돌아오며 생각하였다. 그 <persName ref="#PYC">월향</persName>이란 것이 <persName ref="#PYC">영채</persName>가 아닌가. 원래 <placeName ref="#PL_PY">평양</placeName> 기생으로 얼굴이 어여쁘고 아직 아무도 <rs type="person" ref="#PYC">그</rs>를 손에 넣은 사람이 없다 하니 <rs type="person" ref="#PYC">그</rs>가 과연 <persName ref="#PYC">영채</persName>인가. <persName ref="#PYC">영채</persName>가 <persName ref="#PYC">월향</persName>이란 이름으로 기생이 되어 이삼 삭 전에 <placeName ref="#PL_GYEONGSEONG">서울</placeName>에 올라와 지금 <placeName ref="#PL_HWAJANG">화류계</placeName>에 유명하게 되었는가. 그러나 아무도 일찍 <rs type="person" ref="#PYC">그</rs>를 손에 넣어 본 자가 (없다 하니, 그러면 <rs type="person" ref="#LHS">나</rs>를 생각하여) 절행을 지킴이 아닌가. 옳다, 그렇다. <rs type="person" ref="#PYC">그</rs>가 <rs type="person" ref="#LHS">나</rs>를 위하여 절행을 지킴이로다. 그런데 <rs type="person" ref="#PYC">그</rs>가 마음대로 손에 들지 아니하므로 돈 많은 호화객들이 <rs type="person" ref="#PYC">그</rs>를 아주 제 소유를 만들려 하여? 저 <rs type="person" ref="#BMS">배학감</rs> 같은 자가 다 <persName ref="#PYC">영채</persName>를 제 손에 넣으려 하여? 만일 <persName ref="#PYC">영채</persName>가 잘못되어 <persName ref="#BMS">배명식</persName> 같은 짐승 같은 자의 손에 든다 하면 <rs type="person" ref="#PYC">그</rs>의 일생이 어떻게 될까. <persName ref="#BMS">배명식</persName> 같은 자가 무슨 사람에게 대한 동정이 있을까. 다만 일시 색에 취하여 더러운 욕심을 채울 양으로 <persName ref="#PYC">영채</persName>를 장난감을 삼으려 함이로다. 더구나 <persName ref="#BMS">배명식</persName>은 삼 년 전에 <placeName ref="#PL_L19">동경</placeName>으로서 돌아와 칠팔 년간 홀로 <rs type="person" ref="#BMS">자기</rs>를 기다리고 늙어 오던 본처에게 애매한 간음이라는 죄명을 씌워 이혼하고 작년에 어떤 여학생과 새로 혼인을 한 자다. 신혼한 일년이 차지 못하여 벌써 다른 계집에게 손을 대려 하는 그런 무정한 놈의 첩이 되어? <rs type="person" ref="#LHS">내</rs> 은인의 딸이! 못 될 일이로다. 못 될 일이로다 하였다. 사오 인의 경쟁자가 있다 하고 <persName ref="#BMS">배명식</persName>도 거의 밤마다 <persName ref="#PYC">영채</persName>를 찾아간다 하니 그 육욕밖에 모르는 짐승 같은 사람들의 새에 끼여 <persName ref="#PYC">영채</persName>는 얼마나 괴로워하는고. 어제 <persName ref="#PYC">영채</persName>가 <rs type="person" ref="#LHS">나</rs>를 찾아옴도 이러한 괴로움을 견디다 못하여 마침내 <rs type="person" ref="#LHS">내</rs>게 의탁할 양으로 온 것이 아닐까. 와서 <rs type="person" ref="#LHS">내</rs> 의복과 거처가 극히 빈한함을 보매, <rs type="person" ref="#LHS">나</rs>에게 구원을 청하여도 무익할 줄을 알고 중도에 말을 그치고 돌아갔음이 아닐까. 이렇게 생각하면 <rs type="person" ref="#LHS">자기</rs>의 빈한함이 더욱 슬프기도 하고 부끄럽기도 하다. 과연 <persName ref="#LHS">형식</persName>은 <persName ref="#PYC">영채</persName>를 구원할 자격이 없다. 만일 <persName ref="#PYC">월향</persName>이라는 기생이 진실로 <persName ref="#PYC">영채</persName>라 하면 과연 <persName ref="#LHS">형식</persName>은 <persName ref="#PYC">영채</persName>를 구원할 능력이 없다. ‘<said who="#S21_UNKNOWN_TEACHER" aloud="true" direct="true">천 원 이상에 올라갔나 봅데다</said>’ 하는 아까 어느 <rs type="person" ref="#S21_UNKNOWN_TEACHER">교사</rs>의 하는 말을 생각하고 <persName ref="#LHS">형식</persName>은 한숨을 쉬었다. ‘<said who="#LHS" aloud="false" direct="true">천 원!</said>’ <rs type="person" ref="#LHS">내</rs>가 만일 <persName ref="#PYC">영채</persName>를 구원하려 하면―그 짐승 같은 사람들에게서 <persName ref="#PYC">영채</persName>를 구원하여 사람다운 살림을 하게 하려면 ‘<soCalled>천 원</soCalled>’이 있어야 하리로다. 그러나 <rs type="person" ref="#LHS">내</rs>게는 천 원이 있는가 하고 <persName ref="#LHS">형식</persName>은 <rs type="person" ref="#LHS">자기</rs>의 재산을 생각하여 보았다. <persName ref="#LHS">형식</persName>의 재산은 지금 <persName ref="#LHS">형식</persName>의 조끼 호주머니에 있는 반이나 닳아진 돈지갑뿐이라. 그 돈지갑은 <measure type="currency" quantity="10" unit="원">십 원</measure>짜리 지표를 가득하게 넣어도 <num value="200" atLeast="200" atMost="300">이삼백</num> 원이 들어갈까말까 한 것이라. 아직 <persName ref="#LHS">형식</persName>의 돈지갑에는 한번에 <measure type="currency" quantity="100" unit="원">백 원</measure>을 넣어 본 적도 없다. 일찍 <placeName ref="#PL_L19">동경</placeName>서 졸업하고 올 때에 어떤 친구의 호의로 양복값, 노비 합하여 <measure type="currency" quantity="80" unit="원">팔십 원</measure>을 넣어 본 적이 있을 뿐이니, 이것이 <persName ref="#LHS">형식</persName>의 일생 두고 처음으로 많은 돈을 가져 본 경험이라. <placeName ref="#PL_L19">동경</placeName>서 돌아온 지가 사오 년이니, 매삭에 <measure type="currency" quantity="10" unit="원">십 원</measure>씩만 저금을 하였더라도 <num value="500" atLeast="500" atMost="600">오륙백</num> 원의 저축은 있으련마는 <persName ref="#LHS">형식</persName>은 아직도 이 생활을 <rs type="person" ref="#LHS">자기</rs>의 진정한 생활로 여기지 아니하고 임시의 생활, 준비의 생활로 여기므로 몇 푼 아니 되는 월급을 저축할 생각은 없이 <rs type="person" ref="#LHS">제</rs>가 쓰고 남는 돈은 가난한 학생에게 나눠 주고 말았다. 그러나 <persName ref="#LHS">형식</persName>은 책을 사는 버릇이 있어 매삭 월급을 타는 날에는 반드시 <orgName ref="#ORG_ILHANSEOBANG">일한서방</orgName>에 가거나, <placeName ref="#PL_L19">동경</placeName>
+          <orgName ref="#ORG_MARUZEN">마루젠</orgName> 같은 책사에 <measure type="currency" quantity="5" unit="원">사오 원</measure>을 없이하여 <rs type="person" ref="#LHS">자기</rs>의 책장에 금자 박힌 책이 붇는 것을 유일의 재미로 여겼었다. 남들이 기생집에 가는 동안에, 술을 먹고 바둑을 두는 동안에, <rs type="person" ref="#LHS">그</rs>는 새로 사온 책을 읽기로 유일한 벗을 삼았다. 그래서 <rs type="person" ref="#LHS">그</rs>는 붕배간에도 독서가라는 칭찬을 듣고 학생들이 <rs type="person" ref="#LHS">그</rs>를 존경하는 또한 이유는 <rs type="person" ref="#LHS">그</rs>의 책장에 <rs type="person" ref="#LHS">자기</rs>네가 알지 못하는 영문, 덕문의 금자 박힌 책이 있음이었다. <rs type="person" ref="#LHS">그</rs>는 항상 말하기를, <said who="#LHS" aloud="true" direct="true">우리 <placeName ref="#PL_JS">조선</placeName> 사람의 살아날 유일의 길은 우리 <placeName ref="#PL_JS">조선</placeName> 사람으로 하여금 세계에 가장 문명한 모든 민족, 즉 우리 <placeName ref="#PL_JAPAN_2">내지</placeName>(일본) 민족만한 문명 정도에 달함에 있다</said> 하고, 이리함에는 <placeName ref="#PL_JS">우리나라</placeName>에 크게 공부하는 사람이 많이 생겨야 한다 하였다. 그러므로 <rs type="person" ref="#LHS">그</rs>가 생각하기를, 이런 줄을 자각한 <rs type="person" ref="#LHS">자기</rs>의 책임은 아무쪼록 책을 많이 공부하여 완전히 세계의 문명을 이해하고 이를 <placeName ref="#PL_JS">조선</placeName> 사람에게 선전함에 있다 하였다. <rs type="person" ref="#LHS">그</rs>가 책에 돈을 아끼지 아니하고 재주 있는 학생을 극히 사랑하며 힘있는 대로 <rs type="person" ref="#LHS">그네</rs>를 도와 주려 함도 실로 이를 위함이라.</p>
+        <p>그러나 ‘<said who="#LHS" aloud="false" direct="true">천 원</said>’을 어찌하는고 하고 <persName ref="#LHS">형식</persName>의 마음은 괴로웠다. 전달에 탄 월급 <measure type="currency" quantity="35" unit="원">삼십오 원</measure> 중에 <measure type="currency" quantity="5" unit="원">오 원</measure>은 플라톤 전집 값으로 <placeName ref="#PL_L19">동경</placeName> 책사에 부치고 <measure type="currency" quantity="10" unit="원">십 원</measure>은 학생들에게 갈라 주고, <measure type="currency" quantity="8" unit="원">팔 원</measure>은 <rs type="person" ref="#S21_NOPA">주인 노파</rs>에게 밥값으로 주고, 이제 그 돈지갑에 남은 것이 <measure type="currency" quantity="5" unit="원">오 원</measure> 지표 한 장과 은전이 좀 있을 뿐이라. 아아, ‘<said who="#LHS" aloud="false" direct="true">천 원</said>’을 어찌하는가 하고 <persName ref="#LHS">형식</persName>의 마음은 더욱 괴로워 간다. ‘<said who="#LHS" aloud="false" direct="true">천 원! 천 원!</said>’ ‘<said who="#LHS" aloud="false" direct="true">천 원</said>’이 어디서 나는가. <persName ref="#LHS">형식</persName>은 손수건으로 땀을 씻으며, “<said who="#LHS" aloud="true" direct="true">천 원이 어디서 나는가</said>” 하고 소리를 내어 탄식하였다. 이렁저렁 <placeName ref="#PL_GYODONG">교동</placeName>
+          <rs type="place" ref="#PL_GYODONG">자기 숙소</rs> 앞에 다다랐을 때에 어떤 청년 <num value="2" type="cardinal">이삼</num> 인이 모두 번쩍하는 양복에 반쯤 취하여 비스듬히 인력거를 타고 기생을 앞세우고 기운차게 방울을 울리며 <placeName ref="#PL_CMG">철물교</placeName>를 향하여 내어닫는다. <persName ref="#LHS">형식</persName>은 성큼 뛰어 인력거를 피하여 주고 우뚝 서서 먼지를 일으키며 달려가는 <num value="6" type="cardinal">여섯</num> 채 인력거를 보고, “<said who="#LHS" aloud="true" direct="true">천 원이 있기는 있구나!</said>” 하였다. 과연 지금 기생을 앞세우고 인력거를 몰아가는 청년들에게는 ‘<said who="#LHS" aloud="false" direct="true">천 원</said>’이 아니라 ‘<said who="#LHS" aloud="false" direct="true">만 원</said>’도 있기는 있다. <persName ref="#LHS">형식</persName>은 이윽히 그 자리에 섰다가 고개를 푹 숙이고 무슨 생각을 하면서 바람 한 점 아니 들어오는 <rs type="place" ref="#PL_GYODONG">자기의 숙소</rs>로 들어갔다.</p>
+      </div>
+      <div type="chapter" n="31" resp="#enc31-40" source="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/21%EC%9E%A5~40%EC%9E%A5">
+        <head>31장</head>
+        <p>
+          <persName ref="#PYC">영채</persName>는 그 동안 <rs type="person" ref="#GISAENG31">여러 기생</rs>을 보았다. 그러고 <rs type="person" ref="#GISAENG31">그네들</rs> 중에 어떠한 사람이 있는가 보았다. <persName ref="#PYC">영채</persName>가 ‘<said who="#PYC" aloud="true" direct="true">형님</said>’ 하고 정답게 지내던 자도 수십 인이요, ‘<said who="#PYC" aloud="true" direct="true">야, 네더냐</said>’ 하고 동무로 지내던 자도 수십 인이요, <persName ref="#PYC">영채</persName>더러 ‘<said who="#GISAENG31" aloud="true" direct="true">형님!</said>’ 하고 정답게 따르던 자도 몇 사람이 있었다.</p>
+        <p>
+          <persName ref="#PYC">영채</persName>가 <placeName ref="#PL_PY">평양</placeName>서 기생이 되어 맨 처음 ‘<said who="#PYC" aloud="true" direct="true">형님</said>’ 하고 정들인 기생은 <persName ref="#GWH">계 월화</persName>라 하는 얼굴 곱고 소리 잘하는 사람이었다. 그때에 <placeName ref="#PL_PY">평양</placeName> 화류계에 풍류 남자들의 눈은 실로 이 <persName ref="#GWH">월화</persName> 한 사람에게 모였었다. <persName ref="#GWH">월화</persName>는 단율도 잘 짓고 묵화도 남 지지 아니하게 쳤다. 그래서 <persName ref="#GWH">월화</persName>는 매우 자존하는 마음이 있어서 여간한 남자는 가까이하지도 아니하였다. 그러므로 퇴맞은 남자들에게는 ‘<said who="#SUITORS31" aloud="true" direct="true">교만한 년</said>’ ‘<said who="#SUITORS31" aloud="true" direct="true">괘씸한 년</said>’이라는 책망도 듣고, 그 소위 <rs type="person" ref="#S31_MOTHER">어미</rs> 되는 <rs type="person" ref="#S31_MOTHER">노파</rs>에게는 ‘<said who="#S31_MOTHER" aloud="true" direct="true">손님께 공손하라</said>’는 경계도 들었다. 그러나 <persName ref="#GWH">월화</persName>는 <rs type="person" ref="#GWH">자기</rs>의 얼굴과 재주를 높이 믿었다. 그래서 <rs type="person" ref="#GWH">제</rs> 눈에 낮게 보이는 손님을 대할 때에는, “<said who="#GWH" aloud="true" direct="true">솔이 솔이 하니 무슨 솔이로만 여겼던가 / 천인 절벽에 낙락장송 <rs type="person" ref="#LYRIC_SOL">내</rs> 기로다 / 길 아래 초동의 낫이야 걸어 볼 줄 있으랴</said>” 하는 <persName ref="#SOLI">솔이〔<foreign xml:lang="zh">松伊</foreign>〕</persName>가 지은 시조를 불렀다. 그래서 <rs type="person" ref="#GISAENG31">
+            <rs type="person" ref="#GWH">그</rs>의 친구들</rs>은 <persName ref="#GWH">월화</persName>를 ‘솔이’라고 별명을 지었다. 실로 <persName ref="#GWH">월화</persName>의 이상은 ‘<persName ref="#SOLI">솔이</persName>’였었다. <persName ref="#PYC">영채</persName>가 <persName ref="#GWH">월화</persName>를 사랑하게 된 것도 이 때문이라. <persName ref="#PYC">영채</persName>의 눈에 <persName ref="#GWH">월화</persName>라는 기생은 족히 열녀전에 들어갈 만하다 하였다. 그러고 ‘<persName ref="#SOLI">솔이</persName>’라는 기생이 어떠한 기생인지도 모르면서 <persName ref="#GWH">월화</persName>가 <persName ref="#SOLI">솔이</persName>를 이상으로 하는 것을 보고 <rs type="person" ref="#PYC">자기</rs>도 그 모양으로 <persName ref="#SOLI">솔이</persName>를 이상으로 하였다. <persName ref="#PYC">영채</persName>가 일찍 <persName ref="#GWH">월화</persName>에게 안기며, “<said who="#PYC" aloud="true" direct="true">
+            <rs type="person" ref="#GWH">형님</rs>! <rs type="person" ref="#GWH">형님</rs>과 <rs type="person" ref="#PYC">저</rs>와 <persName ref="#SOLI">솔이</persName>와 <rs type="person" ref="#PYC #GWH #SOLI">세 사람</rs>이 친구가 됩시다</said>” 한 일이 있었다. 그러고 <said who="#PYC" aloud="false" direct="true">
+            <rs type="person" ref="#PYC">나</rs>도 반드시 <persName ref="#GWH">월화</persName>
+            <rs type="person" ref="#GWH">형님</rs>과 같이 <persName ref="#SOLI">솔이</persName>가 되리라</said> 하였다. </p>
+        <p>
+          <persName ref="#GWH">월화</persName>의 얼굴과 재주를 보고 <rs type="person" ref="#SUITORS31">여러 남자</rs>가 침을 흘리며 모여들었다. 그러한 사람들 중에는 부자도 있고 미남자도 있었다. <rs type="person" ref="#SUITORS31">그 사람들</rs>은 다투어 옷을 잘 입고 금시계와 금반지를 끼고 아무리 하여서라도 <persName ref="#GWH">월화</persName>의 사랑을 얻으려 하였다. 그러나 <persName ref="#GWH">월화</persName>가 머릿속에 그리는 남자는 그러한 경박자는 아니었다. <persName ref="#GWH">월화</persName>는 이태백을 생각하고 고적(<foreign xml:lang="zh">高適</foreign>)과 왕창령(<foreign xml:lang="zh">王昌齡</foreign>) 같은 성당시대(<foreign xml:lang="zh">盛唐時代</foreign>)의 시인을 생각하고 양창곡(<foreign xml:lang="zh">楊昌曲</foreign>)과 이도령(<foreign xml:lang="zh">李道令</foreign>)을 생각하였다. 그러나 <persName ref="#GWH">월화</persName>의 주위에 모여드는 남자들 중에는 하나도 그러한 사람이 없고 다만 ‘<mentioned>돈</mentioned>’과 ‘<mentioned>육욕</mentioned>’이 있는 사람뿐이었다. <persName ref="#GWH">월화</persName>는 어느 요리점 같은 데 불려 갔다가 밤이 깊어 돌아오는 길에 <persName ref="#PYC">영채</persName>를 찾아와서는 흔히 눈물을 흘리며,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">
+            <persName ref="#PYC">영채</persName>야, 세상이 왜 이렇게 적막하냐. <placeName ref="#PL_PY">평양</placeName> 천지에 사람 같은 사람을 볼 수가 없구나</said>” 하였다. <persName ref="#PYC">영채</persName>는 아직 그것이 무슨 뜻인지는 모르거니와 대체 ‘<rs type="person" ref="#GWH">제</rs> 마음에 드는 사람’이 없다는 뜻이어니 하였다. 그러고는 <persName ref="#PYC">영채</persName>는 어린 생각에 ‘<said aloud="false" who="#PYC" direct="true">
+            <rs type="person" ref="#PYC">나</rs>는 <persName ref="#LHS">이형식</persName>이가 있는데</said>’ 하였다.</p>
+        <p>
+          <persName ref="#GWH">월화</persName>는 점점 세상을 비감하게 되었다. <rs type="person" ref="#GWH">그</rs>가 <persName ref="#PYC">영채</persName>에게 당시를 가르치다 흔히 <persName ref="#PYC">영채</persName>를 꼭 껴안고 눈물을 흘리며,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">
+            <persName ref="#PYC">영채</persName>야, <rs type="person" ref="#PYC">네</rs>나 <rs type="person" ref="#GWH">내</rs>나 왜 이러한 <placeName ref="#PL_JS">조선</placeName>에 났겠느냐</said>” 하였다. 그때에 <persName ref="#PYC">영채</persName>는 무슨 뜻인지 모르고,</p>
+        <p>“<said who="#PYC" aloud="true" direct="true">그러면 어디 났으면 좋겠소?</said>” 하였다. <persName ref="#GWH">월화</persName>는 <persName ref="#PYC">영채</persName>의 어린 것을 불쌍히 여기는 듯이,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">
+            <rs type="person" ref="#PYC">너</rs>는 아직 모르는구나</said>” 하였다. <persName ref="#GWH">월화</persName>는 성당시대 <placeName ref="#PL_GN">강남</placeName>에 나지 못한 것을 한하였다. 탁문군은 <rs type="person" ref="#GWH">자기</rs>언마는 봉황곡으로 <rs type="person" ref="#GWH">자기</rs>를 후리는 사마상여의 없음을 한하였다. <persName ref="#GWH">월화</persName>의 생각에는 <said who="#GWH" aloud="false" direct="true">하늘이 <placeName ref="#PL_DAEDONG_RIVER">대동강</placeName>을 내시매, <placeName ref="#PL_MRB">모란봉</placeName>을 또 내셨으니 <persName ref="#GWH">계월화</persName>는 <placeName ref="#PL_DAEDONG_RIVER">대동강</placeName>이 되려니와 누가 <placeName ref="#PL_MRB">모란봉</placeName>이 되어 봄에는 꽃으로, 가을에는 단풍으로 그 그림자를 <placeName ref="#PL_BBR">부벽루</placeName> 앞에 비추리요</said> 하였다.</p>
+        <p>
+          <persName ref="#GWH">월화</persName>는 <placeName ref="#PL_JS">조선</placeName> 사람의 무지하고 야속함을 원망하였다. 더구나 <placeName ref="#PL_PY">평양</placeName> 남자에 일개 시인이 없고 일개 문사가 없음을 한하였다. <rs type="person" ref="#GWH">그</rs>가 나이 이십이 되도록 한 번도 <rs type="person" ref="#GWH">자기</rs>의 뜻에 맞는 남자를 만나지 못하고 슬픈 마음과 세상을 경멸하는 비웃음으로 옛날 시를 읊고 <rs type="person" ref="#GWH">저</rs>도 시와 노래를 짓기로 유일의 벗을 삼았었다. 그러고 <persName ref="#PYC">영채</persName>를 사랑하여 친동생같이 귀애하며, 시 읽기와 시 짓기를 가르치고 마음이 슬픈 때에는 잘 알아듣지도 못하는 <persName ref="#PYC">영채</persName>에게 <rs type="person" ref="#GWH">자기</rs>의 회포를 말하였다. 그러할 때마다 <persName ref="#PYC">영채</persName>는 “<said who="#PYC" aloud="true" direct="true">
+            <rs type="person" ref="#GWH">형님</rs>!</said>” 하고 <persName ref="#GWH">월화</persName>의 가슴에 안겨 울었다.</p>
+        <p>일찍 어느 연회에 <placeName ref="#PL_PY">평양</placeName> 성내 소위 <rs type="person" ref="#PARTY_MEN31">일류 인사들</rs>과 <rs type="person" ref="#GISAENG_PARTY31">일등 명기</rs>가 일제히 모였다. 이(른 여름) 바람 잔잔한 <placeName ref="#PL_MRB">모란봉</placeName> 밑 <placeName ref="#PL_BBR">부벽루</placeName>가 그 회장이었다. 그때 <persName ref="#GWH">월화</persName>가 <persName ref="#PYC">영채</persName>에게, “<said who="#GWH" aloud="true" direct="true">야 <persName ref="#PYC">영채</persName>야, <rs type="person" ref="#PYC">너</rs>는 보느냐?</said>” 하고 한편 구석에 끌고 가서 귓속말을 하였다. “<said who="#PYC" aloud="true" direct="true">무엇이오?</said>” 하고 <persName ref="#PYC">영채</persName>는 좌석을 돌아보았다. <persName ref="#GWH">월화</persName>는 <persName ref="#PYC">영채</persName>의 귀에 입을 대고, “<said who="#GWH" aloud="true" direct="true">저기 모인 <rs type="person" ref="#PARTY_MEN31">저 사람들</rs>이 <placeName ref="#PL_PY">평양</placeName>의 일류 명사란다. 그런데 <rs type="person" ref="#PARTY_MEN31">저 소위 일류 명사</rs>란 것이 모두 다 허자비에게 옷 입혀 놓은 것이란다</said>” 하고 다시 <rs type="person" ref="#GISAENG_PARTY31">기생들</rs>을 가리키며, “<said who="#GWH" aloud="true" direct="true">
+            <rs type="person" ref="#GISAENG_PARTY31">저것들</rs>은 소리와 몸을 팔아먹고 사는 더러운 계집년들이란다</said>” 하였다. 그때에는 <persName ref="#PYC">영채</persName>가 열다섯 살이었다. 그러므로 전보다 분명하게 <persName ref="#GWH">월화</persName>의 말하는 뜻을 알아들었다. 그러고, “<said who="#PYC" aloud="true" direct="true">참 그렇소</said>” 하고 조고마한 고개를 까닥까닥 흔들었다. 이러한 말을 할 때에 <rs type="person" ref="#KYS_SON">어떤 양복 입은 신사</rs>가 웃으며 <persName ref="#GWH">월화</persName>의 곁에 오더니 목에 손을 얹으며, “<said who="#KYS_SON" aloud="true" direct="true">야 <persName ref="#GWH">월화</persName>야, 어째 여기 섰느냐</said>” 하고 끌고 가려 한다. <rs type="person" ref="#KYS_SON">이 신사</rs>는 그때에 한창 <persName ref="#GWH">월화</persName>에게 미쳤던 <placeName ref="#PL_PY">평양</placeName> 일부 <persName ref="#KYS">김윤수</persName>의 맏아들이니, 지금 나이 삼십여 세에 여태껏 하여 온 일이 기생 오입밖에 없었다. <persName ref="#GWH">월화</persName>는 무론 <rs type="person" ref="#KYS_SON">이 사람</rs>을 천히 여겼다. 그래서 <rs type="person" ref="#KYS_SON">이 사람</rs> 앞에서도 ‘<said who="#GWH" aloud="true" direct="true">솔이 솔이 하니</said>’를 불렀다. 이때에 <persName ref="#GWH">월화</persName>는 너무 불쾌하여, “<said who="#GWH" aloud="true" direct="true">왜 이러시오</said>” 하고 몸을 뿌리쳤다. 뒤에 알아본즉, 이때에 이 좌석에 <persName ref="#GWH">월화</persName>의 마음을 끄는 <rs type="person" ref="#HSM">어떤 신사</rs>가 있었더라. <rs type="person" ref="#HSM">그</rs>는 어떠한 사람이며 <rs type="person" ref="#HSM">그</rs>와 <persName ref="#GWH">월화</persName>와의 관계는 장차 어찌 될는고.</p>
+      </div>
+      <div type="chapter" n="32" resp="#enc31-40" source="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/21%EC%9E%A5~40%EC%9E%A5">
+        <head>32장</head>
+        <p>그 연회로서 돌아오는 길에 <persName ref="#PYC">영채</persName>는 <persName ref="#GWH">월화</persName>를 따라 <placeName ref="#PL_CRB">청류벽</placeName> 밑으로 산보하였다. 그때에 마침 <placeName ref="#PL_PY">평양</placeName>
+          <orgName ref="#ORG_PSH">패성중학</orgName>(<orgName ref="#ORG_DSH">대성학교</orgName>를 모델로 한 것임. 신문연재본과 <orgName ref="#ORG_SMG">신문관</orgName>본에는 모두 ‘<orgName ref="#ORG_PSH">패성학교</orgName>’로 되어 있으며, <orgName ref="#ORG_SJD">삼중당</orgName> 전집 이후 현재는 <orgName ref="#ORG_DSH">대성학교</orgName>로 고쳐져 있음. 이하 동일―편자 주)이라는 학교의 <rs type="person" ref="#STUDENTS32">학생 사오 인</rs>이 <placeName ref="#PL_CRB">청류벽</placeName> 바위 위에 서서 유쾌하게 노래를 부른다. 그 노래는 이러하다.</p>
+        <p>
+          <said who="#STUDENTS32" aloud="true" direct="true">굽이지는 <placeName ref="#PL_DAEDONG_RIVER">대동강</placeName>이</said>
+        </p>
+        <p>
+          <said who="#STUDENTS32" aloud="true" direct="true">
+            <placeName ref="#PL_NEUNGRA_ISLAND">능라도</placeName>를 싸고도니</said>
+        </p>
+        <p>
+          <said who="#STUDENTS32" aloud="true" direct="true">둥두렷한 <placeName ref="#PL_MRB">모란봉</placeName>이</said>
+        </p>
+        <p>
+          <said who="#STUDENTS32" aloud="true" direct="true">우쭐우쭐 춤을 추네</said>
+        </p>
+        <p>
+          <said who="#STUDENTS32" aloud="true" direct="true">
+            <placeName ref="#PL_CRB">청류벽</placeName>에 걸어앉아</said>
+        </p>
+        <p>
+          <said who="#STUDENTS32" aloud="true" direct="true">가는 물아 말을 들어</said>
+        </p>
+        <p>
+          <said who="#STUDENTS32" aloud="true" direct="true">청춘의 더운 피를</said>
+        </p>
+        <p>
+          <said who="#STUDENTS32" aloud="true" direct="true">네게 부쳐 보내고저</said>
+        </p>
+        <p>
+          <persName ref="#GWH">월화</persName>가 <persName ref="#PYC">영채</persName>의 소매를 당기며,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">얘, 저 노래를 듣느냐.</said>”</p>
+        <p>“<said who="#PYC" aloud="true" direct="true">매우 듣기 좋습니다.</said>”</p>
+        <p>
+          <persName ref="#GWH">월화</persName>는 한숨을 쉬며,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">저 속에 시인이 있기는 있고나</said>” 하고 잠연히 눈물을 흘렸다. <persName ref="#PYC">영채</persName>는 무슨 뜻인지 모르고 다만 <placeName ref="#PL_CRB">청류벽</placeName> 위에서 노래 부르던 <rs type="person" ref="#STUDENTS32">학생들</rs>을 보았다. <rs type="person" ref="#STUDENTS32">학생들</rs>은 여전히 노래를 부르는데 두루막자락이 바람에 펄펄 날린다. <persName ref="#PYC">영채</persName>도 어째 자연히 <rs type="person" ref="#STUDENTS32">그 학생들</rs>이 정다운 듯하고 알 수 없는 설움이 가슴에 떠오르는 듯하여 <persName ref="#GWH">월화</persName>의 어깨에 엎데어 <persName ref="#GWH">월화</persName>와 함께 울었다. <persName ref="#GWH">월화</persName>는 <persName ref="#PYC">영채</persName>를 안으며,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">
+            <persName ref="#PYC">영채</persName>야, 저 속에 참시인이 있느니라</said>” 하고 아까 하던 말을 또 한다. “<said who="#GWH" aloud="true" direct="true">
+            <rs type="person" ref="#PYC #GWH">우리</rs>가 날마다 만나는 사람들은 죽은 사람들이다. 그것들은 먹고 입고, 계집 희롱하는 것밖에 아무것도 없는 것들이니라. 그러나 <rs type="person" ref="#STUDENTS32">저 학생들</rs> 속에 참시인이 있느니라.</said>”</p>
+        <p>이때에 <rs type="person" ref="#LYRIC_STUDENT">학생</rs>이 또 다른 노래를 부른다.</p>
+        <p>
+          <said who="#LYRIC_STUDENT" aloud="true" direct="true">새벽빛이 솟는다</said>
+        </p>
+        <p>
+          <said who="#LYRIC_STUDENT" aloud="true" direct="true">해가 오른다</said>
+        </p>
+        <p>
+          <said who="#LYRIC_STUDENT" aloud="true" direct="true">땅 위에 만물이</said>
+        </p>
+        <p>
+          <said who="#LYRIC_STUDENT" aloud="true" direct="true">기뻐 춤을 추노나</said>
+        </p>
+        <p>
+          <said who="#LYRIC_STUDENT" aloud="true" direct="true">천하 사람 꿈꿀 제</said>
+        </p>
+        <p>
+          <said who="#LYRIC_STUDENT" aloud="true" direct="true">
+            <rs type="person" ref="#LYRIC_STUDENT">나</rs>만 일어나</said>
+        </p>
+        <p>
+          <said who="#LYRIC_STUDENT" aloud="true" direct="true">하늘을 우러러</said>
+        </p>
+        <p>
+          <said who="#LYRIC_STUDENT" aloud="true" direct="true">슬픈 노래 부르네</said>
+        </p>
+        <p>
+          <persName ref="#GWH">월화</persName>는 못 견디어하는 듯이 발을 동동 굴렀다. <persName ref="#PYC">영채</persName>더러,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">이애, 저기 올라가 보자.</said>”</p>
+        <p>그러자 이 말이 끝나기 전에 <rs type="person" ref="#STUDENTS32">학생들</rs>은 모자를 벗어 두르고 저편 고개로 넘어가고 말았다. <persName ref="#GWH">월화</persName>는 길가 돌 위에 펄썩 주저앉아서 아까 <rs type="person" ref="#STUDENTS32">학생들</rs>이 부르던 노래를 십여 차나 불러 보았다. <persName ref="#PYC">영채</persName>도 자연히 그 노래가 마음에 드는 듯하여 <persName ref="#GWH">월화</persName>와 함께 십여 차나 불렀다. 그러고 <persName ref="#GWH">월화</persName>는 한참이나 지금 <rs type="person" ref="#STUDENTS32">학생들</rs> 섰던 곳을 바라보았다. 그러나 <rs type="person" ref="#STUDENTS32">그 학생들</rs>은 다시는 보이지 아니하였다.</p>
+        <p>그로부터 <persName ref="#GWH">월화</persName>는 더욱 우는 날이 많게 되었다. <persName ref="#PYC">영채</persName>는 <persName ref="#GWH">월화</persName>와 함께 울고, 틈이 있는 대로는 <persName ref="#GWH">월화</persName>와 같이 있었다. <persName ref="#PYC">영채</persName>는 더욱더욱 <persName ref="#GWH">월화</persName>에게 정이 들고 <persName ref="#GWH">월화</persName>도 더욱더욱 <persName ref="#PYC">영채</persName>를 사랑하였다. 열다섯 살이나 된 <persName ref="#PYC">영채</persName>는 차차 <persName ref="#GWH">월화</persName>의 뜻을 알게 되었다. 뜻을 알게 될수록 <persName ref="#GWH">월화</persName>의 눈물에 동정하게 되었다. <persName ref="#PYC">영채</persName>도 점점 미인이라는 이름과 노래 잘하고 단율 잘 짓는다는 이름이 나서, <persName ref="#PYC">영채</persName>라는 오늘 아침에 핀 꽃을 제가 꺾으리라 하는 사람이 많게 되었다. 그리하여 일찍 <persName ref="#GWH">월화</persName>가 <placeName ref="#PL_BBR">부벽루</placeName>에서 하던 말이 무슨 뜻인지를 알게 되었다.</p>
+        <p>그러나 <placeName ref="#PL_BBR">부벽루</placeName> 연회 이래로 <persName ref="#GWH">월화</persName>의 변하고 괴로워하는 모양을 보매, 어린 <persName ref="#PYC">영채</persName>도 <persName ref="#GWH">월화</persName>에게 무슨 일이 생긴 줄은 짐작하였다. <persName ref="#PYC">영채</persName>도 이제는 남자가 그리운 생각이 나게 되었다. 못 보던 남자를 대할 때에는 얼굴도 후끈후끈하고, 밤에 혼자 자리에 누워 잘 때에는 품어 줄 누구가 있었으면 하는 생각이 나게 되었다. 한번은 <persName ref="#PYC">영채</persName>와 <persName ref="#GWH">월화</persName>가 연회에서 늦게 돌아와 한자리에서 잘 때에 <persName ref="#PYC">영채</persName>가 자면서 <persName ref="#GWH">월화</persName>를 꼭 껴안으며, <persName ref="#GWH">월화</persName>의 입을 맞추는 것을 보고 <persName ref="#GWH">월화</persName>는 혼자 웃으며, “<said who="#GWH" aloud="true" direct="true">아아, <rs type="person" ref="#PYC">너</rs>도 깨었구나― <rs type="person" ref="#PYC">네</rs> 앞에 설움과 고생이 있겠구나</said>” 하고 <persName ref="#PYC">영채</persName>를 깨워,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">
+            <persName ref="#PYC">영채</persName>야, <rs type="person" ref="#PYC">네</rs>가 지금 <rs type="person" ref="#GWH">나</rs>를 꼭 껴안고 입을 맞추더구나</said>” 하였다. <persName ref="#PYC">영채</persName>는 부끄러운 듯이 낯을 <persName ref="#GWH">월화</persName>의 가슴의(가슴에) 비비고 <persName ref="#GWH">월화</persName>의 하얀 젖꼭지를 물며, “<said who="#PYC" aloud="true" direct="true">
+            <rs type="person" ref="#GWH">형님</rs>이니 그렇지</said>” 하였다. 이만큼 <persName ref="#PYC">영채</persName>도 철이 났으므로 <persName ref="#GWH">월화</persName>의 눈물에는 반드시 무슨 뜻이 있으리라 하였다. 그러고 물어 볼까 물어 볼까 하면서도 자연히 <rs type="person" ref="#PYC">제</rs>가 부끄러워 물어 보지 못하고, 다만 <persName ref="#PYC">영채</persName> 혼자 생각에 아마 <persName ref="#GWH">월화</persName>가 그때 <placeName ref="#PL_CRB">청류벽</placeName>에서 노래 부르던 <rs type="person" ref="#LYRIC_STUDENT">학생</rs>을 생각하는 게로다 하였다. <persName ref="#PYC">영채</persName>의 눈에도 그 <placeName ref="#PL_CRB">청류벽</placeName>에서 노래 부르던 <rs type="person" ref="#LYRIC_STUDENT">학생</rs>의 모양이 잊히지를 아니한다. 무론 길에서 <placeName ref="#PL_CRB">청류벽</placeName>을 바라보면, 그 위에 선 사람의 얼굴의 윤곽이 보일 뿐이요 눈과 코도 잘 분별하지는 못하겠으나, 다만 거룩한 듯한 모양과 깨끗한 목소리와 뜻있고 아름다운 노래가 <rs type="person" ref="#PYC #GWH">두 여자</rs>의 가슴을 서느렇게 한 것이라. <rs type="person" ref="#STUDENTS32">그 청년들</rs>은 아마 무심하게 그 노래를 불렀으련마는 아직 ‘<mentioned>진실한 사람</mentioned>’, ‘<mentioned>정성 있는 사람</mentioned>’, ‘<mentioned>희망 있는 사람</mentioned>’, ‘<mentioned>사람다운 사람</mentioned>’을 만나 보지 못하던 <rs type="person" ref="#PYC #GWH">그네</rs>에게는 <rs type="person" ref="#STUDENTS32">그 학생들</rs>의 모양과 노래가 지극히 분명하게 청신하게 인상이 박힌 것이라. <persName ref="#PYC">영채</persName>는 가만히 그 노래 부르던 <rs type="person" ref="#STUDENTS32">학생들</rs>과, 지금껏 같이 놀던 소위 신사들을 비교할 때에 아무리 하여도 <rs type="person" ref="#LYRIC_STUDENT">그 학생</rs>이 정이 든다 하였다. <persName ref="#PYC">영채</persName>는 근래에 더욱 가슴속이 서늘하고 몸이 간질간질하고 자연히 마음이 적막함을 깨닫는다. <persName ref="#GWH">월화</persName>가 물끄러미 <rs type="person" ref="#PYC">자기</rs>의 얼굴을 볼 때에는, 혹 <rs type="person" ref="#PYC">자기</rs>의 속을 꿰뚫어보지나 아니하는가 하여 가만히 고개를 숙였다. <persName ref="#GWH">월화</persName>도 <persName ref="#PYC">영채</persName>의 마음이 점점 익어 옴을 깨달았다. 그러고 <rs type="person" ref="#GWH">자기</rs>의 과거를 생각하매, <persName ref="#PYC">영채</persName>의 장래에 설움이 많을 것을 생각하였다. 그래서 <persName ref="#GWH">월화</persName>는 <persName ref="#PYC">영채</persName>가 잘못하여 세상에 섞이기를 두려워하는 모양으로 항상, “<said who="#GWH" aloud="true" direct="true">
+            <persName ref="#PYC">영채</persName>야, 지금 세상에는 <rs type="person" ref="#PYC #GWH">우리</rs>의 몸을 의탁할 만한 사람이 없나니라</said>” 하고 옛날 시로 일생의 벗을 삼기를 권하였다.</p>
+        <p>
+          <persName ref="#PYC">영채</persName>는 <persName ref="#GWH">월화</persName>의 눈물의 뜻을 알려 하였다. 그러다가 마침내 알 기회가 이르렀다.</p>
+      </div>
+      <div type="chapter" n="33" resp="#enc31-40" source="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/21%EC%9E%A5~40%EC%9E%A5">
+        <head>33장</head>
+        <p>하루 저녁에는 <persName ref="#GWH">월화</persName>가 <persName ref="#PYC">영채</persName>를 찾아와서 연설 구경을 가자고 한다. 그때에 <placeName ref="#PL_PY">평양</placeName>에는 <orgName ref="#ORG_PSH">패성학교</orgName>라는 새로운 학교가 일어나, 사방으로서 수백 명 청년이 모여들고, <orgName ref="#ORG_PSH">패성학교</orgName>장 <persName ref="#HSM">함상모</persName>는 <rs type="person" ref="#STUDENTS33">그 수백여 명 청년</rs>의 진정으로 앙모하는 선각자러라. <rs ref="#HSM" type="person">함교장</rs>은 매주일에 일차씩 <orgName ref="#ORG_PSH">패성학교</orgName> 내에 연설회를 열고, 아무나 와서 방청하기를 청하였다. <placeName ref="#PL_PY">평양</placeName> 사람들은, 혹은 새로운 말을 들으리라는 정성으로, 혹은 다만 구경이나 하리라는 호기심으로 저녁 후면 <orgName ref="#ORG_PSH">패성학교</orgName> 대강당이 터지도록 모여들었다. <rs ref="#HSM" type="person">함교장</rs>은 열성이 있고 웅변이 있었다. <rs type="person" ref="#HSM">그</rs>가 슬픈 말을 하게 되면 <rs type="person" ref="#AUDIENCE33">청중</rs>은 모두 눈물을 흘리고, <rs type="person" ref="#HSM">그</rs>가 기쁜 말을 하게 되면 <rs type="person" ref="#AUDIENCE33">청중</rs>은 모두 손뼉을 치고 쾌하다 부르짖으며, <rs type="person" ref="#HSM">그</rs>가 만일 무슨 악한 일을 꾸짖게 되면 <rs type="person" ref="#AUDIENCE33">청중</rs>은 눈꼬리가 찢어지고 입에 거품을 물었다. <rs type="person" ref="#HSM">그</rs>의 말하는 제목은, <said who="#HSM" aloud="true" direct="false">
+            <placeName ref="#PL_JS">조선</placeName> 사람도 남과 같이 옛날 껍데기를 벗어 버리고 새로운 문명을 실어 들여야 할 일과, 지금 <placeName ref="#PL_JS">조선</placeName> 사람은 게으르고 기력이 없나니 새롭고 잘사는 민족이 되려거든 불가불 새 정신을 가지고 새 용기를 내어야 한다는 것과, 이렇게 하려면 교육이 으뜸이니 아들이나 딸이나 반드시 새로운 교육을 받아야 한다</said> 함이라.</p>
+        <p>
+          <persName ref="#PYC">영채</persName>도 <rs ref="#HSM" type="person">함교장</rs>이란 말도 듣고, <rs ref="#HSM" type="person">함교장</rs>이 연설을 잘한다는 말도 들었으므로 <persName ref="#GWH">월화</persName>를 따라 <orgName ref="#ORG_PSH">패성학교</orgName>에 갔다. <rs type="person" ref="#PYC #GWH">두 사람</rs>은 (아무쪼록) 검소한 의복을 입었으나 얼굴과 태도를 속일 수가 없으며, 또 <rs type="person" ref="#PYC #GWH">양인</rs>이 다 지금 <placeName ref="#PL_PY">평양</placeName>에 이름난 기생이라 모이는 사람들 중에 손가락질하고 소곤소곤하는 것이 보인다. <persName ref="#GWH">월화</persName>와 <persName ref="#PYC">영채</persName>는 <rs type="person" ref="#AUDIENCE33">회중</rs>을 헤치고 들어가 저편 구석에 가지런히 앉았다. 어떤 사람은 일부러 등을 밀치기도 하고 발을 밟기도 하고, 혹 제 손으로 <rs type="person" ref="#PYC #GWH">두 사람</rs>의 손을 스치기도 하고, 혹 어떤 사람은 <persName ref="#GWH">월화</persName>의 겨드랑에 손을 넣는 자도 있다. <persName ref="#GWH">월화</persName>는, “<said who="#GWH" aloud="true" direct="true">너희는 기생이란 것만 알고, 사람이란 것은 모르는구나</said>” 하고 <persName ref="#PYC">영채</persName>를 안는 듯이 앞세우고 들어간 것이라. 부인계에는 연설을 들을 자도 없고 들으려 하는 자도 없으매, 별로 부인석이란 것이 있지 아니하므로 남자들 앉은 걸상 한편 옆에 앉았다. <rs ref="#HSM" type="person">함교장</rs>이 이윽고 부인이 있음을 보더니 <rs type="person" ref="#S31_STUDENT">어떤 학생</rs>을 불러 무슨 말을 한다. <rs type="person" ref="#S31_STUDENT">그 학생</rs>이 의자 둘을 가져다가 맨 앞줄 왼편 끝에 놓더니 <rs type="person" ref="#PYC #GWH">두 사람</rs> 곁에 와서 은근히 경례하면서,</p>
+        <p>“<said who="#S31_STUDENT" aloud="true" direct="true">저편으로 와 앉으십시오</said>” 하고 <rs type="person" ref="#PYC #GWH">두 사람</rs>을 인도한다. <rs type="person" ref="#PYC #GWH">두 사람</rs>은 기생 된 뒤에 첫번 사람다운 대접을 받는다 하였다. 이윽고 <rs type="person" ref="#STUDENTS33">학생들</rs>이 들어와 착석한다. <persName ref="#GWH">월화</persName>는 <rs type="person" ref="#STUDENTS33">저 학생들</rs>이 <rs type="person" ref="#GWH">자기</rs>를 보는가 하고, 가만히 <rs type="person" ref="#STUDENTS33">학생들</rs>의 동정을 보았다. 그러나 <rs type="person" ref="#STUDENTS33">학생들</rs>은 모두 정면한 대로 까딱도 아니하고 앉았다. <persName ref="#GWH">월화</persName>는 <persName ref="#PYC">영채</persName>를 보고 가만히,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">얘, <rs type="person" ref="#STUDENTS33">저 학생들</rs>은 <rs type="person" ref="#PYC #GWH">우리</rs>가 보던 사람과는 딴세상 사람이지?</said>” 하였다. 과연 <rs ref="#HSM" type="person">함교장</rs>은 청년을 잘 교육하였다. 설혹 개성을 무시하고 만인을 한 모형에 집어넣으려는 구식 교육가의 때를 아주 다 벗지는 못하였으나, 그래도 당시 <placeName ref="#PL_JS">조선</placeName>에는 유일한 가장 진보하고 열성 있는 교육가였다. 과연 <placeName ref="#PL_PY">평양</placeName> 성내에 <persName ref="#GWH">월화</persName>를 보고 눈에 음란한 웃음을 아니 띄우는 자는 <orgName ref="#ORG_PSH">패성학교</orgName>
+          <rs type="person" ref="#STUDENTS33">학생</rs>밖에 없을 것이라. <rs type="person" ref="#STUDENTS33">학생들</rs>도 만일 <persName ref="#GWH">월화</persName>를 본다 하면 ‘어여쁘다’ 하는 생각이 날는지도 모르고, ‘한번 더 보자’ 하는 생각이 날는지도 모르거니와, <rs type="person" ref="#STUDENTS33">그네</rs>는 결코 다른 사람들과 같이, ‘
+            <rs type="person" ref="#GWH">저것</rs>을 하룻밤 데리고 놀았으면 좋겠다’ 하는 생각을 두지 아니한다. 또 설혹 <rs type="person" ref="#STUDENTS33">그네</rs>가 ‘
+            <rs type="person" ref="#GWH">저것</rs>을 <rs type="person" ref="#STUDENTS33">내</rs> 것을 삼았으면’ 하는 생각이 난다 하더라도 결코 다른 사람들과 같이 (무릎에 앉히고) 희롱하려 함이 아니요, ‘
+            <rs type="person" ref="#STUDENTS33">나</rs>의 아내를 삼아 사랑하고 공경하리라’ 함이라. 다른 사람들은 <persName ref="#GWH">월화</persName>를 다만 한 장난감으로 알되, <rs type="person" ref="#STUDENTS33">그네</rs>는 비록 기생을 천히 여긴다 하더라도 <rs type="person" ref="#GWH">그</rs> 역시 <rs type="person" ref="#STUDENTS33">내</rs> 동포여니 <rs type="person" ref="#STUDENTS33">내</rs> 누이어니 하는 생각은 있다.</p>
+        <p>이윽고 <rs ref="#HSM" type="person">함교장</rs>이 연단에 올라선다. 만장에 박수가 일어나고, <persName ref="#GWH">월화</persName>도 두어 번 박수한다. <persName ref="#PYC">영채</persName>는 <said aloud="false" who="#PYC" direct="true">옳지 <placeName ref="#PL_BBR">부벽루</placeName>에서 말하던 이로구나</said> 하였다. (<rs ref="#HSM" type="person">함교장</rs>은) 위엄 있는 태도로 이윽히 <rs type="person" ref="#AUDIENCE33">회중</rs>을 내려다보더니,</p>
+        <p>“<said who="#HSM" aloud="true" direct="true">
+            <rs type="person" ref="#AUDIENCE33">여러분</rs>
+          </said>” 하고 입을 열어, “<said who="#HSM" aloud="true" direct="true">
+            <rs type="person" ref="#AUDIENCE33">여러분</rs>의 조상은 결코 <rs type="person" ref="#AUDIENCE33">여러분</rs>과 같이 마음이 썩어지지 아니하였고, <rs type="person" ref="#AUDIENCE33">여러분</rs>과 같이 게으르고 기운 없지 아니하였소. <placeName ref="#PL_PYS">평양성</placeName>을 쌓은 우리 조상의 기상은 웅대하였고, <placeName ref="#PL_EMD">을밀대</placeName>와 <placeName ref="#PL_BBR">부벽루</placeName>를 지은 우리 조상의 뜻은 컸소이다</said>” 하고 감개무량한 듯이 한참 고개를 숙이더니, “<said who="#HSM" aloud="true" direct="true">
+            <rs type="person" ref="#AUDIENCE33">여러분</rs>! 저 <placeName ref="#PL_DAEDONG_RIVER">대동강</placeName>에 물은 날로 흘러가느니, <placeName ref="#PL_PYS">평양성</placeName>을 쌓고 <placeName ref="#PL_EMD">을밀대</placeName>를 짓는 우리 조상의 그림자를 비추었던 물은 지금 어디 간 곳을 알지 못하되, 오직 뚜렷한 <placeName ref="#PL_MRB">모란봉</placeName>은 만고에 한 모양으로 우리 조상의 발자국을 지니고 섰소이다. 아아, <rs type="person" ref="#AUDIENCE33">여러분</rs> 아, <rs type="person" ref="#AUDIENCE33">여러분</rs>의 웅장한 조상에게 받은 정신을 흘러가는 <placeName ref="#PL_DAEDONG_RIVER">대동강</placeName>에 부쳤는가, 만고에 우뚝 솟은 <placeName ref="#PL_MRB">모란봉</placeName>에 부쳤는가</said>” 하고 흐르는 눈물로써 말을 잠깐 그치니, 만장이 숙연히 고개를 숙인다. <rs ref="#HSM" type="person">함교장</rs>은 여러 가지로 <placeName ref="#PL_JS">조선</placeName> 사람의 타락한 것을 개탄한 뒤에 일단 더 소리를 높여, “<said who="#HSM" aloud="true" direct="true">
+            <rs type="person" ref="#AUDIENCE33">여러분</rs>! <rs type="person" ref="#AUDIENCE33">여러분</rs>은 이 무너져 가는 <placeName ref="#PL_PYS">평양성</placeName>과 <placeName ref="#PL_EMD">을밀대</placeName>를 다 헐어 내어 흘러가는 <placeName ref="#PL_DAEDONG_RIVER">대동강</placeName>수에 부쳐 보내고, 우리의 새로운 정신과 새로운 기운으로 새로운 <placeName ref="#PL_PYS">평양성</placeName>과 새로운 <placeName ref="#PL_EMD">을밀대</placeName>를 쌓읍시다</said>” 하고 유연히 단을 내리니 만장이 박수갈채성에 한참이나 흔들리는 듯하다. <persName ref="#GWH">월화</persName>는 <persName ref="#PYC">영채</persName>의 손을 꼭 쥐고 몸을 바르르 떤다. <persName ref="#PYC">영채</persName>는 놀라서 <persName ref="#GWH">월화</persName>를 보니, 무릎 위 치맛자락에 굵은 눈물이 뚝뚝 떨어지더라.</p>
+        <p>
+          <persName ref="#PYC">영채</persName>도 <rs ref="#HSM" type="person">함교장</rs>의 풍채를 보고 연설을 들으매, 돌아가신 <rs type="person" ref="#PJS">아버지</rs>의 생각이 나서 울면서 <persName ref="#GWH">월화</persName>를 따라 집에 돌아왔다. 그러나 <persName ref="#GWH">월화</persName>의 눈물은 <persName ref="#PYC">영채</persName>의 눈물과는 달랐다. <persName ref="#GWH">월화</persName>의 눈물은 어떠한 눈물이던고.</p>
+      </div>
+      <div type="chapter" n="34" resp="#enc31-40" source="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/21%EC%9E%A5~40%EC%9E%A5">
+        <head>34장</head>
+        <p>집에 돌아와 <persName ref="#GWH">월화</persName>는 펄썩 주저앉으며 <persName ref="#PYC">영채</persName>더러,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">
+            <persName ref="#PYC">영채</persName>야, <rs type="person" ref="#GWH">나</rs>는 <rs type="person" ref="#GWH">내</rs>가 구하던 사람을 찾았다. <rs type="person" ref="#GWH">나</rs>는 <placeName ref="#PL_BBR">부벽루</placeName>에서 <rs ref="#HSM" type="person">함교장</rs>의 풍채를 보고 말을 들으매, 자연히 정신이 황홀하여짐을 깨달았다. 그러고 오늘 저녁 <rs type="person" ref="#HSM">그</rs>의 풍채와 말을 또 들으니, <rs type="person" ref="#GWH">내</rs> 마음은 온통 <rs type="person" ref="#HSM">그이</rs>게로 가고 말았다. <placeName ref="#PL_JS">조선</placeName> 천지에서 <rs type="person" ref="#GWH">내</rs>가 찾던 사람을 이제야 만났구나</said>” 하고 빙긋이 웃는다. <persName ref="#PYC">영채</persName>는 그제야 <persName ref="#GWH">월화</persName>의 눈물 뜻을 깨달았다. <rs type="person" ref="#PYC">자기</rs>는 <rs ref="#HSM" type="person">함교장</rs>을 아버지같이 생각하였는데, <persName ref="#GWH">월화</persName>는 <rs type="person" ref="#GWH">자기</rs>의 정든 님같이 생각하더구나 하였다. 그러고는 다시 <persName ref="#GWH">월화</persName>의 얼굴을 보았다. <persName ref="#GWH">월화</persName>의 눈썹에는 맑은 눈물이 맺혔다. <persName ref="#GWH">월화</persName>는 다시,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">
+            <persName ref="#PYC">영채</persName>야, <rs type="person" ref="#PYC">너</rs>는 그때에 <placeName ref="#PL_BBR">부벽루</placeName>에서 부르던 노래 뜻을 아느냐?  </said>
+        </p>
+        <p>
+          <said who="#GWH" aloud="true" direct="true">천하 사람 꿈꿀 제</said>
+        </p>
+        <p>
+          <said who="#GWH" aloud="true" direct="true">
+            <rs type="person" ref="#LYRIC_STUDENT">나</rs>만 일어나</said>
+        </p>
+        <p>
+          <said who="#GWH" aloud="true" direct="true">하늘을 우러러</said>
+        </p>
+        <p>
+          <said who="#GWH" aloud="true" direct="true">슬픈 노래 부르네</said>
+        </p>
+        <p>
+          <said who="#GWH" aloud="true" direct="true">이 노래 뜻을 아느냐?</said>”</p>
+        <p>
+          <persName ref="#PYC">영채</persName>는 아는 듯도 하면서도 말할 수는 없어 잠자코 앉았다. <persName ref="#GWH">월화</persName>는 <persName ref="#PYC">영채</persName>를 이윽히 보더니,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">온 <placeName ref="#PL_JS">조선</placeName> 사람이 다 자고 꿈을 꾸는데 <rs ref="#HSM" type="person">함교장</rs> 혼자 깨어 일어났구나. <rs type="person" ref="#PYC #GWH">우리</rs>를 찾아오는 소위 일류 신사님네는 다 자는 사람들인데, 그 속에 깨어 일어난 것은 <rs ref="#HSM" type="person">함교장</rs>뿐이로구나.</said>”</p>
+        <p>
+          <persName ref="#PYC">영채</persName>는 과연 그럴듯하다 하고,</p>
+        <p>“<said who="#PYC" aloud="true" direct="true">그러면 왜 하늘을 우러러 슬픈 노래를 부르나요?</said>”</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">깨어 일어나 본즉 천하 사람은 아직도 꿈을 꾸겠지. 암만 깨어라 깨어라 하여도 깰 줄은 모르고 잠꼬대만 하니 왜 외롭고 슬프지를 아니하겠느냐. 그러니까 하늘을 우러러 슬픈 노래를 부르는 것이지</said>” 하고 <persName ref="#PYC">영채</persName>의 손을 잡아 끌어다가 <rs type="person" ref="#GWH">자기</rs>의 무릎 위에 엎디게 하고,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">그런데 <rs type="person" ref="#GWH">나</rs>도 역시 하늘을 우러러 슬픈 노래를 부른다.</said>”</p>
+        <p>
+          <persName ref="#PYC">영채</persName>는 얼마큼 알아들으면서도, “<said who="#PYC" aloud="true" direct="true">왜? 왜 슬픈 노래를 불러?</said>” “<said who="#GWH" aloud="true" direct="true">
+            <placeName ref="#PL_PY">평양</placeName>성내 오륙십 명 기생 중에 <rs type="person" ref="#GWH">나</rs>밖에 깨인 사람이 누구냐. 모두 다 사람이 무엇인지, 하늘이 무엇인지도 모르는 중에 <rs type="person" ref="#GWH">나</rs>밖에 깨인 사람이 누구냐. <rs type="person" ref="#GWH">나</rs>는 외롭구나, 슬프구나, <rs type="person" ref="#GWH">내</rs> 정회를 들어 줄 사람이라고는 <rs type="person" ref="#PYC">너</rs> 하나밖에 없구나</said>” 하고 <persName ref="#PYC">영채</persName>의 등에 이마를 비비며 <persName ref="#PYC">영채</persName>의 허리를 끊어져라 하고 끌어안는다. <persName ref="#PYC">영채</persName>는 이제는 <persName ref="#GWH">월화</persName>의 하는 말을 다 알아듣는다. <persName ref="#GWH">월화</persName>는 다시 말을 이어,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">
+            <rs type="person" ref="#GWH">나</rs>는 지금 스무 살이다. <rs type="person" ref="#GWH">나</rs>는 이십 년 동안 찾던 친구를 이제는 찾아 만났다. 그러나 만나고 본즉 <rs type="person" ref="#HSM">그</rs>는 잠시 만날 친구요, 오래 이야기하지 못할 친군 줄을 알았다. 그러니까 <rs type="person" ref="#GWH">나</rs>는 그만 갈란다</said>” 하고 <persName ref="#PYC">영채</persName>를 일으켜 앉히며 더욱 다정한 말소리로,</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">야, <rs type="person" ref="#PYC">너</rs>와 <rs type="person" ref="#GWH">나</rs>와 삼 년 동안 동기같이 지내었구나. 이것도 무슨 큰 연분이로다. <placeName ref="#PL_ANJU">안주</placeName> 땅에 난 <rs type="person" ref="#PYC">너</rs>와 <placeName ref="#PL_PY">평양</placeName> 땅에 난 <rs type="person" ref="#GWH">나</rs>와 이렇게 만나서 이렇게 정답게 지낼 줄을 사람이야 누가 뜻하였겠느냐. 이후도 <rs type="person" ref="#GWH">나</rs>를 잊지 말고 ‘<rs type="person" ref="#GWH">형님</rs>’이라고 불러 다고</said>” 하면서 그만 울며 쓰러진다. <persName ref="#PYC">영채</persName>는 <persName ref="#GWH">월화</persName>의 말이 이상하게 들려 몸에 오싹 소름이 끼치면서,</p>
+        <p>“<said who="#PYC" aloud="true" direct="true">
+            <rs type="person" ref="#GWH">형님</rs>! 왜 오늘 저녁에는 그런 말씀을 하셔요?</said>” 하였다. <persName ref="#GWH">월화</persName>는 일어나 눈물을 씻고(뿌리고 망연히 앉았다가),</p>
+        <p>“<said who="#GWH" aloud="true" direct="true">
+            <rs type="person" ref="#PYC">너</rs>는 부디 세상 사람에게 속지 말고 일생을 <rs type="person" ref="#PYC">너</rs> 혼자 살아라, 옛날 사람으로 벗을 삼아라, 만일 <rs type="person" ref="#PYC">네</rs> 마음에 드는 사람 만나지 못하거든</said>” 한다. 이런 말을 하고 그날 밤도 <rs type="person" ref="#PYC #GWH">둘</rs>이서 한자리에 잤다. <rs type="person" ref="#PYC #GWH">둘</rs>은 얼굴을 마주대고 서로 꽉 안았다. 그러나 나 어린 <persName ref="#PYC">영채</persName>는 어느덧 잠이 들었다. <persName ref="#GWH">월화</persName>는 숨소리 편안하게 잠이 든 <persName ref="#PYC">영채</persName>의 얼굴을 이윽히 보고 있다가 힘껏 <persName ref="#PYC">영채</persName>의 입술을 빨았다. <persName ref="#PYC">영채</persName>는 잠이 깨지 아니한 채로 고운 팔로 <persName ref="#GWH">월화</persName>의 목을 꼭 쓸어안았다. <persName ref="#GWH">월화</persName>의 몸은 벌벌 떨린다. <persName ref="#GWH">월화</persName>는 가만히 일어나 장문을 열고 서랍에서 <rs type="person" ref="#GWH">자기</rs>의 옥지환을 내어 자는 <persName ref="#PYC">영채</persName>의 손에 끼우고 또 <persName ref="#PYC">영채</persName>를 꼭 껴안았다.</p>
+        <p>짧은 여름밤이 새었다. <persName ref="#PYC">영채</persName>는 어렴풋이 잠을 깨어 팔로 <persName ref="#GWH">월화</persName>를 안으려 하였다. 그러나 <persName ref="#GWH">월화</persName>가 누웠던 자리는 비었다. <persName ref="#PYC">영채</persName>는 깜짝 놀라 일어나서, “<said who="#PYC" aloud="true" direct="true">
+            <rs type="person" ref="#GWH">형님</rs>! <rs type="person" ref="#GWH">형님</rs>!</said>” 하고 불렀다. 그러나 대답이 없었다. 영원히 없었다. <persName ref="#PYC">영채</persName>는 <rs type="person" ref="#PYC">자기</rs> 손에 낀 옥가락지를 보고 울었다. 그날 저녁때에 <placeName ref="#PL_DAEDONG_RIVER">대동강</placeName>에서 낚시질하던 배가 시체 하나를 얻었다. 그것은 <persName ref="#GWH">월화</persName>더라. <persName ref="#GWH">월화</persName>는 유언도 없었으며 아무도 <rs type="person" ref="#GWH">그</rs>가 죽은 이유를 아는 자가 없고, 오직 옥가락지를 낀 <persName ref="#PYC">영채</persName>가 홀로 <persName ref="#GWH">월화</persName>의 뜻을 알고 뜨거운 눈물을 흘릴 뿐, 그 소위 <rs type="person" ref="#S31_MOTHER">어미</rs>는 ‘<said aloud="true" who="#S31_MOTHER" direct="true">안된년!</said>’ 하고 돈벌이할 밑천이 없어진 것을 원망하고, <placeName ref="#PL_PY">평양</placeName> 일부 <persName ref="#KYS">김윤수</persName>의 아들은 ‘<said aloud="true" who="#KYS_SON" direct="true">미친년!</said>’ 하고 <rs type="person" ref="#KYS_SON">자기</rs>의 희롱거리 없어짐을 한탄하더라. <rs type="person" ref="#GWH">그</rs>의 시체는 굵다란 베에 묶어 <rs type="person" ref="#CARRIERS34">물지게꾼 이삼 인</rs>이 두루쳐 메어다가 <placeName ref="#PL_BM">북문</placeName> 밖 <placeName ref="#PL_BMS">북망산</placeName>에 묻었다. 묻은 날 저녁때에 옥가락지 끼인 손이 꽃 한줌과, 눈물 한줌을 그 무덤 위에 뿌렸다. 비도 아니 세웠으니 지금이야 어느 것이 일대 명기 <persName ref="#GWH">계월화</persName>의 무덤인 줄을 알리요. <rs ref="#HSM" type="person">함교장</rs>은 이런 줄이야 알았는지 말았는지. <persName ref="#GWH">계월화</persName>는 과연 <persName ref="#PYC">영채</persName>의 ‘<rs type="person" ref="#GWH">형님</rs>’이었다. 벗이었다. <persName ref="#GWH">월화</persName>는 참 <persName ref="#PYC">영채</persName>를 사랑하였었다. <persName ref="#PYC">영채</persName>는 <persName ref="#GWH">월화</persName>에게 큰 감화를 받았었다.</p>
+        <p>
+          <persName ref="#PYC">영채</persName>가 <persName ref="#LHS">형식</persName>을 일생의 짝으로 알고 칠 년 동안 굳은 절을 지켜 온 것도 <persName ref="#GWH">월화</persName>의 힘이 반이나 되었다. <persName ref="#PYC">영채</persName>도 생각하기를 <said who="#PYC" aloud="false" direct="true">
+            <persName ref="#LHS">이형식</persName>을 찾다가 못 찾으면 <persName ref="#GWH">월화</persName>의 뒤를 따라 <placeName ref="#PL_DAEDONG_RIVER">대동강</placeName>에 몸을 던지리라</said> 하였었다. 하다가 우연히 <persName ref="#LHS">이형식</persName>의 거처를 알고, <said who="#PYC" aloud="false" direct="true">이제는 <rs type="person" ref="#PYC">내</rs> 소원을 이루었구나</said> 하였다. <said who="#PYC" aloud="false" direct="true">그러나 만일 <persName ref="#LHS">형식</persName>이가 이미 혼인을 하였으면 어찌할까, 혼인을 아니했더라도 <rs type="person" ref="#PYC">내</rs> 몸이 기생인 줄을 알고 <rs type="person" ref="#PYC">나</rs>를 돌아보지 않으면 어찌할까</said> 하였다. <persName ref="#LHS">형식</persName>의 거처를 안 지가 한 달이 넘도록 <persName ref="#LHS">형식</persName>을 찾지 아니하고, 어젯 <persName ref="#LHS">형식</persName>을 찾아가서 <rs type="person" ref="#PYC">자기</rs>의 신세를 이야기하다가 중도에 끊고 돌아옴도 이를 위함이러라. <persName ref="#LHS">형식</persName>의 집에서 돌아온 <persName ref="#PYC">영채</persName>는 어떻게 되었는가.</p>
+      </div>
+      <div type="chapter" n="35" resp="#enc31-40" source="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/21%EC%9E%A5~40%EC%9E%A5">
+        <head>35장</head>
+        <p>
+          <persName ref="#PYC">영채</persName>가 <persName ref="#LHS">형식</persName>을 대하여 <rs type="person" ref="#PYC">자기</rs>의 신세를 말하다가 문득 생각한즉 <rs type="person" ref="#PYC">자기</rs>는 기생의 몸이라 <persName ref="#LHS">형식</persName>이 아직 혼인 아니하였다는 말을 들으며 잠깐 기뻐하였으나, <said who="#PYC" aloud="false" direct="false">
+            <rs type="person" ref="#PYC">자기</rs>가 기생인 줄을 알면 <persName ref="#LHS">형식</persName>은 반드시 <rs type="person" ref="#PYC">자기</rs>를 돌아보지 아니하리라</said> 하였다. <said who="#PYC" aloud="false" direct="false">또 설혹 돌아볼 마음이 있다 하더라도 <rs type="person" ref="#PYC">내</rs> 몸은 돈이 있고야 구원할 몸이어늘, 가만히 <persName ref="#LHS">형식</persName>의 살림살이를 보매 <rs type="person" ref="#PYC">자기</rs>를 구원할 능력이 없음</said>을 깨달았다. <said who="#PYC" aloud="false" direct="false">
+            <rs type="person" ref="#PYC">자기</rs>가 기생인 줄을 알려 일생에 그리워하던 <persName ref="#LHS">형식</persName>에서 마음으로까지 버림이 되기보다, 또는 <rs type="person" ref="#PYC">나</rs>를 버리지 아니하더라도 구원할 힘이 없어 사랑하는 <persName ref="#LHS">형식</persName>으로 하여금 부질없이 마음을 괴롭게 하기보다, 이러하기보다 차라리 <placeName ref="#PL_DAEDONG_RIVER">대동강</placeName>수에 풍덩실 몸을 던져 오 년 전에 먼저 간 <persName ref="#GWH">월화</persName>의 뒤를 따라 저세상에서 <persName ref="#GWH">월화</persName>로 더불어 같이 노닐려</said> 하였다. <persName ref="#GWH">월화</persName>의 얼굴이 <persName ref="#PYC">영채</persName>의 앞에 보이며 ‘
+            <persName ref="#PYC">영채</persName>야 <rs type="person" ref="#GWH">나</rs>와 같이 가자’ 하는 듯하였다. 그래서 <persName ref="#PYC">영채</persName>는 손에 있는 옥지환을 보다가 중도에 말을 끊고 집으로 돌아온 것이라.</p>
+        <p>
+          <persName ref="#PYC">영채</persName>는 곧 <placeName ref="#PL_PY">평양</placeName>으로 내려갈 결심을 하였다. 몸을 던져 세상을 버릴진대 사랑하던 ‘<persName ref="#GWH">월화</persName>
+          <rs type="person" ref="#GWH">형님</rs>’의 몸을 던지던 <placeName ref="#PL_DAEDONG_RIVER">대동강</placeName>을 찾아가려 하였다. <said who="#PYC" aloud="false" direct="true">
+            <placeName ref="#PL_PY">평양</placeName>에 가 우선 <placeName ref="#PL_BMS">북망산</placeName>에 <rs type="person" ref="#PJS">아버지</rs>와 <persName ref="#GWH">월화</persName>의 무덤을 찾아 그 동안 지내 오던 정회나 실컷 말하리라</said> 하였다. <said who="#PYC" aloud="false" direct="true">
+            <rs type="person" ref="#PJS">부친</rs>은 <rs type="person" ref="#PYC">내</rs>가 기생 되었다는 말을 듣고 죽었으니 무덤에나마 가서 <rs type="person" ref="#PYC">내</rs>가 기생으로 몸을 판 것은 <rs type="person" ref="#PJS">부친</rs>과 <rs type="person" ref="#YC_BROTHERS_2">두 형제</rs>를 구원하려 함임과, 기생이 된 지 육칠 년에 <rs type="person" ref="#PJS">부친</rs>의 혈육을 받은 이 몸을 다행히 더럽히지 아니하였음과, <rs type="person" ref="#PJS">부친</rs>께서 이 몸을 허하신 <persName ref="#LHS">이형식</persName>을 위하여 지금껏 아내의 절행을 지켜 온 것을 말하고, 죽은 후에 만일 영혼이 있거든 생전에 섬기지 못하던 한을 사후에나 풀리라</said> 하였다. <said who="#PYC" aloud="false" direct="true">만일 <rs type="person" ref="#PJS">부친</rs>이 극락에 가셨거든 극락으로 찾아가고, 만일 지옥에 가셨거든 지옥으로 찾아가리라</said> 하였다.</p>
+        <p>
+          <said aloud="false" who="#PYC" direct="true">
+            <persName ref="#GWH">월화</persName>의 부탁을 <rs type="person" ref="#PYC">나</rs>는 지켰다. <rs type="person" ref="#PYC">나</rs>는 세상에 섞이지 아니하고 <rs type="person" ref="#PYC">내</rs>가 생각하는 사람을 위하여 육칠 년간 고절(<foreign xml:lang="zh">苦節</foreign>)을 지켰다. <rs type="person" ref="#PYC">나</rs>는 <persName ref="#GWH">월화</persName>가 하다가 남겨 둔 생활을 하였다. <rs type="person" ref="#PYC">나</rs>는 이제 <rs type="person" ref="#GWH">네</rs>게로 돌아간다</said> 하리라.</p>
+        <p>이러한 생각을 하니 <persName ref="#PYC">영채</persName>의 몸은 바로 그때에 <rs type="person" ref="#STUDENTS32">그 학생들</rs>이 ‘<said who="#STUDENTS32" aloud="true" direct="true">천하 사람 꿈꾸는데 <rs type="person" ref="#LYRIC_STUDENT">나</rs>만 깨어서, 하늘을 우러러 슬픈 노래 부르도다</said>’ 하는 노래를 부르던 <rs type="person" ref="#STUDENTS32">학생들</rs>이 <placeName ref="#PL_CRB">청류벽</placeName> 위에 선 듯하다. <persName ref="#PYC">영채</persName>는 박명한 십구 년의 일생을 생각하였다. 더구나 <persName ref="#LHS">형식</persName>을 대하였을 때에 말하던 과거의 기억이 바로 어저께 지난 일 모양으로 역력히 눈앞에 보이고, 그 모든 광경이 제가끔 <persName ref="#PYC">영채</persName>의 가슴을 찌르고 창자를 박박 긁는 듯하다. 사람으로 세상에 생겨나서 즐거운 재미란 하나도 보지 못하고 꽃다운 청춘이 속절없이 <placeName ref="#PL_DAEDONG_RIVER">대동강</placeName> 무심한 물결 속에 스러질 것을 생각하니 원망스럽기도 하고 가이없고 원통하기도 하다. <said who="#PYC" aloud="false" direct="true">십구 년 일생의 절반을 무정한 세상과 사람에게 부대끼고 희롱감이 되다가 매양에 그리고 바라던 <persName ref="#LHS">이형식</persName>을 만나기는 만났으나 정작 만나고 보니 <persName ref="#LHS">이형식</persName>은 <rs type="person" ref="#PYC">나</rs>를 건져 줄 것 같지도 아니하고……</said>
+          <said aloud="false" who="#PYC" direct="true">아아, 이것이 무슨 팔자인고</said> 하고 그날 밤이 새도록 잠을 이루지 못하고 캄캄한 방에서 혼자 울었다. <said aloud="false" who="#PYC" direct="true">이 팔은 어찌하여 생각하던 사람을 안아 보지 못하고, 이 젖은 어찌하여 사랑스러운 아들과 딸을 빨려 보지 못하는고, 가슴속에 가득 찬 정과 사랑을 생각하던 이에게 주어 보지 못하고 마는고. <rs type="person" ref="#PYC">내</rs> 몸은 일생에 ‘<mentioned>기생</mentioned>’이란 이름만 듣고, 어찌하여 ‘<mentioned>아내</mentioned>’라든가 ‘<mentioned>부인</mentioned>’이라든가 ‘<mentioned>어머니</mentioned>’라든가 ‘<mentioned>아주머니</mentioned>’라든가 하는 정답고 거룩한 이름을 못 듣고 마는고. ‘<mentioned>기생!</mentioned>’ ‘<mentioned>기생!</mentioned>’ 에그 듣기 싫은 이름이도다.</said> ‘<mentioned>기생!</mentioned>’이라는 말만 하여도 치가 떨린다 하였다.
+<said who="#PYC" aloud="false" direct="true">지금 황금을 가지고 <rs type="person" ref="#PYC">자기</rs>의 몸을 사려는 사람이 사오 인이 된다고 한다. 지나간 칠 년 동안에 노래와 춤으로 수만 원 돈을 벌어 주어, 논밭도 사고 큰 집도 사고 비단 옷도 입게 되었으니 그만하면 자유로 놓아 주어도 마땅하건마는 아직도 욕심을 다 채우지 못하여 천 원이니 이천 원이니 하고 이 몸을 팔아먹으려 한다. 파는 놈도 파는 놈이어니와 사는 놈도 사는 놈이라. 지금까지는 이럭저럭 정절을 지켜 왔건마는 이제 몸이 뉘 첩으로 팔린 뒤에야 정절이 다 무슨 정절이뇨.</said>
+          <said aloud="false" who="#PYC" direct="true">다만 죽을 뿐이다, 다만 죽을 뿐이다</said> 하였다. </p>
+        <p>
+          <said who="#PYC" aloud="false" direct="false">바라던 <persName ref="#LHS">형식</persName>을 만나 본 것은 기쁘건마는 바라던 그 <persName ref="#LHS">형식</persName>조차 <rs type="person" ref="#PYC">나</rs>를 구원할 능력이 없는 것이 절통하다</said> 하였다.</p>
+        <p>
+          <persName ref="#PYC">영채</persName>는 그만 절망하였다. <said who="#PYC" aloud="false" direct="true">지금까지 <rs type="person" ref="#PYC">자기</rs>는 잠시 타향에 길을 잃었다가 선한 세계, 선한 사람 사는 고향으로 돌아가 칠 년 전 <rs type="person" ref="#PYC">자기</rs>의 가정에서 누리던 즐거움을 누릴 수 있을까 하였더니 모두 다 허사로다</said> 하였다. 지금껏 유일한 선인으로 알아 오고 유일한 의지할 사람으로 알아 오던 <persName ref="#LHS">형식</persName>도 정작 얼굴을 대하니 그저 그러한 사람인 듯, 칠 년간 악인들 사이에서 부대껴 오던 <persName ref="#PYC">영채</persName>의 생각에는 <persName ref="#LHS">형식</persName>같이 선한 사람은 얼굴이며 풍채며 말하는 것이 온통 항용 사람과 다르리라 하였다. 그러나 <said aloud="false" who="#PYC" direct="true">만나고 본즉 그저 그러한 사람이로고나. 옳다 죽는 수밖에 없다. <placeName ref="#PL_DAEDONG_RIVER">대동강</placeName>으로 가는 수밖에 없다. 구태 더러운 세상에 섞여 구차히 목숨을 늘여 가기는 차마 못 하리니 하루바삐 새맑은 <placeName ref="#PL_DAEDONG_RIVER">대동강</placeName> 물결 밑에서 정다운 <persName ref="#GWH">월화</persName>를 만나 서로 안고 이야기하리라</said> 하였다.</p>
+        <p>그러나 <persName ref="#PYC">영채</persName>에게는 돈이 없었다. 이튿날 아침에 일어나 몇 친구에게 돈 오 원을 취하려 하였다. 그러나 마침내 얻지 못하고 점심때가 지나도록 방에 앉아 울었다. <persName ref="#LHS">형식</persName>이가 <rs ref="#KGH" type="person">김장로</rs>의 집에서 <persName ref="#KSH">선형</persName>과 <persName ref="#YSA">순애</persName>를 대하여 즐거운 상상에 취하였을 때는 정히 <persName ref="#PYC">영채</persName>가 <rs type="person" ref="#PYC">자기</rs> 방에서 눈물을 흘리고 애통하던 때였다. 이날 저녁에 <persName ref="#PYC">영채</persName>를 찾아온 <persName ref="#LHS">형식</persName>은 <persName ref="#PYC">영채</persName>를 만났는가.</p>
+      </div>
+      <div type="chapter" n="36" resp="#enc31-40" source="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/21%EC%9E%A5~40%EC%9E%A5">
+        <head>36장</head>
+        <p>
+          <persName ref="#LHS">형식</persName>은 한참이나 ‘<persName ref="#PYC">계월향</persName>’이라고 쓴 광명등을 보고 섰다가 <persName ref="#LHK">희경</persName>을 돌려보내고 결심한 모양으로 문 안에 들어섰다. 객이 없는지 적적히 아무 소리도 아니 들린다. 서슴지 아니하고 마당에 들어서니 여러 방에 불을 켰으되 사람 그림자가 없다. <persName ref="#LHS">형식</persName>은 가슴을 두근거리면서 어떻게 찾을 줄을 몰라 다만 발소리를 내며 ‘<said who="#LHS" aloud="true" direct="true">에헴</said>’ 하고 크게 기침을 하였다. 저편 방으로서 뚱뚱한 <rs type="person" ref="#YNP">노파</rs>가 나오는 것을 <persName ref="#LHS">형식</persName>은 한 걸음 방 앞으로 (가까이) 갔다. 번적하는 화류자개 함롱이 보이고, 아랫목에는 분홍빛 그물 모기장이 걸리고, 오른편 구석에는 아롱아롱한 자루에 넣은 가얏고가 비스듬히 벽에 기대어 섰다. <persName ref="#LHS">형식</persName>은 <said who="#LHS" aloud="false" direct="true">이것이 ‘<persName ref="#PYC">영채</persName>의 방’인가</said> 하였다. 그러고는 알 수 없는 슬픈 생각과 불쾌한 생각이 난다. <said who="#LHS" aloud="false" direct="true">이 방에서 여러 남자로 더불어 저 가얏고를 타고 소리를 하고 춤을 추었는가. 그러다가 저 모기장 속에서 날마다 다른 남자와……</said>
+          <persName ref="#LHS">형식</persName>은 차마 더 생각하기가 싫었다. <said who="#LHS" aloud="false" direct="true">그러나 <persName ref="#PYC">영채</persName>는 어디 갔는가. 벌써 누구에게 ‘천 원’에 팔려 갔는가. 어젯저녁에 <rs type="person" ref="#LHS">내</rs> 집에서 돌아오는 길로 팔려 가지나 아니하였는가. 또는 만일 <persName ref="#PYC">영채</persName>가 절개가 굳다 하면 벌써 어디 가서 자살이나 아니하였는가.</said> 이때에 <persName ref="#LHS">형식</persName>의 머릿속에는 수천 가지 생각이 뒤를 대어 나온다. <persName ref="#LHS">형식</persName>은 저편 방으로서 나오는 뚱뚱한 <rs type="person" ref="#YNP">노파</rs>―<rs type="person" ref="#YNP">노파</rs>라 하여도 사오십이나 되었을까―를 보고, ‘<said aloud="false" who="#LHS" direct="true">
+            <rs type="person" ref="#YNP">저것</rs>이 소위 <rs type="person" ref="#YNP">어미</rs>로구나</said>’ 하였다. <rs type="person" ref="#YNP">노파</rs>는 손에 태극선을 들고 담뱃대를 물었다. 지금까지 웃통을 벗고 앉았었는지 명주항라 적삼 고름을 매면서 나온다. ‘<said aloud="false" who="#LHS" direct="true">더러운 <rs type="person" ref="#YNP">노파</rs>
+          </said>’라는 생각이 <persName ref="#LHS">형식</persName>의 가슴을 불쾌하게 한다. <rs type="person" ref="#YNP">노파</rs>는 <persName ref="#LHS">형식</persName>의 모양이 극히 초라함을 보고 경멸하는 모양으로, “<said who="#YNP" aloud="true" direct="true">누구를 찾아요?</said>” 한다. 일찍 <persName ref="#LHS">형식</persName>이와 같이 초라하게 차린 자가 <persName ref="#PYC">월향</persName>을 찾아온 적이 없었음이라. <rs type="person" ref="#YNP">노파</rs>의 생각에 <said who="#YNP" aloud="false" direct="true">아마 <persName ref="#LHS">형식</persName>은 어떤 부자의 아들의 심부름꾼인가</said> 하였다. 그러므로 기생의 집에 온 사람더러 “<said who="#YNP" aloud="true" direct="true">누구를 찾아요?</said>” 하고 냉대함이라. <persName ref="#LHS">형식</persName>은 <rs type="person" ref="#YNP">노파</rs>가 <rs type="person" ref="#LHS">자기</rs>를 멸시하는 줄을 알았다. 그러고 더욱 불쾌한 마음이 생겼다. ‘<said aloud="false" who="#LHS" direct="true">
+            <rs type="person" ref="#LHS">나</rs>도 교육계에는 상당히 이름있는 사람인데</said>’ 하였다. 그러나 <rs type="person" ref="#YNP">노파</rs>의 눈에는 부자가 있고 오입쟁이가 있을 따름이요, ‘교육계에 상당한 이름있는 사람’은 없었다. <persName ref="#LHS">형식</persName>이가 만일 좋은 세비로 양복에 분홍 넥타이를 매고 술이 취하여 단장을 두르며 ‘여보게’ 하고 들어왔던들 <rs type="person" ref="#YNP">노파</rs>는 분주히 담뱃대를 놓고 마당에 뛰어내리며 ‘에그, 영감께서 오시는구랴’ 하고 선웃음을 쳤으련마는, 굵은 모시 두루마기에 파리똥 묻은 맥고자를 쓰고, 술도 취하지 아니하고, 단장도 두르지 아니하고, ‘여보게’도 부르지 아니하는 <persName ref="#LHS">형식</persName>과 같은 사람은 <rs type="person" ref="#YNP">노파</rs>의 보기에 극히 하등 사람이었다. <persName ref="#LHS">형식</persName>은 겨우 입을 열어,</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">
+            <persName ref="#PYC">월향</persName> 씨 어디 갔소?</said>” 하였다. 그러고는 곧 ‘<persName ref="#PYC">월향</persName>’에게 ‘<mentioned>씨</mentioned>’자를 달아 부른 것을 한하였다. 그러나 <persName ref="#LHS">형식</persName>은 아직 남의 이름에 ‘<mentioned>씨</mentioned>’자를 아니 달고 불러 본 적이 없다. 더구나 남의 여자의 이름을 부를 때에는 반드시 ‘<mentioned>씨</mentioned>’라는 존칭을 붙이는 것이 마땅하다 하였다. 소위 ‘<mentioned>째운 사람</mentioned>’들은 여학생을 (보고는 ‘<mentioned>씨</mentioned>’를 달고 기생을 보고는 ‘<mentioned>씨</mentioned>’를) 달지 아니할 줄을 알되, <persName ref="#LHS">형식</persName>은 여학생과 기생을 구별할 줄을 모른다. <persName ref="#LHS">형식</persName>의 생각에는 여학생이나 기생이나 사람은 마찬가지 사람이라 한다. 그러므로 <persName ref="#LHS">형식</persName>은 ‘<persName ref="#PYC">월향</persName>’에 ‘<mentioned>씨</mentioned>’를 붙이는 것이 옳으리라 하여 한참 생각한 뒤에 있는 용기를 다하여 ‘<said who="#LHS" aloud="true" direct="true">
+            <persName ref="#PYC">월향</persName> 씨 어디 갔소</said>’ 한 것이언마는 말을 하고 생각한즉 미상불 부끄럽기도 하다. 그러고 <rs type="person" ref="#YNP">노파</rs>의 얼굴을 보았다. <rs type="person" ref="#YNP">노파</rs>는 웃음을 참는 듯이 입을 우물우물하더니,</p>
+        <p>“<said who="#YNP" aloud="true" direct="true">
+            <persName ref="#PYC">월향</persName> 씨가 손님 모시고 어디 갔소. 왜 그러시오?</said>”</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">어디 갔습니까?</said>”</p>
+        <p>
+          <rs type="person" ref="#YNP">노파</rs>는 ‘<said aloud="false" who="#YNP" direct="true">
+            <rs type="person" ref="#LHS">이것</rs>이 과연 시골뜨기로구나</said>’ 하면서,</p>
+        <p>“<said who="#YNP" aloud="true" direct="true">아까 오후에 <placeName ref="#PL_CL">청량리</placeName> 나갔소. 여섯점에 들어온다더니 아직 아니 오구려</said>” 하고 성가신 듯이 ‘잘 가오’ 하는 말도 없이 안으로 들어가고 만다. “<said who="#S31_MAN" aloud="true" direct="true">누구요?</said>” 하는 <rs type="person" ref="#S31_MAN">어떤 남자</rs>의 목소리에 “<said who="#YNP" aloud="true" direct="true">모르겠소. 웬 거랑방인데 왔구면</said>” 하는 <rs type="person" ref="#YNP">그 노파</rs>의 평양 사투리가 들린다. <persName ref="#LHS">형식</persName>은 일변 실망도 하고, 일변 <rs type="person" ref="#YNP">그 노파</rs>에게 멸시받은 것이 부끄럽기도 분하기도 하면서 발을 돌렸다. ‘<said aloud="false" who="#LHS" direct="true">
+            <persName ref="#PYC">계월향</persName>! <persName ref="#PYC">계월향</persName>이가 과연 <persName ref="#PYC">박영채</persName>의 변명인가</said>’ 하고 <persName ref="#PYC">계월향</persName>의 내력을 물어 보고도 싶었으나 <rs type="person" ref="#YNP">노파</rs>에게 그러한 멸시를 받고는 다시 물어 볼 용기도 아니 나서 그만 대문 밖에 나섰다.</p>
+        <p>
+          <persName ref="#LHS">형식</persName>은 고개를 숙이고 아까 오던 길로 나온다. 아까 올 때에 ‘<said who="#VOICE36" aloud="true" direct="true">반나마 늙었으니……</said>’ 하던 목소리로 ‘<said who="#VOICE36" aloud="true" direct="true">간다 간다네 <rs type="person" ref="#LYRIC_STREET">나</rs>는 간다네</said>’ 하는 소리가 들리고, 아까 모양으로 여럿이 함께 웃는 웃음 소리가 들린다. 어찌할까 하고 <persName ref="#LHS">형식</persName>은 생각하였다. ‘<said aloud="false" who="#LHS" direct="true">
+            <placeName ref="#PL_CL">청량리</placeName>! 오후에 나가서 여섯점엔 온다던 것이 아직 아니 들어와!</said>’ <persName ref="#LHS">형식</persName>은 이 말에 무슨 깊은 뜻이 있는 듯이 생각하고 몸이 오싹하였다. ‘<said aloud="false" who="#LHS" direct="true">
+            <persName ref="#PYC">영채</persName>가 혼자 어떤 남자로 더불어 <placeName ref="#PL_CL">청량리</placeName>에 가 있어! 더구나 밤이 여덟시나 지났는데!</said>’ 하고 <persName ref="#LHS">형식</persName>은 주먹을 불끈 쥐었다. <persName ref="#LHS">형식</persName>은 전속력으로 <placeName ref="#PL_DB">다방골</placeName> 천변으로 내려온다. ‘<said aloud="false" who="#LHS" direct="true">옳다! <placeName ref="#PL_CL">청량리</placeName>로 가자</said>’ 하였다. <persName ref="#LHS">형식</persName>의 귀에 <persName ref="#PYC">영채</persName>가 우는 소리로 ‘
+            <persName ref="#LHS">형식</persName> 씨, <rs type="person" ref="#PYC">나</rs>를 건져 주시오, <rs type="person" ref="#PYC">나</rs>는 지금 위급하외다’ 하는 듯하다. <persName ref="#LHS">형식</persName>은 지금 <placeName ref="#PL_GWANGCHUNGYO">광충교</placeName>로 지나가는 <placeName ref="#PL_DDM">동대문</placeName>행 전차를 잡아탈 양으로 구보로 <placeName ref="#PL_JG">종각</placeName>을 향하여 뛰었다. 그러나 전차는 찌구덩 하고 소리를 내며 <placeName ref="#PL_JG">종각</placeName> 모퉁이를 돌아 두어 사람을 내려놓고 달아난다. <persName ref="#LHS">형식</persName>은 그래도 십여 보를 따라갔으나 전차는 본체만체하고 <orgName ref="#ORG_CHUNGYEONHOE">청년회관</orgName> 앞으로 달아난다. 야시에는 아까보다도 사람이 많이 모였다. <placeName ref="#PL_JG">종각</placeName> 모퉁이 컴컴한 데로서 ‘<said who="#CG" aloud="true" direct="true">에, 아이쓰구림, 아이쓰구림</said>’ 하는 늙은 총각의 목소린 듯한 것이 들린다.</p>
+      </div>
+      <div type="chapter" n="37" resp="#enc31-40" source="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/21%EC%9E%A5~40%EC%9E%A5">
+        <head>37장</head>
+        <p>
+          <persName ref="#LHS">형식</persName>은 다음 번 오는 전차를 탔다. 신호수가 푸른 등을 두르니, 전차는 또 찌국 하는 소리를 내며, 구부러진 데를 돌아간다. <persName ref="#LHS">형식</persName>은 조민한 생각에 <placeName ref="#PL_GURIGAE">구리개</placeName>로서 <placeName ref="#PL_SDM">서대문</placeName> 가는 전차를 잘못 탔다. <persName ref="#LHS">형식</persName>은 전차에서 뛰어내려서 바로 뒤대어 오는 <placeName ref="#PL_DDM">동대문</placeName>행을 잡아탔다. <persName ref="#LHS">형식</persName>은 손수건으로 이마와 목의 땀을 씻었다. <rs type="person" ref="#S31_CJ">차장</rs>은 <persName ref="#LHS">형식</persName>의 차세를 받고 ‘딸랑’ 하면서 유심히 <persName ref="#LHS">형식</persName>의 얼굴을 본다. <persName ref="#LHS">형식</persName>의 얼굴은 과연 몹시 붉게 되었더라. <persName ref="#LHS">형식</persName>은 전차 속을 한번 둘러보고, 고개를 숙이고 눈을 감았다. <persName ref="#LHS">형식</persName>은 전차가 일부러 속력을 뜨게 하는 것같이 생각하였다. 과연 야시에 사람이 많이 내왕하여 운전수는 연해 두 발로 종을 딸랑딸랑 울리면서 천천히 진행하더라. <persName ref="#LHS">형식</persName>의 가슴에는 불이 일어난다. <persName ref="#LHS">형식</persName>은 활동사진에서 서양 사람들이 자동차를 타고 질풍같이 달아나는 양을 생각하고, <said who="#LHS" aloud="false" direct="true">이런 때에 <rs type="person" ref="#LHS">나</rs>도 자동차를 탔으면</said> 하였다. <persName ref="#LHS">형식</persName>은 <rs type="person" ref="#LHS">자기</rs>가 <placeName ref="#PL_JONG">종로</placeName>에서 자동차를 타고 <placeName ref="#PL_CMG">철물교</placeName>를 지나 <placeName ref="#PL_BOG">배오개</placeName>를 지나 <placeName ref="#PL_DDM">동대문</placeName>을 지나 친잠하시는 <placeName ref="#PL_SW">상원</placeName> 앞 버들 사이를 지나 <placeName ref="#PL_CL">청량리</placeName>를 지나 <placeName ref="#PL_HR">홍릉</placeName> 솔숲 속으로 달려가는 것을 상상하였다. 그러고 <rs type="person" ref="#LHS">자기</rs>가 어느 집에서 <persName ref="#PYC">영채</persName>가 어떤 사람에게 고생을 당하는가 하고 땀을 흘리며 이집 저집으로 찾아다니는 양과, <rs type="person" ref="#NUNS37">여승들</rs>이 방글방글 웃으며 ‘모르겠습니다’ 할 때에 <rs type="person" ref="#LHS">자기</rs>가 더욱 초조하여 하는 양을 상상하였다. 이때에 누가 <persName ref="#LHS">형식</persName>의 어깨를 툭 치며,</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">요― 어디 가는가?</said>” 한다. <persName ref="#LHS">형식</persName>은 놀라 고개를 들었다. 신문기자 <persName ref="#SWS">신우선</persName>이로다. <persName ref="#SWS">신우선</persName>은 <persName ref="#LHS">형식</persName>의 곁에 앉아 그 대팻밥 모자로 부채질을 하며,</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">그래 어떤가? <rs ref="#KGH" type="person">김장로</rs>의 따님이 <rs type="person" ref="#LHS">자네</rs>를 사랑하던가?</said>” 하고 곁에 앉은 사람이 듣는 것도 상관치 아니하는 듯이 큰소리로 말한다. <persName ref="#LHS">형식</persName>은 잠깐 아까 <rs type="person" ref="#LHS">자기</rs>가 <rs ref="#KGH" type="person">김장로</rs> 집에서 <persName ref="#KSH">선형</persName>과 <persName ref="#YSA">순애</persName>를 대하였던 생각을 하고 곧 <persName ref="#SWS">우선</persName>이가 <rs type="person" ref="#LHS">자기</rs>의 지금 가는 일에 도움이 될 것을 생각하였다. <persName ref="#LHS">형식</persName>은 <persName ref="#SWS">우선</persName>의 귀에 입을 대고,</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">여보게 큰일이 났네</said>” 하였다. <persName ref="#SWS">우선</persName>은 껄껄 웃으며,</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">아따, <rs type="person" ref="#LHS">자네</rs>는 큰일도 많데, 또 무슨 큰일인가</said>” 한다. <persName ref="#LHS">형식</persName>은 <persName ref="#SWS">우선</persName>의 팔을 잡아당기어 말소리를 높이지 말라는 뜻을 표하고 다시 말을 이어 <said who="#LHS" aloud="true" direct="false">
+            <rs type="person" ref="#LHS">자기</rs>의 은인의 딸이 지금 기생으로 <placeName ref="#PL_SEL">서울</placeName>에 와 있는데, <rs type="person" ref="#PYC">그</rs>는 <rs type="person" ref="#LHS">자기</rs>를 위하여 정절을 지켜 왔는데, 지금 여러 유력한 사람들이 <rs type="person" ref="#PYC">그</rs>를 자기네의 손에 넣으려 하는데, 지금 <placeName ref="#PL_CL">청량리</placeName>에서 어떤 사람에게 위협을 당하는 중인데, 지금 <rs type="person" ref="#LHS">자기</rs>는 <rs type="person" ref="#PYC">그</rs>를 구원하러 가는 길이라</said> 하고 마침내,</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">여보게, <rs type="person" ref="#SWS">자네</rs>는(<rs type="person" ref="#SWS">자네</rs>가) 좀 도와 주어야 되겠네</said>” 하고 말을 맺었다. <persName ref="#LHS">형식</persName>은 이러한 말을 할 때에 <persName ref="#PYC">영채</persName>가 방금 어떤 남자에게 위급한 위협을 받는 양이 눈에 보이는 듯하였다. <persName ref="#SWS">우선</persName>은, “<said who="#SWS" aloud="true" direct="true">응, 응, 그래, 응</said>” 하고 <persName ref="#LHS">형식</persName>의 가늘게 하는 말을 주의하여 듣더니,</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">그래, 그 이름은 무엇인가.</said>”</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">본명은 <persName ref="#PYC">박영채</persName>인데 <persName ref="#PYC">계월향</persName>이라고 한다네</said>” 하고 <said aloud="false" who="#LHS" direct="true">‘<persName ref="#PYC">계월향</persName>’이가 과연 ‘<persName ref="#PYC">박영채</persName>’인가</said> 하고 의심도 하였다. <persName ref="#SWS">우선</persName>은 <mentioned>‘<persName ref="#PYC">계월향</persName>’</mentioned>이란 말을 듣고, 또 <persName ref="#PYC">계월향</persName>이가 (<persName ref="#LHS">형식</persName>의 은인의 따님이란 <persName ref="#PYC">월향</persName>이가) <persName ref="#LHS">형식</persName>을 위하여 정절을 지킨다는 말을 듣고 깜짝 놀랐다. <persName ref="#SWS">우선</persName>은 눈이 둥글하여지며,</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">여보게, 그게 참말인가?</said>” 하고 <persName ref="#LHS">형식</persName>의 얼굴을 보았다. <persName ref="#LHS">형식</persName>은 조민한 마음을 이기지 못하여 하는 듯 숨소리가 커지며,</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">참말일세, 참말이어!</said>” 하고 <persName ref="#PYC">영채</persName>가 어젯저녁에 <rs type="person" ref="#LHS">자기</rs>를 찾아왔단 말과 <rs type="person" ref="#LHS">자기</rs>를 찾아와서 신세 타령을 하던 말과, <rs type="person" ref="#LHS">자기</rs>가 방금 <placeName ref="#PL_DB">다방골</placeName>
+          <persName ref="#PYC">월향</persName>의 집으로 다녀온다는 말을 하고 다시,</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">그런데 <rs type="person" ref="#LHS">나</rs>를 좀 도와 주게</said>” 한다. “<said who="#S31_CJ" aloud="true" direct="true">도오다이몬 슈텐(동대문 종점)! 동대문이올시다</said>” 하는 <rs type="person" ref="#S31_CJ">차장</rs>의 소리에, <rs type="person" ref="#LHS #SWS">두 사람</rs>은 말을 끊고 전차에서 내렸다. 아직도 <placeName ref="#PL_CL">청량리</placeName> 가는 전차가 오지 아니하였다.</p>
+        <p>
+          <persName ref="#SWS">우선</persName>이가 <persName ref="#LHS">형식</persName>의 말을 듣고 놀란 것은 까닭이 있다. 그 까닭은 이러하다. <persName ref="#SWS">우선</persName>이도 <persName ref="#PYC">계월향</persName>을 처음 보고 그만 정신을 잃은 여러 사람 중의 하나이라. <persName ref="#SWS">우선</persName>은 백에 하나도 쉽지 아니한 호남자였다. 풍채는 좋겠다, 구변이 있겠다, 나이는 불과 이십오륙 세로되, 문여시(<foreign xml:lang="zh">文與詩</foreign>)를 깨끗이 하겠다, 원래 <placeName ref="#PL_SEL">서울</placeName>에 똑똑한 집 자손으로 부귀한 집 자제들과 친분이 있겠다, 게다가 당시 서슬이 푸른 <orgName ref="#ORG_DSM">대신문</orgName>에 기자였다. 이러므로 <rs type="person" ref="#SWS">그</rs>는 계집을 후리는 데는 갖은 능력과 자격이 구비하였었다. <rs type="person" ref="#SWS">그</rs>는 여러 기생을 상종하였고, 또 연극장의 차리는 방〔<foreign xml:lang="zh">樂屋</foreign>〕에 출입하여 삼패며 광대도 희롱하였었다. 이렇게 말하면 <persName ref="#SWS">신우선</persName>이란 사람은 계집 궁둥이나 따라다니는 망가자와 같이 들리되, <rs type="person" ref="#SWS">그</rs>에게는 시인의 아량이 있고 신사의 풍채가 있고 정성이 있고 의리가 있었다. <rs type="person" ref="#SWS">그</rs>의 친구는 <rs type="person" ref="#SWS">그</rs>의 방탕함을 책망하면서도 오히려 <rs type="person" ref="#SWS">그</rs>의 재주와 쾌활한 기상을 사랑하였다. ‘<said aloud="true" who="#LHS" direct="true">
+            <persName ref="#SWS">신우선</persName>은 지나 소설에 뛰어나오는 풍류 남자라</said>’ 함은 <persName ref="#LHS">형식</persName>의 <rs type="person" ref="#SWS">그</rs>를 평한 말이니, 과연 <rs type="person" ref="#SWS">그</rs>는 <placeName ref="#PL_SZ">소주</placeName>, <placeName ref="#PL_HZ">항주</placeName> 근방에 <placeName ref="#PL_TANG">당나라</placeName> 시절 호협한 청년의 풍이 있었다.</p>
+        <p>
+          <persName ref="#SWS">신우선</persName>이가 <persName ref="#PYC">계월향</persName>에게 마음을 둔 것은 한 달쯤 전이었다. <persName ref="#SWS">우선</persName>은 <rs type="person" ref="#SWS">자기</rs>의 힘을 믿으매 <persName ref="#PYC">월향</persName>도 으레 <rs type="person" ref="#SWS">자기</rs>의 손에 들려니 하였다. <persName ref="#PYC">월향</persName>이가 여러 부호가 자제의 청을 거절하는 것은 일생을 의탁할 만한 영웅 재자를 구함이라 하고, <rs type="person" ref="#SWS">자기</rs>는 족히 그 후보자가 되리라 하였다. 그래서 <persName ref="#SWS">우선</persName>은 남들이 돈과 육욕으로 <persName ref="#PYC">월향</persName>을 달랠 때에, <rs type="person" ref="#SWS">자기</rs>는 인물과 재주와 기상으로 <persName ref="#PYC">월향</persName>을 달래리라 하였다. 무론 <persName ref="#SWS">우선</persName>은 돈으로 경쟁할 만한 힘은 없었다. 그래서 <persName ref="#SWS">우선</persName>은 밤마다 시를 지어 혹은 우편으로 혹은 직접 <persName ref="#PYC">월향</persName>에게 주었다. 이러노라면 <persName ref="#PYC">월향</persName>은 <rs type="person" ref="#SWS">자기</rs>의 인격과 천재를 알아보고 ‘이제야 <rs type="person" ref="#PYC">내</rs> 배필을 만났구나’ 하면서 두 팔을 벌리고 <rs type="person" ref="#SWS">자기</rs>에게 안기려니 하였다. 그러하던 즈음에 <persName ref="#LHS">형식</persName>에게서 이러한 말을 들으니 놀라는 것도 마땅하다.</p>
+      </div>
+      <div type="chapter" n="38" resp="#enc31-40" source="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/21%EC%9E%A5~40%EC%9E%A5">
+        <head>38장</head>
+        <p>
+          <persName ref="#SWS">신우선</persName>은 전차 오기를 기다리면서 괴로워하는 <persName ref="#LHS">형식</persName>의 얼굴을 보았다. 발전소에서는 쿵쿵쿵쿵 하는 발동기 소리가 나고 누런 복장 입은 차장과 운전사들이 전등빛 아래 왔다갔다하였다. <persName ref="#SWS">우선</persName>은 생각하였다. ‘<said aloud="false" who="#SWS" direct="true">
+            <persName ref="#PYC">월향</persName>이가 <rs type="person" ref="#SWS">나</rs>더러 <placeName ref="#PL_PY">평양</placeName> 친구를 묻던 것이 그 때문이로구나</said>’ 하였다. 한번 <persName ref="#SWS">우선</persName>이가 <persName ref="#PYC">월향</persName>을 찾아가서 여러 가지 이야기를 하다가 <persName ref="#PYC">월향</persName>이가 농담 모양으로 웃으며,</p>
+        <p>“<said who="#PYC" aloud="true" direct="true">
+            <rs type="person" ref="#SWS">나리</rs>께 <placeName ref="#PL_PY">평양</placeName> 친구가 계셔요?</said>” 하고 <persName ref="#SWS">우선</persName>에게 물었다. <persName ref="#SWS">우선</persName>은 <persName ref="#PYC">월향</persName>이가 <placeName ref="#PL_PY">평양</placeName> 사람이니까 <placeName ref="#PL_PY">평양</placeName> 친구를 묻는 줄로 생각하고,</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">이삼 인 되지</said>” 하였다. <persName ref="#PYC">월향</persName>은,</p>
+        <p>“<said who="#PYC" aloud="true" direct="true">그래, <rs type="person" ref="#US_FRIENDS38">그 어른들</rs>은 다 무엇을 하시는가요?</said>” 하였다. 이때에 <persName ref="#PYC">월향</persName>은 첫째에 <persName ref="#LHS">이형식</persName>의 거처를 알려 함과, <placeName ref="#PL_PAD">평안도</placeName> 사람들이 <placeName ref="#PL_SEL">서울</placeName>에 와서 어떻게 지내는가를 알려 하는 두 가지 목적이 있었다. <persName ref="#PYC">월향</persName>도 <placeName ref="#PL_PAD">평안도</placeName> 학생들이 많이 <placeName ref="#PL_SEL">서울</placeName>에 와 있는 줄은 알건마는 몸이 기생이 되어서는 그 <placeName ref="#PL_PAD">평안도</placeName> 학생들과 또 <placeName ref="#PL_PAD">평안도</placeName> 사람 신사들이 어떠한 모양을 하고 있는지 알 길이 없었다. <persName ref="#PYC">월향</persName>에게도 <rs type="person" ref="#VISITORS38">
+            <placeName ref="#PL_PAD">평안도</placeName> 신사가 삼사 인</rs> 놀러 왔었다. <rs type="person" ref="#VISITORS38">그네들</rs>은 다 번적하는 양복을 입고 일본말로 회화를 하며 <placeName ref="#PL_L19">동경</placeName>에 가서 대학교에 다니던 이야기를 하고 매우 젠체하며 신사인 체하였다. 그러나 <persName ref="#PYC">월향</persName>은 사 년 전 <placeName ref="#PL_BBR">부벽루</placeName>에서 <persName ref="#GWH">월화</persName>가 ‘<said aloud="true" who="#GWH" direct="true">
+            <rs type="person" ref="#PARTY_MEN31">저것들</rs>은 허자비에 옷을 입힌 것이라</said>’ 하던 말을 생각하고 ‘<said aloud="false" who="#PYC" direct="true">
+            <rs type="person" ref="#VISITORS38">저들</rs>도 역시 허자비에 옷을 입힌 것이라</said>’ 하였다. 그러고는 <persName ref="#PYC">월향</persName>의 생각에 ‘<said aloud="false" who="#PYC" direct="true">
+            <rs type="person" ref="#VISITORS38">저것들</rs>이 <placeName ref="#PL_PAD">평안도</placeName> 사람으로 <placeName ref="#PL_SEL">서울</placeName>에 와 있는 일류 신사인가</said>’ 하고 <rs type="person" ref="#PYC">자기</rs>의 고향을 위하여 슬퍼하였었다. 그러하던 차에 <persName ref="#SWS">우선</persName>이가 ‘<said aloud="true" who="#SWS" direct="true">
+            <placeName ref="#PL_PAD">평안도</placeName> 친구가 이삼 인 있지</said>’ 하는 말을 듣고, 행여나 그 속에 ‘<mentioned>
+            <persName ref="#GWH">월화</persName>의 이상적 인물</mentioned>’이 되임직한 사람이 있는가 하고, 또 그 사람이 <rs type="person" ref="#PYC">자기</rs>가 기다리는 <persName ref="#LHS">이형식</persName>이나 아닌가 하였다. <persName ref="#PYC">월향</persName>의 눈에는 <persName ref="#SWS">우선</persName>은 <placeName ref="#PL_JS">조선</placeName>에 드문 남자라 하였다. 옛날 시에 있는 듯한 남자라 하였다. 그러고 그 의식의 호탕함을 더욱 사랑하여 ‘<said aloud="false" who="#PYC" direct="true">
+            <persName ref="#GWH">월화</persName>
+            <rs type="person" ref="#GWH">형님</rs>에게 보였으면</said>’ 하기도 하였다. 그러므로 <persName ref="#SWS">우선</persName>의 친구라 하면 상당한 사람이려니 하고, “<said who="#PYC" aloud="true" direct="true">그래 <rs type="person" ref="#US_FRIENDS38">그 어른들</rs>은 다 무엇을 하시는가요?</said>” 하고 물음이라. <persName ref="#SWS">우선</persName>은,</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">혹은 교사도 하고, 글짓기도 하고, 실업도 한다</said>” 하였다. <persName ref="#PYC">월향</persName>은 더욱 더욱 유심하게,</p>
+        <p>“<said who="#PYC" aloud="true" direct="true">그 중에 누가 제일 좋은 사람이에요? 누가 제일 이름이 있어요?</said>” 하였다. <persName ref="#SWS">우선</persName>은 유심히 <persName ref="#PYC">월향</persName>의 얼굴을 보며 ‘<said aloud="false" who="#SWS" direct="true">옳지, <rs type="person" ref="#PYC">저 계집</rs>이 본고향 사람 중에 배필을 구하는구나</said>’ 하고 얼마큼 시기하는 생각이 나서,</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">그 중에 <persName ref="#LHS">이형식</persName>이란 사람이 제일 유망하지마는</said>” 하고 <persName ref="#LHS">이형식</persName>의 가치를 낮추기 위하여 ‘<mentioned>하지마는</mentioned>’에 힘을 주었다. <persName ref="#PYC">월향</persName>은 가슴이 갑자기 뛰었다. 그러나 그 빛을 감추고 아양을 부리며, “<said who="#PYC" aloud="true" direct="true">유망하지마는 어때요?</said>” 하였다. <persName ref="#SWS">우선</persName>은 <rs type="person" ref="#SWS">자기</rs>가 친구의 험담을 한 듯하여 적이 부끄러운 생각이 나면서,</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">응, <persName ref="#LHS">이형식</persName>이가 좋은 사람이지…… 매우 유망하지</said>” 하고는 그래도 행여나 <persName ref="#LHS">이형식</persName>에게 <persName ref="#PYC">월향</persName>을 빼앗길까 두려워, “<said who="#SWS" aloud="true" direct="true">아직 유치하지…… 때를 못 벗어서</said>” 하고 <rs type="person" ref="#SWS">자기</rs>보다 훨씬 낮은 사람 모양으로 말하였다. 무론 이것이 거짓말은 아니라. <persName ref="#SWS">우선</persName>은 결코 <persName ref="#LHS">형식</persName>을 <rs type="person" ref="#SWS">자기</rs>보다 인격으로나 학식으로나 문필로나 승하다고는 생각하지 아니한다. (그뿐더러 <rs type="person" ref="#SWS">자기</rs>와 평등이라고도 생각지 아니한다.) 그래서 ‘<said aloud="false" who="#SWS" direct="true">
+            <persName ref="#LHS">형식</persName>은 우선 한문이 부족하니까</said>’ 하고 <persName ref="#LHS">형식</persName>이가 <rs type="person" ref="#SWS">자기</rs>보다 일문과 영문이 넉넉한 것은 생각지 아니한다. 그러고 <rs type="person" ref="#SWS">자기</rs>는 어디까지든지 <persName ref="#LHS">형식</persName>의 선배로 자처하며, <persName ref="#LHS">형식</persName>도 구태여 <persName ref="#SWS">우선</persName>과 평등을 다투려 하지 아니하고, <persName ref="#SWS">우선</persName>이가 선배로 자처하면 <persName ref="#LHS">형식</persName>도 <persName ref="#SWS">우선</persName>을 선배 모양으로 대접하였다. 그리하다가 일전에 <persName ref="#SWS">우선</persName>이가 <persName ref="#LHS">형식</persName>에게 허교하기를 청할 적에도 <persName ref="#LHS">형식</persName>은 윗사람에게서 허락을 받는 모양으로 극히 공손하였다. 그러나 <persName ref="#SWS">우선</persName>은 결코 <persName ref="#LHS">형식</persName>을 미워하거나 멸시하지 아니하였다. <persName ref="#SWS">우선</persName>은 ‘<mentioned>
+            <persName ref="#LHS">형식</persName>의 유망함</mentioned>’을 진실로 믿었다. 그러므로 <persName ref="#PYC">월향</persName>에게 ‘<said aloud="true" who="#SWS" direct="true">유망은 하지마는 아직 때를 못 벗었어</said>’ 한 것은 결코 <persName ref="#LHS">형식</persName>을 비방함이 아니요, <rs type="person" ref="#SWS">자기</rs>가 <persName ref="#LHS">형식</persName>에게 대한 진정한 비평을 말한 것이라.</p>
+        <p>‘<said aloud="false" who="#SWS" direct="true">아아, 그때에 <rs type="person" ref="#SWS">내</rs>가 <persName ref="#PYC">월향</persName>에게 <persName ref="#LHS">형식</persName>을 소개한 것이 이러한 뜻을 가졌던가</said>’ 하고 다시금 전차를 기다리고 섰는 <persName ref="#LHS">형식</persName>을 보았다. <persName ref="#LHS">형식</persName>은 조민한 듯이 왔다갔다하며 동편만 바라보고,</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">어째 전차가 아니 오는가?</said>”</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">밤이 깊었으니까 삼십 분에 한 번씩이나 다니는지</said>” 하고 <persName ref="#SWS">우선</persName>은 <persName ref="#LHS">형식</persName>의 괴로워함을 동정하였다. <persName ref="#LHS">형식</persName>은 애처로워서 <persName ref="#SWS">우선</persName>을 손을 꼭 쥐며,</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">참, 오늘 저녁 힘을 써주게</said>” 하였다. 외로운 <persName ref="#LHS">형식</persName>의 지금 경우에는 <persName ref="#SWS">우선</persName>이밖에 믿는 사람이 없었다. <persName ref="#SWS">우선</persName>이만 <rs type="person" ref="#LHS">자기</rs>를 도와 주면, <persName ref="#PYC">영채</persName>는 건져 낼 수가 있거니 하였다. <persName ref="#SWS">우선</persName>은 “<said who="#SWS" aloud="true" direct="true">걱정 말게</said>” 하고 돌아서면서 픽 웃었다. 그 웃음에는 까닭이 있었다.</p>
+        <p>
+          <persName ref="#SWS">우선</persName>은 <orgName ref="#ORG_GYEONGSUNG">경성학교</orgName> 교주 <rs ref="#KNJ" type="person">김남작</rs>의 아들 <persName ref="#KHS">김현수</persName>와 <persName ref="#BMS">배명식</persName>
+          <rs type="person" ref="#KHS #BMS">양인</rs>이 <persName ref="#PYC">월향</persName>을 <placeName ref="#PL_CL">청량리</placeName>로 데리고 갔단 말을 <persName ref="#PYC">월향</persName>의 집에서 듣고, <persName ref="#PYC">월향</persName>은 오늘 저녁에는 <persName ref="#KHS">김현수</persName>의 손에 들어가는 줄을 짐작하였다. 그래서 <persName ref="#SWS">우선</persName>은 빨리 <orgName ref="#ORG_JRPS">종로경찰서</orgName>에 가서 <rs type="person" ref="#DETECTIVE">형사</rs>에게 말을 하여 (귓속하여) 후원을 청하고, <persName ref="#KHS">김현수</persName>의 계교를 깨트리려 하였다. <persName ref="#PYC">월향</persName>을 아주 <persName ref="#KHS">김현수</persName>의 손에서 뽑아 내지 못한다 하더라도, 그 사실을 신문에 발표하여 실컷 분풀이나 하고, 혹 될 수 있으면 <persName ref="#KHS">김현수</persName>에게서 맥줏값이나 빼앗으려 하였다. 아까 <placeName ref="#PL_CMG">철물교</placeName>에서 전차를 탄 것은 바로 <orgName ref="#ORG_JRPS">종로경찰서</orgName>로서 나오던 길이었다. 그러한 일이러니 이제 들어 본즉, <persName ref="#PYC">월향</persName>은 <persName ref="#LHS">형식</persName>에게 마음을 바친 사람이라 한다. 미상불 시기로운 생각도 없지 아니하나 <persName ref="#LHS">형식</persName>의 뜻을 이뤄 줌이 옳은 일이라 하였다.</p>
+      </div>
+      <div type="chapter" n="39" resp="#enc31-40" source="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/21%EC%9E%A5~40%EC%9E%A5">
+        <head>39장</head>
+        <p>
+          <rs type="person" ref="#LHS #SWS">두 사람</rs>은 <placeName ref="#PL_CLS">청량사</placeName>에 다다랐다. <rs type="person" ref="#LHS #SWS">두 사람</rs>의 뒤를 따르는 사람은 <orgName ref="#ORG_JRPS">종로경찰서</orgName>의 <rs type="person" ref="#DETECTIVE">형사</rs>였다. <persName ref="#SWS">우선</persName>은 <persName ref="#KHS">김현수</persName>의 가는 집을 잘 알았다. <rs type="place" ref="#PL_AMJA39">그 집</rs>은 우물 북쪽에 있는 <rs type="place" ref="#PL_AMJA39">조고마한 암자</rs>라, 여러 암자 중에 제일 깨끗하고 <rs type="place" ref="#PL_AMJA39">조용한 암자</rs>였다. <persName ref="#SWS">우선</persName>은 <persName ref="#LHS">형식</persName>에게 손짓을 하여 문 밖에 서 있으라 하고 가만히 안에 들어갔다. <persName ref="#LHS">형식</persName>은 ‘<said aloud="false" who="#LHS" direct="true">여기 <persName ref="#PYC">영채</persName>가 있는가</said>’ 하고 다리를 떨며 귀를 기울였다. 똑똑지는 아니하나 <rs type="person" ref="#PYC">여자</rs>의 괴로워하는 소리가 나는 듯하다. <persName ref="#LHS">형식</persName>은 손으로 가슴을 만지며 한 걸음 더 들어서서 귀를 기울였다. 과연 <rs type="person" ref="#PYC">여자</rs>의 괴로워하는 소리로다. <persName ref="#LHS">형식</persName>은 정신을 차리지 못하고 뛰어들어갔다. 방에는 불이 켜 있고, 문을 닫쳤는데 <rs type="person" ref="#KHS">머리를 깎은 사람</rs>의 그림자가 얼른얼른한다. <persName ref="#LHS">형식</persName>의 호흡은 차차 빨라진다. <persName ref="#SWS">우선</persName>이가 창으로 엿보다가 고양이 모양으로 가만가만히 나오면서 <persName ref="#LHS">형식</persName>의 어깨에 손을 짚고 가늘게 일본말로,</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">모 다메다(벌써 틀렸다)</said>” 한다. <persName ref="#LHS">형식</persName>은 그만 눈에 불이 번뜻 하면서 ‘<said aloud="true" who="#LHS" direct="true">흑</said>’ 하고 툇마루에 뛰어오르며 구두 신은 발로 영창을 들입다 찼다. 영창은 와지끈 하고 소리를 내며 방 안으로 떨어져 들어간다. <persName ref="#LHS">형식</persName>은 <rs type="person" ref="#KHS">영창을 떠들고 일어나는 사람</rs>을 얼굴도 보지 아니하고 발길로 차넘겼다. <rs type="person" ref="#BMS">어떤 사람</rs>이 <persName ref="#LHS">형식</persName>의 팔을 잡는다. <persName ref="#LHS">형식</persName>은 입에 거품을 물고,</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">
+            <rs type="person" ref="#BMS">이놈</rs>, <persName ref="#BMS">배명식</persName>아!</said>” 하고는 기가 막혀 말이 아니 나온다. <persName ref="#LHS">형식</persName>은 아니 잡힌 팔로 <rs ref="#BMS" type="person">배학감</rs>의 면상을 힘껏 때리고, <rs type="person" ref="#KHS">아까 <persName ref="#LHS">형식</persName>의 발길에 채어 거꾸러진 사람</rs>을 힘껏 이삼 차나 발길로 찼다. <rs type="person" ref="#KHS">그 사람</rs>은 저편 문을 열고 뛰어나갔다. <persName ref="#LHS">형식</persName>은,</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">
+            <rs type="person" ref="#KHS">이놈</rs>, <persName ref="#KHS">김현수</persName>야!</said>” 하고 소리를 쳤다. 그러고는 넘어져 깨어진 영창을 들었다. <rs type="person" ref="#PYC">여자</rs>는 두 손으로 낯을 가리우고 흑흑 느낀다. 손과 발은 동여매였다. 그러고 치마와 바지는 찢겼다. 머리채는 풀려 등에 깔렸고, 아랫입술에서는 빨간 피가 흐른다. 방 한편 구석에는 맥주병과 얼음 그릇이 넘느른하고 어떤 것은 깨어졌다. <persName ref="#LHS">형식</persName>은 얼른 치마로 몸을 가리고 손발 동여맨 <rs type="person" ref="#PYC">여자</rs>를 안아 일으켰다. <rs type="person" ref="#PYC">여자</rs>는 얽어매인 두 손으로 낯을 가리운 대로 울기만 한다. <persName ref="#SWS">우선</persName>도 방 안에 들어왔다. 얽어매인 손발을 풀면서 <persName ref="#LHS">형식</persName>더러,</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">
+            <rs type="person" ref="#KHS #BMS">두 사람</rs>은 포박되었네</said>” 하고 웃는다. <persName ref="#LHS">형식</persName>은 이러한 경우에 웃는 <persName ref="#SWS">우선</persName>을 원망스럽게 생각하였다. 그러나 <persName ref="#SWS">우선</persName>은 이러한 사건을 <persName ref="#LHS">형식</persName>의 모양으로 그리 큰 사건이라고는 생각지 아니한다. <persName ref="#SWS">우선</persName>은 천하 만사를 웃고 지내려는 사람이었다. <persName ref="#LHS">형식</persName>은 얼굴에 꼭 대고 있는 <rs type="person" ref="#PYC">여자</rs>의 손목을 풀었다. 그러나 <rs type="person" ref="#PYC">여자</rs>는 여전히 손을 낯에서 떼지 아니하고 운다. <persName ref="#LHS">형식</persName>은 얼마큼 분한 마음이 스러지고 냉정하게 생각할 여유가 생겼다. <persName ref="#LHS">형식</persName>은 우뚝 서서 옷고름이 온통 풀어지고 옷이 흘러내려 하얀 허리가 한 뼘이나 내어놓인 것을 보고 새로운 슬픔이 생긴다. <persName ref="#LHS">형식</persName>은 ‘<said aloud="false" who="#LHS" direct="true">
+            <rs type="person" ref="#PYC">이것</rs>이 과연 <persName ref="#PYC">박영채</persName>인가</said>’ 하고 ‘<said aloud="false" who="#LHS" direct="true">
+            <persName ref="#PYC">박영채</persName>가 아니면 좋겠다</said>’ 하였다. 그러고 그 옷을 보고 머리를 보았다. 무론 <rs type="person" ref="#PYC">그 여자</rs>는 모시 치마도 입지 아니하고, 서양 머리도 쪽찌지 아니하였다. <persName ref="#LHS">형식</persName>은 그 치마를 만든 감이 다만 무슨 비단이어니 할 따름이요, 무엇인지를 몰랐다. 머리에 핏빛 같은 왜증 댕기를 들이고 손에는 누런 빛 있는 옥지환을 꼈다. <persName ref="#LHS">형식</persName>은 <rs type="person" ref="#PYC">그 여자</rs>의 얼굴을 보고 싶었다. 그러나 차마 그 얼굴을 보고자 아니하였나니, 대개 그 얼굴이 ‘<persName ref="#PYC">박영채</persName>’일까 보아 두려워함이라.</p>
+        <p>
+          <persName ref="#SWS">우선</persName>은 <rs type="person" ref="#PYC">그</rs>가 <persName ref="#PYC">월향</persName>인 줄을 알았다. 그러나 <persName ref="#PYC">월향</persName>이가 그 친구 되는 <persName ref="#LHS">이형식</persName>의 은인의 따님이요, 또 <persName ref="#LHS">이형식</persName>을 위하여 정절을 지킨다는 말을 듣고는 <persName ref="#PYC">월향</persName>더러 ‘<said aloud="true" who="#SWS" direct="true">얘, <persName ref="#PYC">월향</persName>아</said>’ 하고 부르기도 미안하고, 또 <persName ref="#PYC">월향</persName>의 곁에 가까이 가기도 미안하였다. 그래서 한 걸음쯤 <persName ref="#LHS">형식</persName>의 뒤에 서서 <persName ref="#LHS">형식</persName>의 하는 양만 보고 섰다. 그러나 <rs type="person" ref="#PYC">그 여자</rs>는 낯에 손을 대고 울 뿐이라 <persName ref="#LHS">형식</persName>도 무어라고 부를 줄을 몰라 한참이나 우두커니 섰다가 <rs type="person" ref="#PYC">그 여자</rs>더러,</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">여보시오! <rs type="person" ref="#KHS #BMS">그 짐승놈들</rs>은 포박되었으니 안심하시오</said>” 하였다. ‘<said who="#LHS" aloud="true" direct="true">안심하시오</said>’ 하는 <persName ref="#LHS">형식</persName>도 그 안심하라는 것이 무슨 뜻인지를 몰랐다. <rs type="person" ref="#KHS #BMS">그 짐승놈들</rs>이 포박되고 아니 되기에 무슨 안심하고 안심 아니함이 있으리요. 아까 <persName ref="#SWS">우선</persName>이가 <persName ref="#LHS">형식</persName>에게 한 말과 같이 ‘<said who="#SWS" aloud="true" direct="true">모 다메다</said>’가 아니뇨. <persName ref="#SWS">우선</persName>은 참다못하여,</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">여보시오. <persName ref="#PYC">박영채</persName> 씨!</said>” 하였다. <persName ref="#SWS">우선</persName>은 <rs type="person" ref="#PYC">그 여자</rs>가 <persName ref="#PYC">월향</persName>인 줄을 알며 또 <persName ref="#PYC">월향</persName>은 즉 <persName ref="#PYC">박영채</persName>인 줄을 알았다. 그러므로 한 달 동안이나 ‘<said who="#SWS" aloud="true" direct="true">얘, <persName ref="#PYC">월향</persName>아!</said>’ 하던 것을 고쳐 ‘<said who="#SWS" aloud="true" direct="true">여보시오, <persName ref="#PYC">박영채</persName> 씨</said>’ 한 것이라. 갑자기 ‘<mentioned>씨</mentioned>’를 달고 ‘<mentioned>얘</mentioned>’를 변하여 ‘<mentioned>여보시오</mentioned>’ 하기가 보통 사람에게는 좀 어려운 일이언마는 <persName ref="#SWS">우선</persName>에게는 그처럼 어려운 일이 아니라 <persName ref="#SWS">우선</persName>은 다시,</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">여보시오! <persName ref="#PYC">박영채</persName> 씨! 여기 <persName ref="#LHS">이형식</persName> 형이 오셨습니다</said>” 하였다. 이 말을 듣고 <rs type="person" ref="#PYC">여자</rs>는 몸을 흠칫하며 두 손을 갑자기 떼더니 정신없는 듯한 눈으로 <persName ref="#LHS">형식</persName>을 본다. <persName ref="#LHS">형식</persName>도 그 얼굴을 보았다. <rs type="person" ref="#PYC">그</rs>는 <persName ref="#PYC">월향</persName>이었다! <persName ref="#PYC">박영채</persName>였다! <persName ref="#PYC">영채</persName>도 <persName ref="#LHS">형식</persName>을 보았다. <rs type="person" ref="#LHS">그</rs>는 <persName ref="#LHS">형식</persName>이었다! <persName ref="#LHS">이형식</persName>이었다! <persName ref="#LHS">형식</persName>과 <persName ref="#PYC">영채</persName>는 한참이나 나무로 새긴 사람 모양으로 마주보았다. <persName ref="#SWS">우선</persName>은 말없이 마주보는 <rs type="person" ref="#LHS #PYC">두 사람</rs>을 번갈아 보았다. 이렇게 <rs type="person" ref="#LHS #PYC #SWS">세 사람</rs>은 한참이나 마주보았다. 이윽고 <persName ref="#SWS">우선</persName>의 눈에는 눈물이 핑 돌았다. 다음에 <persName ref="#LHS">형식</persName>과 <persName ref="#PYC">영채</persName>의 눈에도 눈물이 돌았다. <persName ref="#PYC">영채</persName>는 피 흐르는 입술을 한번 더 꼭 물었다. 옥으로 깎은 듯한 <persName ref="#PYC">영채</persName>의 앞닛박이 빨갛게 물이 든다. <persName ref="#LHS">형식</persName>은 두 팔로 가슴을 안으며 고개를 돌린다. <persName ref="#SWS">우선</persName>은 <persName ref="#LHS">형식</persName>과 함께 고개를 돌렸다. <persName ref="#LHS">형식</persName>은 소리를 내어 운다. <persName ref="#PYC">영채</persName>는 다시 앞으로 쓰러지며 운다. <persName ref="#SWS">우선</persName>도 입술을 물고 옷소매로 눈물을 씻었다. 종소리가 서너 번 똥……똥 울어 온다.</p>
+      </div>
+      <div type="chapter" n="40" resp="#enc31-40" source="https://ko.wikisource.org/wiki/%EB%AC%B4%EC%A0%95/21%EC%9E%A5~40%EC%9E%A5">
+        <head>40장</head>
+        <p>
+          <rs type="person" ref="#DETECTIVE">형사</rs>는 <persName ref="#KHS">김현수</persName>, <persName ref="#BMS">배명식</persName>
+          <rs type="person" ref="#KHS #BMS">양인</rs>에게 박승을 지워 마당으로 끌고 들어왔다. <persName ref="#LHS">형식</persName>은 당장 마주 나가서 그 <rs type="person" ref="#KHS #BMS">두 사람</rs>의 살을 뜯어 먹고 뼈를 갈아 먹고 싶었다. <rs type="person" ref="#KHS #BMS">두 사람</rs>은 그래도 부끄러운 듯이 고개를 숙였다. 그러나 <rs type="person" ref="#KHS #BMS">그네</rs>는 결코 후회하는 것은 아니었다. <rs type="person" ref="#KHS #BMS">그네</rs>의 생각에 <said who="#KHS #BMS" aloud="false" direct="false">기생 같은 계집은 시키는 말을 아니 들으면 강간을 하여도 관계치 않다</said> 한다. <rs type="person" ref="#KHS #BMS">그네</rs>는 여염집 부인이 남의 남자와 밀통함이 죄인 줄을 알건마는 <said who="#KHS #BMS" aloud="false" direct="false">기생 같은 것은 으레 아무나 희롱하는 것이 마땅하다</said> 한다. <said who="#KHS #BMS" aloud="false" direct="false">여염집 부녀에게는 정절이 있으되, 기생에게는 정절이 없는 것이라</said> 한다. 과연 <rs type="person" ref="#KHS #BMS">그네</rs>의 생각하는 바는 옳다. 법률상 기생은 소리와 춤으로 객을 대하는 것이라 하건마는, 기실은 어느 기생치고 밤마다 소위 ‘<mentioned>손을 보</mentioned>’지 아니하는 자가 없다. 그러므로 <persName ref="#KHS">김현수</persName>나 <persName ref="#BMS">배명식</persName>의 생각에, <said who="#KHS #BMS" aloud="false" direct="false">기생이라는 계집사람은 모든 도덕과 모든 인륜을 벗어난 일종 특별한 동물이라</said> 하였다. 그러므로 <rs type="person" ref="#KHS #BMS">그</rs>가 오늘 저녁에 한 일이 결코 도덕이나 양심에 거슬리는 행위인 줄로는 생각지 아니한다. 다만 귀찮은 법률이라는 것이 있어 ‘<mentioned>부녀의 의사를 거슬리고 육교를 한 것</mentioned>’을 강간죄라 할 것이 두려울 뿐이었다. 그러므로 <rs type="person" ref="#KHS #BMS">그네</rs>가 만일 이 자리를 벗어나기만 하면 내일 아침부터는 <rs type="person" ref="#KHS #BMS">자기네</rs>는 아무 죄도 없는 사람인 줄로 알 것이라. 다만 <persName ref="#BMS">배명식</persName>은 소위 교육자라는 명목을 띠고서 이러한 허물로 박승을 지게 되면, <orgName ref="#ORG_GYEONGSUNG">경성학교</orgName>의 학감의 지위가 위태할 것을 근심하였을 뿐이라.</p>
+        <p>
+          <persName ref="#LHS">형식</persName>은 분한 마음으로 고개를 숙인 <rs type="person" ref="#KHS #BMS">두 사람</rs>을 보았다. <persName ref="#KHS">김현수</persName>로 말하면 마땅히 그러할 사람이라 하더라도, 소위 교육자라 일컫는 <persName ref="#BMS">배명식</persName>이가 이런 대죄악을 범하였음을 보고 더욱 분하여 하였다. <persName ref="#LHS">형식</persName>은 <persName ref="#BMS">배</persName>의 곁에 서며 조롱하는 목소리로,</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">여보, <rs ref="#BMS" type="person">배형</rs>. 이게 무슨 짓이오? 교육가로 강간이란 말이 웬 말이오?</said>” 하였다. <persName ref="#BMS">배명식</persName>은 할 말이 없었다. 그러나 ‘<said aloud="false" who="#BMS" direct="true">
+            <persName ref="#LHS">이형식</persName>이가 왜 이 일에 참견하는가</said>’ 하고 그것을 이상히 여겼다. 그러고 <persName ref="#LHS">이형식</persName>은 상관없는 일에 참견하는 놈이라 하고 괘씸하게도 여겼다. <rs type="person" ref="#BMS">자기</rs>가 강간죄를 범하였으니, <rs type="person" ref="#DETECTIVE">형사</rs>의 포박을 당하는 것은 마땅하거니와 상관없는 <persName ref="#LHS">이형식</persName>에게 책망을 받을 이유야 무엇이랴 하였다. 그러고 이렇게 생각하였다. <said who="#BMS" aloud="false" direct="false">아마 <persName ref="#LHS">이형식</persName>도 표면으로는 품행이 단정한 체하면서도 속으로 기생집에를 다녀 <persName ref="#PYC">월향</persName>과 친하였다가, <rs type="person" ref="#BMS">자기</rs>가 <persName ref="#PYC">월향</persName>을 손에 넣으려는 것을 시기하여 <rs type="person" ref="#DETECTIVE">형사</rs>를 데리고 온 것이라</said> 하였다. <said who="#BMS" aloud="false" direct="false">그렇지 아니하면 <persName ref="#LHS">이형식</persName>이가 상관도 없는 일에 <rs type="person" ref="#DETECTIVE">형사</rs>를 데리고 오며 저렇게 성낼 까닭이 없으리라</said> 하였다. <persName ref="#BMS">배명식</persName>은 직접으로 <rs type="person" ref="#BMS">자기</rs>의 이해에 상관되는 일이 아니고는 슬퍼할 줄도 모르고 괴로워할 줄도 모르는 사람이라. <rs type="person" ref="#BMS">자기</rs>의 자식이 칼로 손가락을 조곰 벤 것을 보면 <persName ref="#BMS">명식</persName>은 슬퍼할 줄을 알지마는, 남의 집의 아들이 죽는 것을 보더라도 ‘<said who="#BMS" aloud="true" direct="true">참 슬프옵니다</said>’ 하고 입으로는 남보다 더 간절한 듯이 말하는 대신에 마음으로 슬퍼할 줄을 모르는 사람이로다. 만일 <persName ref="#PYC">영채</persName>가 <rs type="person" ref="#BMS">자기</rs>의 누이동생이거나 딸이었던들, 남이 <persName ref="#PYC">영채</persName>를 강간하는 것을 보면 반드시 <persName ref="#LHS">형식</persName>보다 더욱 분을 내어 칼을 들고 덤비려니와 <persName ref="#PYC">영채</persName>가 누이도 아니요, 딸도 아니므로 <rs type="person" ref="#PYC">그</rs>가 강간을 받아도 관계치 않고 죽더라도 관계치 않다 한다.</p>
+        <p>
+          <persName ref="#LHS">형식</persName>은 <persName ref="#KHS">김현수</persName>를 대하여,</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">여보, <rs type="person" ref="#KHS">당신</rs>은 귀족이오! 귀족이란 악한 일을 하는 사람이라는 칭호는 아니지요. <rs type="person" ref="#KHS">당신</rs>도 사오 년간 <placeName ref="#PL_L19">동경</placeName>에 유학을 하였소. <rs type="person" ref="#KHS">당신</rs>이 어느 회석에서 말한 것을 기억하시오? <rs type="person" ref="#KHS">당신</rs>은 일생을 교육사업에 바친다고 한 말을</said>” 하고 <persName ref="#LHS">형식</persName>은 발을 굴렀다. <persName ref="#KHS">현수</persName>는 시골 상놈한테 큰 수모를 당한다 하였다. <said who="#KHS" aloud="false" direct="true">암만하여도 <rs type="person" ref="#KHS">나</rs>는 남작이요, 수십만 원 부자요, <rs type="person" ref="#LHS">너</rs>는 가난한 일서생이로구나. 지금은 <rs type="person" ref="#LHS">네</rs>가 <rs type="person" ref="#KHS">나</rs>를 이렇게 모욕하되, 장차 <rs type="person" ref="#LHS">네</rs>가 <rs type="person" ref="#KHS">내</rs> 발 앞에 꿇어 엎드릴 날이 있으리라</said> 하였다. <said who="#KHS" aloud="false" direct="true">
+            <rs type="person" ref="#KHS">나</rs>는 이렇게 <rs type="person" ref="#DETECTIVE">형사</rs>에게 포박을 당하더라도 내일 아침이면 놓여 나올 수도 있건마는, <rs type="person" ref="#LHS">너</rs>는 한번 옥에 들어가기가 바쁘게 일생을 그 속에서 썩으리라</said> 하였다. <said who="#KHS" aloud="false" direct="true">
+            <rs type="person" ref="#LHS">네</rs>가 아무리 행실이 단정하다 하더라도 일생에는 무슨 허물도 있으리니. 그때에는 <rs type="person" ref="#KHS">내</rs>가 오늘 받은 수모를 <rs type="person" ref="#LHS">네</rs>게 갚으리라</said> 하였다. 그러고 아까 <persName ref="#PYC">영채</persName>를 안던 쾌미를 생각하매 중도에 방해를 더한 <persName ref="#LHS">형식</persName>의 행위가 괘씸하다 하였다. 그러나 이 자리에서는 말할 바가 아니니 외따른 <placeName ref="#PL_CL">청량리</placeName> 솔수풀 속에서는 남작의 권위와 황금의 힘도 부릴 수가 없음이라.</p>
+        <p>
+          <persName ref="#SWS">우선</persName>은 <persName ref="#LHS">형식</persName>이가 <rs type="person" ref="#KHS #BMS">두 사람</rs>을 크게 책망할 줄 알았더니 교실에서 학생들에게 행실 잘하기를 가르치는 모양으로 말함을 보고 <persName ref="#LHS">형식</persName>은 아직도 세상을 모르는 도련님이라 하였다. <said who="#SWS" aloud="false" direct="true">만일 <rs type="person" ref="#SWS">내</rs>가 <persName ref="#LHS">형식</persName>이가 되었으면 이러한 때를 당하여 실컷 꾸지람이나 톡톡히 하여 분풀이를 하련마는</said> 하였다. 그러나 <persName ref="#LHS">형식</persName>으로는 이보다 이상 더 심한 책망을 할 줄을 몰랐다. 그래서 <persName ref="#LHS">형식</persName>이가 마침내 다시 한번 발을 구르며,</p>
+        <p>“<said who="#LHS" aloud="true" direct="true">여보! 사람들이 되시오!</said>” 하였다. <persName ref="#LHS">형식</persName>은 생각에 아마 이만하면 <rs type="person" ref="#KHS #BMS">저 두 사람</rs>들이 양심에 부끄러움이 생겨 ‘다시는 이러한 일을 아니하리라’ 하고 아프게 후회할 줄을 믿었다. <rs type="person" ref="#KHS #BMS">두 사람</rs>이 고개를 숙이고 앉았는 것은 아마 <rs type="person" ref="#LHS">자기</rs>의 말에 부끄러움과 후회가 생겨 그러하는 것이어니 하였다. 그러나 <rs type="person" ref="#KHS #BMS">두 사람</rs>은 기실 부끄럽기는 하였으나 후회하지는 아니하였다.</p>
+        <p>
+          <persName ref="#SWS">우선</persName>은 참다못하여,</p>
+        <p>“<said who="#SWS" aloud="true" direct="true">여보게 <rs type="person" ref="#LHS">자네</rs>는 <persName ref="#PYC">영채</persName> 씨 모시고 들어가게. 이 일은 <rs type="person" ref="#SWS">내</rs>가 맡음세</said>” 하였다.</p>
+      </div>
+      </body>
+  </text>
+</TEI>

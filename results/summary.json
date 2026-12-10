@@ -1,0 +1,37 @@
+{
+  "chapter_text_chars": 242259,
+  "chapters": 126,
+  "character_totals": {
+    "#LHS": {
+      "speech": 384,
+      "thought": 193,
+      "unknown": 4
+    },
+    "#PYC": {
+      "speech": 159,
+      "thought": 67,
+      "unknown": 2
+    }
+  },
+  "paragraphs": 1961,
+  "quality": {
+    "ancestor_descendant_pairs": 16,
+    "direct_values": {
+      "false": 84,
+      "true": 1845,
+      "unknown": 31
+    },
+    "excluded_note_elements": 2,
+    "missing_who": 0,
+    "mode_counts": {
+      "speech": 1546,
+      "thought": 383,
+      "unknown": 31
+    },
+    "multiple_speakers": 18,
+    "nested_elements": 16,
+    "said_elements": 1960
+  },
+  "upstream_commit": "fc24d303dc14e8be738a9d4f4320f9a692153df9",
+  "xml_sha256": "c12771e311078cfd5b582cc83de833fd4f79da8ea0ea4abbec9f1721bc1d9b36"
+}
