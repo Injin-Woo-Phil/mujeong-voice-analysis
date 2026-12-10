@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" role="img" aria-labelledby="title desc">
+<title id="title">중첩을 제거한 내면 귀속 문자 수</title><desc id="desc">단위: 공백 제외 문자 수; 공동 귀속은 균등 분할. 파랑은 형식, 주황은 영채. 막대는 0에서 시작한다.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#183239">
+<text x="25" y="32" font-size="21">중첩을 제거한 내면 귀속 문자 수</text>
+<text x="25" y="58" font-size="13">단위: 공백 제외 문자 수; 공동 귀속은 균등 분할 · 형식: 파랑 / 영채: 주황</text>
+<text x="25" y="105" font-size="14">15장</text>
+<rect x="100" y="85" width="30.275" height="16" fill="#286787"/>
+<text x="138.275" y="98" font-size="13">55</text>
+<rect x="100" y="106" width="205.321" height="16" fill="#c65f20"/>
+<text x="313.321" y="119" font-size="13">373</text>
+<text x="25" y="162" font-size="14">16장</text>
+<rect x="100" y="142" width="608.257" height="16" fill="#286787"/>
+<text x="716.257" y="155" font-size="13">1105</text>
+<rect x="100" y="163" width="0.000" height="16" fill="#c65f20"/>
+<text x="108.000" y="176" font-size="13">0</text>
+<text x="25" y="219" font-size="14">24장</text>
+<rect x="100" y="199" width="10.459" height="16" fill="#286787"/>
+<text x="118.459" y="212" font-size="13">19</text>
+<rect x="100" y="220" width="0.000" height="16" fill="#c65f20"/>
+<text x="108.000" y="233" font-size="13">0</text>
+<text x="25" y="276" font-size="14">35장</text>
+<rect x="100" y="256" width="0.000" height="16" fill="#286787"/>
+<text x="108.000" y="269" font-size="13">0</text>
+<rect x="100" y="277" width="660.000" height="16" fill="#c65f20"/>
+<text x="768.000" y="290" font-size="13">1199</text>
+<text x="25" y="333" font-size="14">36장</text>
+<rect x="100" y="313" width="150.275" height="16" fill="#286787"/>
+<text x="258.275" y="326" font-size="13">273</text>
+<rect x="100" y="334" width="0.000" height="16" fill="#c65f20"/>
+<text x="108.000" y="347" font-size="13">0</text>
+</g></svg>
