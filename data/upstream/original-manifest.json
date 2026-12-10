@@ -1,0 +1,93 @@
+[
+  {
+    "upstream_path": "TEI/1-10/무정 1-10장.txt",
+    "path": "data/original/1-10.txt",
+    "git_blob_sha": "a63f06641ca3f35361b956bac07bc0acfca94d4a",
+    "size_bytes": 61653,
+    "url": "https://raw.githubusercontent.com/ByungjunKim/Mujeong/fc24d303dc14e8be738a9d4f4320f9a692153df9/TEI/1-10/%EB%AC%B4%EC%A0%95%201-10%EC%9E%A5.txt"
+  },
+  {
+    "upstream_path": "TEI/101-110/무정 101-110장 원본.txt",
+    "path": "data/original/101-110.txt",
+    "git_blob_sha": "9a555fa3e5aa613e2819ec549a765e5f9952873c",
+    "size_bytes": 60477,
+    "url": "https://raw.githubusercontent.com/ByungjunKim/Mujeong/fc24d303dc14e8be738a9d4f4320f9a692153df9/TEI/101-110/%EB%AC%B4%EC%A0%95%20101-110%EC%9E%A5%20%EC%9B%90%EB%B3%B8.txt"
+  },
+  {
+    "upstream_path": "TEI/11-20/무정 11-20.txt",
+    "path": "data/original/11-20.txt",
+    "git_blob_sha": "c52ce0b61e9944bdf377347971307ab39d5fcf5e",
+    "size_bytes": 66876,
+    "url": "https://raw.githubusercontent.com/ByungjunKim/Mujeong/fc24d303dc14e8be738a9d4f4320f9a692153df9/TEI/11-20/%EB%AC%B4%EC%A0%95%2011-20.txt"
+  },
+  {
+    "upstream_path": "TEI/111-120/무정 111-120.txt",
+    "path": "data/original/111-120.txt",
+    "git_blob_sha": "d0ca5cad684a65cb0cf47f7efa798c9f03262bd5",
+    "size_bytes": 65622,
+    "url": "https://raw.githubusercontent.com/ByungjunKim/Mujeong/fc24d303dc14e8be738a9d4f4320f9a692153df9/TEI/111-120/%EB%AC%B4%EC%A0%95%20111-120.txt"
+  },
+  {
+    "upstream_path": "TEI/121-126/무정_121-126_원본 txt 파일.txt",
+    "path": "data/original/121-126.txt",
+    "git_blob_sha": "46f76b1cf7b8302d5a480ff8f50eb495a9706eb9",
+    "size_bytes": 34724,
+    "url": "https://raw.githubusercontent.com/ByungjunKim/Mujeong/fc24d303dc14e8be738a9d4f4320f9a692153df9/TEI/121-126/%EB%AC%B4%EC%A0%95_121-126_%EC%9B%90%EB%B3%B8%20txt%20%ED%8C%8C%EC%9D%BC.txt"
+  },
+  {
+    "upstream_path": "TEI/21-30/무정 21-30장.txt",
+    "path": "data/original/21-30.txt",
+    "git_blob_sha": "57d3f2aa7fedb33af4c99c1f6dd93e56dfd23008",
+    "size_bytes": 65661,
+    "url": "https://raw.githubusercontent.com/ByungjunKim/Mujeong/fc24d303dc14e8be738a9d4f4320f9a692153df9/TEI/21-30/%EB%AC%B4%EC%A0%95%2021-30%EC%9E%A5.txt"
+  },
+  {
+    "upstream_path": "TEI/31-40/무정_31-40_원본_.txt",
+    "path": "data/original/31-40.txt",
+    "git_blob_sha": "7ebb00d73d7180cb83e923256339bd2159e2b0a9",
+    "size_bytes": 64641,
+    "url": "https://raw.githubusercontent.com/ByungjunKim/Mujeong/fc24d303dc14e8be738a9d4f4320f9a692153df9/TEI/31-40/%EB%AC%B4%EC%A0%95_31-40_%EC%9B%90%EB%B3%B8_.txt"
+  },
+  {
+    "upstream_path": "TEI/41-50/무정_41-50_원본 txt 파일.txt",
+    "path": "data/original/41-50.txt",
+    "git_blob_sha": "6c4212355c3dea0581455c625ee9e5d7b78daffd",
+    "size_bytes": 65904,
+    "url": "https://raw.githubusercontent.com/ByungjunKim/Mujeong/fc24d303dc14e8be738a9d4f4320f9a692153df9/TEI/41-50/%EB%AC%B4%EC%A0%95_41-50_%EC%9B%90%EB%B3%B8%20txt%20%ED%8C%8C%EC%9D%BC.txt"
+  },
+  {
+    "upstream_path": "TEI/51-60/51_60_original_text.txt",
+    "path": "data/original/51-60.txt",
+    "git_blob_sha": "e37b29a00f53793edd568abc0d52c38a0ac9a7e5",
+    "size_bytes": 67487,
+    "url": "https://raw.githubusercontent.com/ByungjunKim/Mujeong/fc24d303dc14e8be738a9d4f4320f9a692153df9/TEI/51-60/51_60_original_text.txt"
+  },
+  {
+    "upstream_path": "TEI/61-70/61-70원문.txt",
+    "path": "data/original/61-70.txt",
+    "git_blob_sha": "33330e4ae2d0ef74b44922089c9ae8e203863a3c",
+    "size_bytes": 65598,
+    "url": "https://raw.githubusercontent.com/ByungjunKim/Mujeong/fc24d303dc14e8be738a9d4f4320f9a692153df9/TEI/61-70/61-70%EC%9B%90%EB%AC%B8.txt"
+  },
+  {
+    "upstream_path": "TEI/71-80/무정 71-80장 원본.txt",
+    "path": "data/original/71-80.txt",
+    "git_blob_sha": "c0c93489be4fcb0b678050170db9ab7fdb0c25f1",
+    "size_bytes": 60557,
+    "url": "https://raw.githubusercontent.com/ByungjunKim/Mujeong/fc24d303dc14e8be738a9d4f4320f9a692153df9/TEI/71-80/%EB%AC%B4%EC%A0%95%2071-80%EC%9E%A5%20%EC%9B%90%EB%B3%B8.txt"
+  },
+  {
+    "upstream_path": "TEI/81-90/무정_81-90_위키문헌원문.txt",
+    "path": "data/original/81-90.txt",
+    "git_blob_sha": "9d704b987aa527db59604891378f75c8d88a65be",
+    "size_bytes": 55071,
+    "url": "https://raw.githubusercontent.com/ByungjunKim/Mujeong/fc24d303dc14e8be738a9d4f4320f9a692153df9/TEI/81-90/%EB%AC%B4%EC%A0%95_81-90_%EC%9C%84%ED%82%A4%EB%AC%B8%ED%97%8C%EC%9B%90%EB%AC%B8.txt"
+  },
+  {
+    "upstream_path": "TEI/91-100/91-100 original text.txt",
+    "path": "data/original/91-100.txt",
+    "git_blob_sha": "8658df56f7b4ae88f3a5905480c04318b26893a7",
+    "size_bytes": 58903,
+    "url": "https://raw.githubusercontent.com/ByungjunKim/Mujeong/fc24d303dc14e8be738a9d4f4320f9a692153df9/TEI/91-100/91-100%20original%20text.txt"
+  }
+]
