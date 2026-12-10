@@ -1,2 +1,62 @@
-# mujeong-voice-analysis
-Reproducible TEI v3 analysis of speech and represented thought in Yi Kwang-su's Mujeong; source TXT, chapter extracts, quantitative results, and Python code.
+# 『무정』의 발화와 내면 재현
+
+**영채는 왜 형식에게 자신의 신세를 말하다가 멈추었는가?** 이 저장소는 공동 구축된 『무정』 TEI v3에서 발화와 내면 재현의 분포를 집계하고, 15·16·24·35장의 구절을 비교하는 디지털 인문학 프로젝트다. 분석: 우인진.
+
+이 저장소는 [ByungjunKim/Mujeong](https://github.com/ByungjunKim/Mujeong)의 자료 일부를 선별해 가져온 **독립 파생 저장소**다. GitHub의 전체 저장소 Fork 기능으로 만든 복제본은 아니다. 전편 비율 계산에 필요한 통합 v3와 태깅 전 TXT만 가져왔으며, 상위 저장소의 그래프·RAG·에이전트 데이터는 포함하지 않는다.
+
+## 먼저 볼 자료
+
+- **[수치 결과와 해석](docs/RESULTS.md)** — 핵심 비교표, 지표별 차이, 결론의 범위
+- **[집계 방법](docs/METHODS.md)** — 분석 단위, 분모, 중첩·공동 귀속 처리, 한계
+- **[구절 비교](docs/PASSAGES.md)** — 16·24·35장의 거절 예상과 경제적 판단
+- **[원자료와 기여자](docs/PROVENANCE.md)** — 판본, 라이선스, 변환 이력
+
+![31–40장의 내면 태그 분포](results/figures/thought-tags-31-40.svg)
+
+## 주요 결과
+
+| 지표 | 형식 | 영채 |
+|---|---:|---:|
+| 전편 가청 발화 태그 | 384 | 159 |
+| 두 인물 가청 태그 합계 대비 | 70.7% | 29.3% |
+| 전편 내면 재현 태그 | 193 | 67 |
+| 16장 내면 태그 / 귀속 문자 수 | 34 / 1,105 | 0 / 0 |
+| 35장 내면 태그 / 귀속 문자 수 | 0 / 0 | 15 / 1,199 |
+
+문자는 공백을 제외하고 중첩 태그를 중복 계산하지 않는다. 공동 귀속은 화자 수로 균등 분할한다. 표의 16·35장 내면에는 공동 귀속이 없어 분할 전후가 같다. **태그 수, 텍스트 길이, 숙고의 질은 다른 변수다.** 24장의 핵심 내면 서술 일부는 `said` 밖에 있어, 태그 기반 결과가 모든 내면 서술을 포괄하지 않는다.
+
+## 재현
+
+Python **3.10 이상**, 외부 패키지 없이 실행한다. 다운로드 후 저장소 최상위 폴더에서:
+
+```bash
+python3 scripts/analyze.py
+python3 -m unittest discover -s tests -v
+```
+
+첫 명령은 판본 해시와 원본 TXT의 Git blob 해시를 검증하고 `results/`를 다시 만든다. 두 번째 명령은 중첩 인용, 정확한 ID 매칭, 미분류 처리, 공동 귀속, 산출물 재현성, 발췌 XML 보존을 검증한다. 코드가 수정하는 것은 `results/`뿐이다. 테스트의 재실행은 임시 폴더를 사용한다.
+
+## 데이터와 파일
+
+| 경로 | 내용 |
+|---|---|
+| `data/upstream/mujeong_v3.xml` | 고정 커밋의 1–126장 TEI v3, 원본 바이트 보존 |
+| `data/original/` | 상위 저장소의 태깅 전 원문 TXT 13개, 원본 바이트 보존 |
+| `data/upstream/original-manifest.json` | 원래 파일명·출처 URL·Git blob SHA |
+| `results/mujeong-v3-selected.xml` | v3의 15·16·24·31–40장 발췌본, 기존 헤더·인물 등록부 보존 |
+| `results/text/` | v3에서 추출한 전편 TXT와 선택 장별 TXT. 태깅 전 원본과 구분 |
+| `results/chapter-character.csv` | 126장 × 2인물의 태그·문자·문단·보정 지표 |
+| `results/paragraphs.csv` | 모든 문단과 두 인물의 발화·내면 태그 수 |
+| `results/events.csv` | said 요소 1,960개의 위치·속성·텍스트·길이·중첩 깊이 |
+| `results/sensitivity.csv` | 공동 귀속·중첩 처리 기준을 바꾸었을 때의 전편 집계 |
+| `results/summary.json` | 전편 합계, 미분류·중첩 등 품질 점검 |
+| `results/figures/` | 정확한 값과 단위를 표시한 SVG 도표 3개 |
+| `scripts/analyze.py`, `tests/test_analysis.py` | 재현 코드와 검증 테스트 |
+
+## 해석과 책임
+
+정량 분석은 해당 판본의 표지 분포에 대한 기술통계다. 소설의 태그를 독립적인 무작위 표본으로 취급하지 않으며, 유의확률이나 인과 효과를 주장하지 않는다. 35장의 조건별 판단은 해당 발화 중단을 무사려한 선택으로 일괄 평가하기 어렵게 하지만, 영채의 모든 선택의 합리성이나 작품 전체의 젠더 구조를 판정하지 않는다.
+
+원자료는 수업 공동 태깅 자료이며 우인진은 31–40장 태깅·검수에 참여했다. 이번 분석 코드와 문서 작성에는 ChatGPT/Codex를 사용했다. 자동화한 부분과 수동 독해를 구분했으며, 해시·합계·중첩 문자 처리·구절 위치를 코드로 검사했다. 코드 검증은 문학적 해석의 타당성을 대신하지 않는다.
+
+원자료 라이선스는 **CC BY 4.0**이며 원본의 기여자 표시를 유지한다. 상세 범위는 [LICENSE.md](LICENSE.md)를 참조한다. 이 파생 분석이 공동 데이터 구축팀의 해석이나 공식 입장을 대표하지는 않는다.
