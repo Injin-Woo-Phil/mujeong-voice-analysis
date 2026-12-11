@@ -1,55 +1,55 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" role="img" aria-labelledby="title desc">
-<title id="title">31–40장 내면 재현 태그</title><desc id="desc">단위: said 요소 수. 파랑은 형식, 주황은 영채. 막대는 0에서 시작한다.</desc>
+<title id="title">Thought tags in chapters 31–40</title><desc id="desc">Number of said elements. Blue bars show Hyeongsik and orange bars show Yeongchae. Bars start at zero.</desc>
 <rect width="100%" height="100%" fill="white"/>
 <g font-family="sans-serif" fill="#183239">
-<text x="25" y="32" font-size="21">31–40장 내면 재현 태그</text>
-<text x="25" y="58" font-size="13">단위: said 요소 수 · 형식: 파랑 / 영채: 주황</text>
-<text x="25" y="105" font-size="14">31장</text>
+<text x="25" y="32" font-size="21">Thought tags in chapters 31–40</text>
+<text x="25" y="58" font-size="13">Number of said elements · Blue: Hyeongsik / Orange: Yeongchae</text>
+<text x="25" y="105" font-size="14">Ch. 31</text>
 <rect x="100" y="85" width="0.000" height="16" fill="#286787"/>
 <text x="108.000" y="98" font-size="13">0</text>
 <rect x="100" y="106" width="88.000" height="16" fill="#c65f20"/>
 <text x="196.000" y="119" font-size="13">2</text>
-<text x="25" y="162" font-size="14">32장</text>
+<text x="25" y="162" font-size="14">Ch. 32</text>
 <rect x="100" y="142" width="0.000" height="16" fill="#286787"/>
 <text x="108.000" y="155" font-size="13">0</text>
 <rect x="100" y="163" width="0.000" height="16" fill="#c65f20"/>
 <text x="108.000" y="176" font-size="13">0</text>
-<text x="25" y="219" font-size="14">33장</text>
+<text x="25" y="219" font-size="14">Ch. 33</text>
 <rect x="100" y="199" width="0.000" height="16" fill="#286787"/>
 <text x="108.000" y="212" font-size="13">0</text>
 <rect x="100" y="220" width="44.000" height="16" fill="#c65f20"/>
 <text x="152.000" y="233" font-size="13">1</text>
-<text x="25" y="276" font-size="14">34장</text>
+<text x="25" y="276" font-size="14">Ch. 34</text>
 <rect x="100" y="256" width="0.000" height="16" fill="#286787"/>
 <text x="108.000" y="269" font-size="13">0</text>
 <rect x="100" y="277" width="132.000" height="16" fill="#c65f20"/>
 <text x="240.000" y="290" font-size="13">3</text>
-<text x="25" y="333" font-size="14">35장</text>
+<text x="25" y="333" font-size="14">Ch. 35</text>
 <rect x="100" y="313" width="0.000" height="16" fill="#286787"/>
 <text x="108.000" y="326" font-size="13">0</text>
 <rect x="100" y="334" width="660.000" height="16" fill="#c65f20"/>
 <text x="768.000" y="347" font-size="13">15</text>
-<text x="25" y="390" font-size="14">36장</text>
+<text x="25" y="390" font-size="14">Ch. 36</text>
 <rect x="100" y="370" width="440.000" height="16" fill="#286787"/>
 <text x="548.000" y="383" font-size="13">10</text>
 <rect x="100" y="391" width="0.000" height="16" fill="#c65f20"/>
 <text x="108.000" y="404" font-size="13">0</text>
-<text x="25" y="447" font-size="14">37장</text>
+<text x="25" y="447" font-size="14">Ch. 37</text>
 <rect x="100" y="427" width="88.000" height="16" fill="#286787"/>
 <text x="196.000" y="440" font-size="13">2</text>
 <rect x="100" y="448" width="0.000" height="16" fill="#c65f20"/>
 <text x="108.000" y="461" font-size="13">0</text>
-<text x="25" y="504" font-size="14">38장</text>
+<text x="25" y="504" font-size="14">Ch. 38</text>
 <rect x="100" y="484" width="0.000" height="16" fill="#286787"/>
 <text x="108.000" y="497" font-size="13">0</text>
 <rect x="100" y="505" width="132.000" height="16" fill="#c65f20"/>
 <text x="240.000" y="518" font-size="13">3</text>
-<text x="25" y="561" font-size="14">39장</text>
+<text x="25" y="561" font-size="14">Ch. 39</text>
 <rect x="100" y="541" width="132.000" height="16" fill="#286787"/>
 <text x="240.000" y="554" font-size="13">3</text>
 <rect x="100" y="562" width="0.000" height="16" fill="#c65f20"/>
 <text x="108.000" y="575" font-size="13">0</text>
-<text x="25" y="618" font-size="14">40장</text>
+<text x="25" y="618" font-size="14">Ch. 40</text>
 <rect x="100" y="598" width="0.000" height="16" fill="#286787"/>
 <text x="108.000" y="611" font-size="13">0</text>
 <rect x="100" y="619" width="0.000" height="16" fill="#c65f20"/>

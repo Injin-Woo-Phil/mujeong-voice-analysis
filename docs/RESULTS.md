@@ -1,47 +1,49 @@
-# 수치 결과와 해석
-I used ChatGPT 4.2 Astra to build the repository and to write the code. The below is the result of our analysis.
-## 전편 기준점
+# Results and interpretation
 
-전편 `said` 1,960개 중 가청 발화는 1,546개, 내면은 383개, 미분류는 31개다. 형식의 가청 발화는 384개(전체의 24.8%), 영채는 159개(10.3%)다. 나머지 1,003개(64.9%)는 두 인물 모두에게 귀속되지 않는다. 두 인물만 비교하면 형식 70.7%, 영채 29.3%다. 이는 발화 태그의 비율이며 두 사람 사이의 직접 대화 점유율이 아니다.
+I used ChatGPT 6.2 Astra to build the repository and write the code. The findings below combine counts from the annotated edition with a close reading of the passages.
 
-## 같은 사건을 둘러싼 장 비교
+## Speech across the novel
 
-| 장·인물 | 장 길이(문자) | 내면 태그 | 내면 포함 문단 | 10,000문자당 내면 태그 | 내면 귀속 문자 |
+Of the novel’s 1,960 `said` elements, 1,546 represent audible speech, 383 represent thought and 31 are unclassified. Hyeongsik accounts for 384 audible tags (24.8%) and Yeongchae for 159 (10.3%). The remaining 1,003 (64.9%) belong to neither character. Of the two characters’ combined 543 audible tags, Hyeongsik accounts for 70.7% and Yeongchae for 29.3%. This denominator includes their speech to other people as well as to one another.
+
+## Chapters that revisit the encounter
+
+| Chapter and character | Chapter length (characters) | Thought tags | Paragraphs containing thought | Thought tags per 10,000 characters | Characters of attributed thought |
 |---|---:|---:|---:|---:|---:|
-| 15장 형식 | 2,034 | 1 | 1/8 (12.5%) | 4.92 | 55 |
-| 15장 영채 | 2,034 | 3 | 1/8 (12.5%) | 14.75 | 373 |
-| 16장 형식 | 2,003 | 34 | 1/4 (25.0%) | 169.75 | 1,105 |
-| 24장 형식 | 1,983 | 7 | 2/2 (100.0%) | 35.30 | 19 |
-| 35장 영채 | 1,985 | 15 | 6/7 (85.7%) | 75.57 | 1,199 |
-| 36장 형식 | 2,053 | 10 | 3/7 (42.9%) | 48.71 | 273 |
+| 15 · Hyeongsik | 2,034 | 1 | 1/8 (12.5%) | 4.92 | 55 |
+| 15 · Yeongchae | 2,034 | 3 | 1/8 (12.5%) | 14.75 | 373 |
+| 16 · Hyeongsik | 2,003 | 34 | 1/4 (25.0%) | 169.75 | 1,105 |
+| 24 · Hyeongsik | 1,983 | 7 | 2/2 (100.0%) | 35.30 | 19 |
+| 35 · Yeongchae | 1,985 | 15 | 6/7 (85.7%) | 75.57 | 1,199 |
+| 36 · Hyeongsik | 2,053 | 10 | 3/7 (42.9%) | 48.71 | 273 |
 
-문자 수는 공백을 제외하고 중첩 부분을 한 번만 귀속한 값이다. 세부 정의는 [방법](METHODS.md)을 참조한다. 표에 생략된 인물·장의 0값도 [전체 CSV](../results/chapter-character.csv)에 들어 있다.
+Text lengths exclude whitespace and assign nested text only once. The [methods](METHODS.md) define each measure. The [complete CSV](../results/chapter-character.csv) includes zero values for character–chapter combinations omitted here.
 
-16장과 35장의 장 길이는 비슷하지만 태그 수와 문자량의 순서가 다르다. 형식의 16장 내면은 34개 태그에 1,105문자이고, 영채의 35장 내면은 15개 태그에 1,199문자다. 태그 수가 적다는 이유로 독자가 접하는 내면의 길이도 짧다고 추론할 수 없다. 그렇다고 문자량이 길다는 사실로 숙고가 더 깊거나 옳다고 판단할 수도 없다.
+Chapters 16 and 35 are similar in length, yet the two measures reverse the ranking. Hyeongsik’s 34 thought tags in chapter 16 cover 1,105 characters. Yeongchae’s 15 in chapter 35 cover 1,199. Fewer tags can therefore encompass a longer stretch of represented thought. Length alone tells us little about the depth or soundness of a character’s reasoning.
 
-![중첩을 제거한 내면 귀속 문자 수](../results/figures/thought-characters.svg)
+![Text attributed to each character’s thought, counting nested text once](../results/figures/thought-characters.svg)
 
-## 35장의 집중과 그 범위
+## Yeongchae’s thought in chapter 35
 
-영채의 35장 내면 태그 15개는 전편 영채 내면 67개의 22.4%다. 문단별 분포는 3, 3, 1, 5, 1, 2, 0이며 직접 재현 11개, 간접 재현 4개다. 발화 중단을 회고하는 첫 문단에 간접 내면 태그 3개가 있다. 따라서 장 전체의 15개를 모두 발화 중단의 이유로 세지 않는다.
+Chapter 35 contains 15 of Yeongchae’s 67 thought tags across the novel (22.4%). The counts by paragraph are 3, 3, 1, 5, 1, 2 and 0. Eleven tags represent thought directly and four indirectly. The opening paragraph, which looks back on her decision to stop speaking, contains three indirect thought tags. The 15 tags across the chapter cannot all be counted as reasons for that decision.
 
-31–40장에서 영채 내면의 집중은 장 길이로 나누어도 35장에서 두드러진다. 다음 36장에서는 형식의 내면 태그가 10개다. 이는 국소적인 교대 양상을 기술하지만 장 전체의 초점화나 36–85회의 서사 구조를 검증한 결과는 아니다.
+Within chapters 31–40, the concentration of Yeongchae’s thought in chapter 35 remains visible after adjustment for chapter length. Hyeongsik has ten thought tags in the following chapter. The shift describes a local pattern. Establishing focalization across entire chapters or the narrative structure of installments 36–85 would require further evidence.
 
-![장 길이 보정 결과](../results/figures/thought-density-31-40.svg)
+![Thought tags per 10,000 characters of chapter text](../results/figures/thought-density-31-40.svg)
 
-## 집계 규칙을 바꾸면
+## Sensitivity to counting rules
 
-| 인물·유형 | 전체 태그 | 단독 귀속만 | 최외곽 태그만 | 공동 귀속 분할 후 문자량 |
+| Character and mode | All tags | Single attribution only | Outermost tags only | Text length after dividing joint attributions |
 |---|---:|---:|---:|---:|
-| 형식 가청 | 384 | 384 | 383 | 7,976.00 |
-| 영채 가청 | 159 | 156 | 158 | 5,695.00 |
-| 형식 내면 | 193 | 191 | 192 | 7,006.83 |
-| 영채 내면 | 67 | 63 | 65 | 2,959.33 |
+| Hyeongsik · speech | 384 | 384 | 383 | 7,976.00 |
+| Yeongchae · speech | 159 | 156 | 158 | 5,695.00 |
+| Hyeongsik · thought | 193 | 191 | 192 | 7,006.83 |
+| Yeongchae · thought | 67 | 63 | 65 | 2,959.33 |
 
-전편 두 인물의 가청 태그 비대칭은 단독 귀속이나 최외곽 태그 기준에서도 유지된다. 그러나 문자량을 기준으로 비교하면 태그 수와 동일한 비율은 나오지 않는다. 이것이 어느 한 측정이 ‘정답’이라는 뜻은 아니다. 각 지표가 세는 대상이 다르므로 연구 질문에 맞춰 사용해야 한다.
+Hyeongsik retains the larger share of audible tags when the comparison is restricted to single attributions or to outermost tags. Comparing text lengths gives a different proportion. The appropriate measure depends on whether the question concerns the number of annotated units or the amount of text they cover.
 
-## 이 분석이 말하는 것
+## Why Yeongchae stops speaking
 
-35장에서 영채는 신분 공개에 따른 거절, 형식의 경제적 능력, 그가 겪을 고통을 고려한다. 16장과 24장에서 형식도 이 이유들 일부를 이미 추측하므로, 35장의 의미를 새로운 이유의 최초 등장으로 잡을 수는 없다. 독자는 그 이유들을 영채에게 귀속된 판단으로 읽게 된다.
+In chapter 35, Yeongchae considers whether Hyeongsik would reject her on learning her status as a *gisaeng*. She also considers what would happen if he accepted her: he lacks the means to help her, and the request itself could cause him distress. In chapters 16 and 24, Hyeongsik has already guessed at some of these reasons. Chapter 35 allows the reader to compare those guesses with judgments the narrative attributes to Yeongchae herself.
 
-이 장면은 영채의 발화 중단을 숙고 없는 행동으로 일괄 설명하기 어렵게 한다. 영채가 기생이 되기로 한 최초 선택이나 작품 전편의 형식 중심적 구조를 반박하는 결과는 아니다. 태그·문자 수는 해석을 검토할 위치와 측정의 한계를 제시하고, 해당 선택을 숙고로 읽는 근거는 [구절 대조](PASSAGES.md)에 있다.
+These passages give reason to question a reading of this particular silence as an unreflective act. The argument does not settle how to interpret her earlier decision to become a *gisaeng* or the novel’s broader emphasis on Hyeongsik. Counts locate passages worth examining and reveal the limits of the annotations. The evidence for deliberation comes from the [passage comparison](PASSAGES.md).

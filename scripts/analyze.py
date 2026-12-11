@@ -17,7 +17,7 @@ TEI = '{http://www.tei-c.org/ns/1.0}'
 XML_ID = '{http://www.w3.org/XML/1998/namespace}id'
 EXPECTED = 'c12771e311078cfd5b582cc83de833fd4f79da8ea0ea4abbec9f1721bc1d9b36'
 COMMIT = 'fc24d303dc14e8be738a9d4f4320f9a692153df9'
-CHARACTERS = {'#LHS': '형식', '#PYC': '영채'}
+CHARACTERS = {'#LHS': 'Hyeongsik', '#PYC': 'Yeongchae'}
 SELECTED = {15, 16, 24, *range(31, 41)}
 
 def mode(node):
@@ -120,13 +120,13 @@ def bar_svg(path, rows, title, field, unit):
     maximum=max(float(r[field] or 0) for r in rows) or 1
     height=110+len(groups)*57
     out=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {height}" role="img" aria-labelledby="title desc">',
-         f'<title id="title">{escape(title)}</title><desc id="desc">{escape(unit)}. 파랑은 형식, 주황은 영채. 막대는 0에서 시작한다.</desc>',
+         f'<title id="title">{escape(title)}</title><desc id="desc">{escape(unit)}. Blue bars show Hyeongsik and orange bars show Yeongchae. Bars start at zero.</desc>',
          '<rect width="100%" height="100%" fill="white"/>',
          '<g font-family="sans-serif" fill="#183239">',f'<text x="25" y="32" font-size="21">{escape(title)}</text>',
-         f'<text x="25" y="58" font-size="13">{escape(unit)} · 형식: 파랑 / 영채: 주황</text>']
+         f'<text x="25" y="58" font-size="13">{escape(unit)} · Blue: Hyeongsik / Orange: Yeongchae</text>']
     for i,n in enumerate(groups):
         y=85+i*57
-        out.append(f'<text x="25" y="{y+20}" font-size="14">{n}장</text>')
+        out.append(f'<text x="25" y="{y+20}" font-size="14">Ch. {n}</text>')
         for j,who in enumerate(CHARACTERS):
             r=next(r for r in rows if r['chapter']==n and r['who']==who)
             value=float(r[field] or 0); width=660*value/maximum
@@ -190,10 +190,10 @@ def main():
     ET.ElementTree(subset).write(out/'mujeong-v3-selected.xml',encoding='utf-8',xml_declaration=True)
     figs=out/'figures';figs.mkdir(exist_ok=True)
     region=[r for r in rows if 31<=r['chapter']<=40]
-    bar_svg(figs/'thought-tags-31-40.svg',region,'31–40장 내면 재현 태그','thought','단위: said 요소 수')
-    bar_svg(figs/'thought-density-31-40.svg',region,'장 길이를 보정한 내면 태그 밀도','thought_tags_per_10000_chars','단위: 장 본문 공백 제외 10,000문자당 said 요소 수')
+    bar_svg(figs/'thought-tags-31-40.svg',region,'Thought tags in chapters 31–40','thought','Number of said elements')
+    bar_svg(figs/'thought-density-31-40.svg',region,'Thought tag density by chapter','thought_tags_per_10000_chars','Thought tags per 10,000 non-whitespace characters')
     focused=[r for r in rows if r['chapter'] in (15,16,24,35,36)]
-    bar_svg(figs/'thought-characters.svg',focused,'중첩을 제거한 내면 귀속 문자 수','thought_fractional_chars','단위: 공백 제외 문자 수; 공동 귀속은 균등 분할')
+    bar_svg(figs/'thought-characters.svg',focused,'Length of represented thought, counting nested text once','thought_fractional_chars','Non-whitespace characters, with joint attributions divided equally')
     # Corpus-level sensitivity summary: no inferential p-values for dependent tags.
     sensitivity=[]
     for who,name in CHARACTERS.items():

@@ -1,43 +1,43 @@
-# 분석 방법
+# Methods
 
-## 자료와 범위
+## Edition and scope
 
-고정 커밋 `fc24d303dc14e8be738a9d4f4320f9a692153df9`의 통합 v3를 대상으로 한다. 126장, 1,961개 문단, 1,960개 `said` 요소를 전수 집계한다. 15·16·24·35장은 같은 만남과 발화 중단을 설명한다는 문학적 이유로 선택했고, 31–40장은 기존 태깅·발표 범위를 유지했다. 임의 표본으로 뽑은 장이 아니며 이 구간에서 관찰한 차이를 전편의 보편적 차이로 추정하지 않는다.
+The analysis covers the integrated v3 edition at commit `fc24d303dc14e8be738a9d4f4320f9a692153df9`: 126 chapters, 1,961 paragraphs and 1,960 `said` elements. Chapters 15, 16, 24 and 35 were selected because they return to the same meeting and the moment Yeongchae breaks off her account. Chapters 31–40 retain the scope of the earlier tagging assignment and presentation. This selection supports a comparison of particular passages. It provides no random sample from which to generalize across the novel.
 
-## 지표 정의
+## Measures
 
-| 지표 | 정의 | 분모·단위 |
+| Measure | Definition | Unit or counting rule |
 |---|---|---|
-| 태그 수 | `who`의 공백 구분 ID 목록에 인물이 포함된 `said` 요소 수 | 요소 1개; 중첩도 각각 1개 |
-| 발화·내면 | `aloud=true` / `aloud=false` | 누락·기타 값은 `unknown` |
-| 직접·간접 내면 | 내면 태그의 `direct=true` / `direct=false` | 원본 속성을 유지 |
-| 문단 분포 | 인물의 내면 태그가 하나 이상 있는 문단 수 / 해당 장 전체 문단 수 | 비율 0–1 |
-| 장 길이 | 해당 장 `<p>` 본문의 공백 제외 Unicode 문자 수 | 문장부호·숫자 포함; `note` 내용 제외 |
-| 태그 밀도 | 내면 태그 수 × 10,000 / 장 길이 | 장 본문 10,000문자당 태그 수 |
-| inclusive_chars | 해당 태그 하위의 본문 문자 수 | 중첩 자식 포함; 합산에는 쓰지 않음 |
-| exclusive_chars | 텍스트 각 부분을 가장 안쪽 `said`에 한 번만 귀속 | 중첩 자식의 텍스트를 부모에 재귀속하지 않음 |
-| fractional_chars | exclusive_chars / 해당 태그의 서로 다른 `who` ID 수 | 공동 귀속의 관례적 균등 분할 |
-| solo_tags | `who`에 인물 한 명만 있는 태그 | 공동 귀속 제외 |
-| outermost_tags | 다른 `said` 안에 들어 있지 않은 태그 | 안쪽 중첩 요소 제외 |
+| Tag count | Number of `said` elements whose space-separated `who` list contains the character’s ID | One per element, including each nested element |
+| Speech / thought | `aloud=true` / `aloud=false` | Missing or other values are `unknown` |
+| Direct / indirect thought | `direct=true` / `direct=false` on a thought tag | Uses the source attribute |
+| Paragraph coverage | Paragraphs with at least one thought tag for the character, divided by all paragraphs in the chapter | Fraction from 0 to 1 |
+| Chapter length | Non-whitespace Unicode characters in the chapter’s paragraph text | Includes punctuation and digits and excludes note contents |
+| Tag density | Thought tags × 10,000 / chapter length | Tags per 10,000 non-whitespace characters |
+| `inclusive_chars` | Text length within a tag, including nested text | Recorded per tag and excluded from aggregate length calculations |
+| `exclusive_chars` | Each piece of text belongs to its innermost `said` | Counted once |
+| `fractional_chars` | Exclusive characters divided by the number of distinct `who` IDs | Equal shares for joint attribution |
+| `solo_tags` | Tags with exactly one character in `who` | Excludes joint tags |
+| `outermost_tags` | Tags outside any other `said` element | Excludes inner tags |
 
-`who`는 부분 문자열이 아니라 ID 집합으로 해석한다. 예를 들어 `#PYC_OTHER`는 `#PYC`가 아니다. 공동 발화의 전체 태그 수는 각 참여자에게 하나씩 귀속하므로 일반적으로 인물별 합계와 전편 고유 요소 수가 다를 수 있다. 이 판본의 가청 발화에는 형식과 영채의 공동 태그가 없어 두 사람의 543개 합산에는 중복이 없다.
+Speaker IDs require an exact match. For example, `#PYC_OTHER` and `#PYC` identify different speakers. Each participant receives one tag for jointly attributed speech, so summing character totals can count a single element more than once. Hyeongsik and Yeongchae share no audible tag in this edition, which makes their combined total of 543 free of duplication.
 
-가장 안쪽 태그가 미분류이면 그 텍스트는 미분류에 남긴다. 바깥 태그의 발화·내면 속성을 임의로 상속하지 않는다. 태그 밖의 문자는 인물에게 자동 귀속하지 않는다. 공동 귀속의 균등 분할은 발화량을 관찰한 결과가 아니라 중복 합산을 피하기 위한 분석 규칙이다. 이를 보완해 단독 귀속 태그만 센 결과도 함께 공개한다.
+If the innermost tag is unclassified, its text stays unclassified. Text outside any tag receives no automatic character attribution. Dividing joint text equally avoids double counting. The division is a convention rather than an observation of how much each speaker said. The analysis also reports counts for individually attributed tags.
 
-## 텍스트 추출
+## Text extraction
 
-`data/original/`은 상위 저장소에 올라온 태깅 전 TXT다. 파일명을 구간 번호로 바꾸었지만 내용과 줄바꿈은 바꾸지 않았으며 Git blob SHA로 동일성을 확인한다. 서로 다른 기여자가 만든 TXT의 편집 형식·장 구분 차이는 그대로 보존한다.
+`data/original/` contains the upstream pre-annotation TXT files. Local filenames indicate chapter ranges. Git blob hashes verify that the contents and line endings match the originals, including differences in formatting and chapter divisions across contributors.
 
-`results/text/`는 v3 XML에서 생성한 **파생 TXT**다. `<p>`마다 텍스트를 한 번 순회하고, 공백 연속을 한 칸으로 정규화하며, 문단 사이에 빈 줄을 둔다. 전편 파일에는 장 제목을 추가한다. `note` 2개의 내용은 본문·길이 계산에서 제외하고 그 뒤의 본문은 보존한다. 태그 경계에서 임의의 공백을 삽입하지 않는다. 따라서 이 파일은 태깅 전 TXT와 바이트 단위로 같은 원본이 아니며, 두 판본의 문자 단위 교감이 완료됐다는 주장도 하지 않는다.
+`results/text/` contains plain text derived from the v3 XML. The script traverses each paragraph once, collapses consecutive whitespace to one space and inserts a blank line between paragraphs. The full text includes chapter headings. Extraction and length calculations omit the contents of two `note` elements and retain the text immediately following them. Tag boundaries introduce no extra spaces. The extracted files and the pre-annotation files are distinct editions. A character-by-character collation remains outside the project’s scope.
 
-발췌 XML은 원래 장 요소를 그대로 복사한다. 공동 기여자와 인물 등록부를 남기고 발췌했다는 변경 이력을 추가한다. XML 직렬화 방식은 달라지지만 본문·태그 속성은 유지한다. 정식 TEI 스키마 전체 검증을 완료했다는 뜻은 아니다.
+The XML excerpt copies the selected chapter elements, preserves the contributor information and person registry, and adds a revision entry. Serialization can change while chapter text and tag attributes are preserved. The tests check chapter preservation. Full TEI schema validation was outside their scope.
 
-## 기술통계와 민감도 분석
+## Descriptive statistics and sensitivity analysis
 
-같은 판본 전체를 기술하므로 표본 오차에 대한 신뢰구간이나 p값은 계산하지 않았다. 태그는 같은 문단·장·태깅 담당자 안에서 의존하며, 태그 경계 자체가 편집 판단이다. 개별 태그를 독립 관측치로 놓은 카이제곱 검정 등을 제시하면 정밀한 수치가 측정 설계의 약점을 가릴 수 있다.
+The counts cover a complete edition. Tags share paragraphs, chapters and annotators, and their boundaries reflect editorial judgment. A chi-squared test treating each tag as an independent observation would give a misleading impression of precision. For these reasons the analysis reports neither sampling confidence intervals nor p-values.
 
-대신 (1) 장 길이 보정 전후, (2) 공동 귀속 포함/제외, (3) 중첩 요소 포함/제외, (4) 태그 수와 중복 없는 문자량, (5) 문단 분포를 함께 제시한다. 문단 길이는 균일하지 않으므로 문단 비율 또한 길이 비율로 해석하지 않는다. 정량적 차이의 문학적 의미는 구절 비교에서 따로 논증한다.
+The comparisons cover raw and chapter-length-adjusted counts, inclusion or exclusion of joint tags, inclusion or exclusion of nested tags, tag counts versus text lengths with duplication removed, and paragraph coverage. Paragraphs vary in length, so their coverage measures how widely tags are distributed across paragraphs. The literary significance of each contrast is argued through close reading.
 
-## 결과에 남는 한계
+## Limits
 
-태그 기반 문자량도 태그 밖의 내면을 회수하지 못한다. 24장 1문단의 경제적 판단이 그 사례다. 문자량은 태그 크기의 편차를 드러내지만 내면 재현의 완전한 측정으로 바꾸어 주지는 않는다. 특히 24장 형식의 내면 태그 7개는 합쳐서 19문자에 불과하다. 긴 내면 문맥 중 짧은 표현만 표지된 경우이므로 이를 그 장에서 형식이 거의 생각하지 않았다는 증거로 읽어서는 안 된다.
+Some passages representing thought fall outside tags, including the financial reasoning in chapter 24, paragraph 1. Text length reveals how much tag sizes vary but still misses untagged thought. Hyeongsik’s seven thought tags in chapter 24 cover only 19 characters of text. Short phrases were tagged within a longer passage of reflection. The figure alone gives little grounds for concluding that he barely thinks in this chapter.

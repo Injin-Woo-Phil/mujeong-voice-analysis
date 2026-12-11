@@ -1,6 +1,6 @@
-﻿chapter,paragraph,theme,excerpt,interpretation,said_encoding
-16,2,거절 예상,제가 기생이 되었다는 말을 하면 내가 제게 대하여 불쾌한 생각을 품을까 저어하여,형식이 영채의 우려를 추측,"who=#LHS,aloud=false,direct=true"
-24,1,경제적 한계,"내 의복과 거처가 극히 빈한함을 보매, 나에게 구원을 청하여도 무익할 줄을 알고",형식이 영채의 판단을 추측,said 밖
-35,1,거절 예상,자기가 기생인 줄을 알면 형식은 반드시 자기를 돌아보지 아니하리라,영채에게 귀속된 예상,"who=#PYC,aloud=false,direct=false"
-35,1,경제적 한계,설혹 돌아볼 마음이 있다 하더라도,영채가 수용 의사와 구원 능력을 구분,"who=#PYC,aloud=false,direct=false"
-35,1,상대의 고통,구원할 힘이 없어 사랑하는 형식으로 하여금 부질없이 마음을 괴롭게 하기보다,영채가 형식이 겪을 고통을 예상,"who=#PYC,aloud=false,direct=false"
+﻿chapter,paragraph,theme,excerpt,interpretation,said_encoding,excerpt_en
+16,2,Anticipated rejection,제가 기생이 되었다는 말을 하면 내가 제게 대하여 불쾌한 생각을 품을까 저어하여,Hyeongsik conjectures what Yeongchae feared,"who=#LHS,aloud=false,direct=true","fearing that if she told me she had become a gisaeng, I might think ill of her"
+24,1,Financial limitations,"내 의복과 거처가 극히 빈한함을 보매, 나에게 구원을 청하여도 무익할 줄을 알고",Hyeongsik conjectures what Yeongchae concluded,outside said,"seeing how very poor my clothes and lodgings were, and knowing that it would be futile to ask me for help"
+35,1,Anticipated rejection,자기가 기생인 줄을 알면 형식은 반드시 자기를 돌아보지 아니하리라,The narrative attributes this expectation to Yeongchae,"who=#PYC,aloud=false,direct=false","if Hyeongsik learned she was a gisaeng, he would surely turn away from her"
+35,1,Financial limitations,설혹 돌아볼 마음이 있다 하더라도,Yeongchae distinguishes willingness to help from the means to do so,"who=#PYC,aloud=false,direct=false",even supposing he were inclined to look after her
+35,1,Distress to the other person,구원할 힘이 없어 사랑하는 형식으로 하여금 부질없이 마음을 괴롭게 하기보다,Yeongchae anticipates the distress Hyeongsik would suffer,"who=#PYC,aloud=false,direct=false",rather than needlessly torment the Hyeongsik she loved when he lacked the power to help

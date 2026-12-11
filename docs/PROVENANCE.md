@@ -1,42 +1,42 @@
-# 원자료와 변환 이력
+# Sources, contributors and changes
 
-## 고정 판본
+## Pinned edition
 
-- 저장소: [ByungjunKim/Mujeong](https://github.com/ByungjunKim/Mujeong)
-- 커밋: [`fc24d303dc14e8be738a9d4f4320f9a692153df9`](https://github.com/ByungjunKim/Mujeong/tree/fc24d303dc14e8be738a9d4f4320f9a692153df9)
-- XML: `merged/무정_통합본_v3.xml`
+- Upstream repository: [ByungjunKim/Mujeong](https://github.com/ByungjunKim/Mujeong)
+- Commit: [fc24d303dc14e8be738a9d4f4320f9a692153df9](https://github.com/ByungjunKim/Mujeong/tree/fc24d303dc14e8be738a9d4f4320f9a692153df9)
+- Upstream XML path: `merged/무정_통합본_v3.xml`
 - XML Git blob SHA: `5b3068c8db8673bbfcc4a4438d6c1f6c978ddb29`
 - XML SHA-256: `c12771e311078cfd5b582cc83de833fd4f79da8ea0ea4abbec9f1721bc1d9b36`
-- 데이터 제공 프로젝트: 성균관대학교 국어국문학과 대학원 「한국문학텍스트와네트워크분석연구」(2026-2)
-- 저본: 이광수, 『무정』(1917), 위키문헌 1–126장
-- 원자료 이용 조건: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [원본 라이선스 전문](../data/upstream/LICENSE-CC-BY-4.0.txt)
+- Data project: Korean Literary Texts and Network Analysis, a graduate course in the Department of Korean Language and Literature at Sungkyunkwan University, fall 2026
+- Base text: Yi Gwangsu, *Mujeong* (1917), chapters 1–126 on Korean Wikisource
+- Source license: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [upstream license text](../data/upstream/LICENSE-CC-BY-4.0.txt).
 
-원자료는 위 고정 커밋에서 가져왔다. 이후 상위 저장소의 v3가 변경되더라도 이 분석에 자동 반영하지 않는다. 모든 TXT의 상위 경로와 blob SHA는 [manifest](../data/upstream/original-manifest.json)에 기록했다. 원래 텍스트 파일 내용은 수정하지 않았고 분석 저장소의 파일명만 구간 번호로 정리했다.
+The analysis uses the pinned edition, so later upstream changes do not automatically alter its results. The [manifest](../data/upstream/original-manifest.json) lists the upstream path and blob hash of every pre-annotation TXT file. Local filenames give chapter ranges. The file contents are preserved byte for byte.
 
-## 원본 헤더에 기록된 기여자
+## Contributors credited in the source header
 
-| 작업 | 기여자 |
+| Work | Contributor |
 |---|---|
-| 1–10·21–30장 TEI 태깅·검수 | 김경민 |
-| 11–20·111–120장 TEI 태깅·검수 | 왕성운 |
-| 31–40장 TEI 태깅·검수 | 우인진 |
-| 41–50·121–126장 TEI 태깅·검수 | 고원 |
-| 51–60장 TEI 태깅·검수 | 서재현 |
-| 61–70장 TEI 태깅·검수 | 원선미 |
-| 71–80·101–110장 TEI 태깅·검수 | 목소연 |
-| 81–90장 TEI 태깅·검수 | 홍현영 |
-| 91–100장 TEI 태깅·검수 | 김강은 |
-| 1차 자동 태깅 | TEI Agent (DeepSeek API) |
-| 구간 병합·공통 ID 초안 | 김병준 |
+| TEI annotation and review, chapters 1–10 and 21–30 | Kim Gyeongmin (김경민) |
+| TEI annotation and review, chapters 11–20 and 111–120 | Wang Seongun (왕성운) |
+| TEI annotation and review, chapters 31–40 | Injin Woo (우인진) |
+| TEI annotation and review, chapters 41–50 and 121–126 | Go Won (고원) |
+| TEI annotation and review, chapters 51–60 | Seo Jaehyeon (서재현) |
+| TEI annotation and review, chapters 61–70 | Won Seonmi (원선미) |
+| TEI annotation and review, chapters 71–80 and 101–110 | Mok Soyeon (목소연) |
+| TEI annotation and review, chapters 81–90 | Hong Hyeonyeong (홍현영) |
+| TEI annotation and review, chapters 91–100 | Kim Gangeun (김강은) |
+| Initial automated annotation | TEI Agent (DeepSeek API) |
+| Merging chapter ranges and drafting common IDs | Byungjun Kim (김병준) |
 
-기여자 역할은 수록 XML의 `teiHeader`에서 확인했다. 원본 헤더를 통합 XML과 발췌 XML에 보존했다. 이 목록은 이번 분석 코드·문서의 공동 저자 목록이 아니며, 파생 분석에 대한 공동 구축팀의 승인을 뜻하지 않는다.
+The integrated XML and the excerpt retain the original `teiHeader`, which records these roles. The credits identify contributions to the source edition. Responsibility for the analysis code, documentation and interpretations in this repository is separate.
 
-## 이번 저장소에서 수행한 변경
+## Changes made for this analysis
 
-1. 전체 XML을 내용 변경 없이 복사하고 원본 TXT 13개를 수록했다.
-2. XML에서 15·16·24·31–40장을 발췌하고 발췌 이력을 추가했다. 각 장의 XML 요소가 원본과 동일함을 테스트한다.
-3. XML 본문에서 장별·전편 TXT를 추출했다. `note` 제외, 공백 정규화, 장·문단 구분 방식은 [방법](METHODS.md)에 기록했다.
-4. 원문 표지를 수정하지 않고 집계 CSV·JSON 및 SVG 그래프를 생성했다.
-5. 기존 연구 질문에 따라 구절을 수동 선정하고 해당 위치와 태그 포함 여부를 코드로 대조했다.
+1. Copied the complete XML and thirteen original TXT files without changing their contents.
+2. Extracted chapters 15, 16, 24 and 31–40 from the XML and added a revision entry. Tests compare each selected chapter element with its source.
+3. Extracted full-novel and chapter-level plain text. The [methods](METHODS.md) document note exclusion, whitespace normalization, and chapter and paragraph boundaries.
+4. Generated CSV and JSON summaries and SVG charts from the existing annotations.
+5. Selected passages by close reading in light of the research question and checked their locations and tag coverage against the edition.
 
-이 저장소에는 개인 위키의 이력, 메일, 수업 제출 기록, 선행연구 PDF가 포함되지 않는다. 원자료의 공개 학술 기여자 정보는 원본대로 보존한다.
+The repository preserves the public scholarly credits in the source edition. Private wiki history, email, course submission records and PDFs of secondary scholarship are outside its scope.
