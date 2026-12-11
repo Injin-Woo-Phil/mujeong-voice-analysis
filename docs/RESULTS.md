@@ -1,5 +1,5 @@
 # 수치 결과와 해석
-
+I used ChatGPT 4.2 Astra to build the repository and to write the code. The below is the result of our analysis.
 ## 전편 기준점
 
 전편 `said` 1,960개 중 가청 발화는 1,546개, 내면은 383개, 미분류는 31개다. 형식의 가청 발화는 384개(전체의 24.8%), 영채는 159개(10.3%)다. 나머지 1,003개(64.9%)는 두 인물 모두에게 귀속되지 않는다. 두 인물만 비교하면 형식 70.7%, 영채 29.3%다. 이는 발화 태그의 비율이며 두 사람 사이의 직접 대화 점유율이 아니다.
